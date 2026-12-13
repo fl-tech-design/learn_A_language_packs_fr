@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_learn/audio_vous_avez_appris_f.mp3",
         "audio/fr/verbs/fr_audio_to_learn/audio_ils_elles_ont_appris_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_learn/ex_j_ai_appris_l_allemand_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_tu_as_appris_vite_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_il_a_appris_l_anglais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_nous_avons_appris_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_vous_avez_appris_beaucoup_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_ils_ont_appris_l_espagnol_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_learn/ex_j_ai_appris_l_allemand_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_tu_as_appris_vite_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_il_a_appris_l_anglais_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_nous_avons_appris_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_vous_avez_appris_beaucoup_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_ils_ont_appris_l_espagnol_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_learn/audio_vous_apprenez_f.mp3",
         "audio/fr/verbs/fr_audio_to_learn/audio_ils_elles_apprennent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_learn/ex_j_apprends_l_allemand_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_tu_apprends_vite_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_il_apprend_l_anglais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_nous_apprenons_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_vous_apprenez_beaucoup_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_ils_apprennent_l_espagnol_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_learn/ex_j_apprends_l_allemand_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_tu_apprends_vite_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_il_apprend_l_anglais_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_nous_apprenons_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_vous_apprenez_beaucoup_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_ils_apprennent_l_espagnol_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_learn/audio_vous_apprendrez_f.mp3",
         "audio/fr/verbs/fr_audio_to_learn/audio_ils_elles_apprendront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_learn/ex_j_apprendrai_l_allemand_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_tu_apprendras_vite_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_il_apprendra_l_anglais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_nous_apprendrons_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_vous_apprendrez_beaucoup_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_ils_apprendront_l_espagnol_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_learn/ex_j_apprendrai_l_allemand_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_tu_apprendras_vite_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_il_apprendra_l_anglais_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_nous_apprendrons_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_vous_apprendrez_beaucoup_f.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/ex_ils_apprendront_l_espagnol_f.mp3"
+      ]
+    }
   }
 }

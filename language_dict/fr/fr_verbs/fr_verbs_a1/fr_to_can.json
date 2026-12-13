@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_can/audio_vous_pouviez_f.mp3",
         "audio/fr/verbs/fr_audio_to_can/audio_ils_elles_pouvaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_can/ex_je_pouvais_nager_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_tu_pouvais_danser_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_il_pouvait_chanter_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_nous_pouvions_jouer_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_vous_pouviez_courir_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_ils_pouvaient_rire_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_can/ex_je_pouvais_nager_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_tu_pouvais_danser_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_il_pouvait_chanter_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_nous_pouvions_jouer_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_vous_pouviez_courir_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_ils_pouvaient_rire_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_can/audio_vous_pouvez_f.mp3",
         "audio/fr/verbs/fr_audio_to_can/audio_ils_elles_peuvent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_can/ex_je_peux_nager_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_tu_peux_danser_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_il_peut_chanter_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_nous_pouvons_jouer_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_vous_pouvez_courir_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_ils_peuvent_rire_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_can/ex_je_peux_nager_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_tu_peux_danser_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_il_peut_chanter_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_nous_pouvons_jouer_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_vous_pouvez_courir_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_ils_peuvent_rire_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_can/audio_vous_pourrez_f.mp3",
         "audio/fr/verbs/fr_audio_to_can/audio_ils_elles_pourront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_can/ex_je_pourrai_nager_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_tu_pourras_danser_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_il_pourra_chanter_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_nous_pourrons_jouer_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_vous_pourrez_courir_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_ils_pourront_rire_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_can/ex_je_pourrai_nager_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_tu_pourras_danser_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_il_pourra_chanter_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_nous_pourrons_jouer_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_vous_pourrez_courir_f.mp3",
+        "audio/fr/verbs/fr_audio_to_can/ex_ils_pourront_rire_f.mp3"
+      ]
+    }
   }
 }

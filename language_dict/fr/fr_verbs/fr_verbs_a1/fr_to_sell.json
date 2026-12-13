@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_sell/audio_vous_vendiez_f.mp3",
         "audio/fr/verbs/fr_audio_to_sell/audio_ils_elles_vendaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_sell/ex_je_vendais_ma_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_tu_vendais_ton_telephone_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_il_vendait_son_velo_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_nous_vendions_notre_maison_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_vous_vendiez_vos_meubles_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_ils_vendaient_leur_voiture_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_sell/ex_je_vendais_ma_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_tu_vendais_ton_telephone_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_il_vendait_son_velo_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_nous_vendions_notre_maison_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_vous_vendiez_vos_meubles_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_ils_vendaient_leur_voiture_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_sell/audio_vous_vendez_f.mp3",
         "audio/fr/verbs/fr_audio_to_sell/audio_ils_elles_vendent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_sell/ex_je_vends_ma_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_tu_vends_ton_telephone_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_il_vend_son_velo_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_nous_vendons_notre_maison_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_vous_vendez_vos_meubles_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_ils_vendent_leur_voiture_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_sell/ex_je_vends_ma_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_tu_vends_ton_telephone_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_il_vend_son_velo_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_nous_vendons_notre_maison_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_vous_vendez_vos_meubles_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_ils_vendent_leur_voiture_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_sell/audio_vous_vendrez_f.mp3",
         "audio/fr/verbs/fr_audio_to_sell/audio_ils_elles_vendront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_sell/ex_je_vendrai_ma_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_tu_vendras_ton_telephone_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_il_vendra_son_velo_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_nous_vendrons_notre_maison_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_vous_vendrez_vos_meubles_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_ils_vendront_leur_voiture_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_sell/ex_je_vendrai_ma_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_tu_vendras_ton_telephone_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_il_vendra_son_velo_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_nous_vendrons_notre_maison_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_vous_vendrez_vos_meubles_f.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/ex_ils_vendront_leur_voiture_f.mp3"
+      ]
+    }
   }
 }

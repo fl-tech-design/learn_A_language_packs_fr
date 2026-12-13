@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_come/audio_vous_etes_venus_f.mp3",
         "audio/fr/verbs/fr_audio_to_come/audio_ils_elles_sont_venus_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_come/ex_je_suis_rentre_chez_moi_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_tu_es_arrive_en_retard_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_il_est_venu_a_la_fete_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_nous_sommes_venus_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_vous_etes_arrives_tot_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_ils_sont_venus_a_la_reunion_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_come/ex_je_suis_rentre_chez_moi_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_tu_es_arrive_en_retard_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_il_est_venu_a_la_fete_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_nous_sommes_venus_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_vous_etes_arrives_tot_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_ils_sont_venus_a_la_reunion_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_come/audio_vous_venez_f.mp3",
         "audio/fr/verbs/fr_audio_to_come/audio_ils_elles_viennent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_come/ex_je_rentre_chez_moi_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_tu_arrives_en_retard_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_il_vient_a_la_fete_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_nous_venons_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_vous_arrivez_tot_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_ils_viennent_a_la_reunion_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_come/ex_je_rentre_chez_moi_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_tu_arrives_en_retard_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_il_vient_a_la_fete_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_nous_venons_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_vous_arrivez_tot_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_ils_viennent_a_la_reunion_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_come/audio_vous_viendrez_f.mp3",
         "audio/fr/verbs/fr_audio_to_come/audio_ils_elles_viendront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_come/ex_je_rentrerai_chez_moi_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_tu_arriveras_en_retard_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_il_viendra_a_la_fete_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_nous_viendrons_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_vous_arriverez_tot_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_ils_viendront_a_la_reunion_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_come/ex_je_rentrerai_chez_moi_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_tu_arriveras_en_retard_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_il_viendra_a_la_fete_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_nous_viendrons_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_vous_arriverez_tot_f.mp3",
+        "audio/fr/verbs/fr_audio_to_come/ex_ils_viendront_a_la_reunion_f.mp3"
+      ]
+    }
   }
 }

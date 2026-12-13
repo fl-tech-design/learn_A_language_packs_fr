@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_understand/audio_vous_avez_compris_f.mp3",
         "audio/fr/verbs/fr_audio_to_understand/audio_ils_elles_ont_compris_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_understand/ex_j_ai_compris_la_question_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_tu_as_compris_le_probleme_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_il_a_compris_la_situation_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_nous_avons_compris_le_plan_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_vous_avez_compris_la_tache_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_ils_ont_compris_les_regles_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_understand/ex_j_ai_compris_la_question_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_tu_as_compris_le_probleme_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_il_a_compris_la_situation_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_nous_avons_compris_le_plan_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_vous_avez_compris_la_tache_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_ils_ont_compris_les_regles_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_understand/audio_vous_comprenez_f.mp3",
         "audio/fr/verbs/fr_audio_to_understand/audio_ils_elles_comprennent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_understand/ex_je_comprends_la_question_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_tu_comprends_le_probleme_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_il_comprend_la_situation_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_nous_comprenons_le_plan_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_vous_comprenez_la_tache_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_ils_comprennent_les_regles_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_understand/ex_je_comprends_la_question_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_tu_comprends_le_probleme_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_il_comprend_la_situation_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_nous_comprenons_le_plan_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_vous_comprenez_la_tache_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_ils_comprennent_les_regles_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_understand/audio_vous_comprendrez_f.mp3",
         "audio/fr/verbs/fr_audio_to_understand/audio_ils_elles_comprendront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_understand/ex_je_comprendrai_la_question_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_tu_comprendras_le_probleme_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_il_comprendra_la_situation_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_nous_comprendrons_le_plan_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_vous_comprendrez_la_tache_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_ils_comprendront_les_regles_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_understand/ex_je_comprendrai_la_question_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_tu_comprendras_le_probleme_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_il_comprendra_la_situation_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_nous_comprendrons_le_plan_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_vous_comprendrez_la_tache_f.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/ex_ils_comprendront_les_regles_f.mp3"
+      ]
+    }
   }
 }

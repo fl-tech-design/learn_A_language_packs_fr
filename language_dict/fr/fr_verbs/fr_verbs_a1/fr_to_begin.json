@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_begin/audio_vous_commenciez_f.mp3",
         "audio/fr/verbs/fr_audio_to_begin/audio_ils_elles_commencaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_begin/ex_j_ai_commence_le_projet_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_tu_as_commence_la_reunion_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_il_a_commence_la_course_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_nous_avons_commence_la_fete_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_vous_avez_commence_le_jeu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_ils_ont_commence_le_concert_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_begin/ex_j_ai_commence_le_projet_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_tu_as_commence_la_reunion_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_il_a_commence_la_course_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_nous_avons_commence_la_fete_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_vous_avez_commence_le_jeu_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_ils_ont_commence_le_concert_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_begin/audio_vous_commencez_f.mp3",
         "audio/fr/verbs/fr_audio_to_begin/audio_ils_elles_commencent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_begin/ex_je_commence_le_projet_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_tu_commences_la_reunion_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_il_commence_la_course_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_nous_commencons_la_fete_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_vous_commencez_le_jeu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_ils_commencent_le_concert_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_begin/ex_je_commence_le_projet_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_tu_commences_la_reunion_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_il_commence_la_course_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_nous_commencons_la_fete_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_vous_commencez_le_jeu_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_ils_commencent_le_concert_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_begin/audio_vous_commencerez_f.mp3",
         "audio/fr/verbs/fr_audio_to_begin/audio_ils_elles_commenceront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_begin/ex_je_commencerai_le_projet_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_tu_commenceras_la_reunion_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_il_commencera_la_course_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_nous_commencerons_la_fete_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_vous_commencerez_le_jeu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_ils_commenceront_le_concert_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_begin/ex_je_commencerai_le_projet_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_tu_commenceras_la_reunion_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_il_commencera_la_course_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_nous_commencerons_la_fete_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_vous_commencerez_le_jeu_f.mp3",
+        "audio/fr/verbs/fr_audio_to_begin/ex_ils_commenceront_le_concert_f.mp3"
+      ]
+    }
   }
 }

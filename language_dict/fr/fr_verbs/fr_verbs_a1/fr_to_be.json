@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_be/audio_vous_etiez_f.mp3",
         "audio/fr/verbs/fr_audio_to_be/audio_ils_elles_etaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_be/ex_j_etais_au_parc_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_tu_etais_fatigue_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_il_etait_heureux_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_nous_etions_a_la_maison_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_vous_etiez_en_retard_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_ils_etaient_aimables_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_be/ex_j_etais_au_parc_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_tu_etais_fatigue_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_il_etait_heureux_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_nous_etions_a_la_maison_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_vous_etiez_en_retard_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_ils_etaient_aimables_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_be/audio_vous_etes_f.mp3",
         "audio/fr/verbs/fr_audio_to_be/audio_ils_elles_sont_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_be/ex_je_suis_fatigue_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_tu_es_aimable_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_il_est_heureux_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_nous_sommes_a_la_maison_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_vous_etes_en_retard_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_ils_sont_aimables_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_be/ex_je_suis_fatigue_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_tu_es_aimable_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_il_est_heureux_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_nous_sommes_a_la_maison_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_vous_etes_en_retard_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_ils_sont_aimables_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_be/audio_vous_serez_f.mp3",
         "audio/fr/verbs/fr_audio_to_be/audio_ils_elles_seront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_be/ex_je_serai_la_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_tu_seras_heureux_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_il_sera_ici_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_nous_serons_la_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_vous_serez_en_retard_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_ils_seront_prets_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_be/ex_je_serai_la_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_tu_seras_heureux_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_il_sera_ici_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_nous_serons_la_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_vous_serez_en_retard_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be/ex_ils_seront_prets_f.mp3"
+      ]
+    }
   }
 }

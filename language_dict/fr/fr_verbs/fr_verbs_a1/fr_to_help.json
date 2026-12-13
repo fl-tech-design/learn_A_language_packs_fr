@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_help/audio_vous_avez_aide_f.mp3",
         "audio/fr/verbs/fr_audio_to_help/audio_ils_elles_ont_aide_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_help/ex_j_ai_aide_mon_ami_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_tu_as_aide_ta_soeur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_il_a_aide_son_voisin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_nous_avons_aide_le_professeur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_vous_avez_aide_l_equipe_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_ils_ont_aide_l_eleve_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_help/ex_j_ai_aide_mon_ami_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_tu_as_aide_ta_soeur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_il_a_aide_son_voisin_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_nous_avons_aide_le_professeur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_vous_avez_aide_l_equipe_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_ils_ont_aide_l_eleve_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_help/audio_vous_aidez_f.mp3",
         "audio/fr/verbs/fr_audio_to_help/audio_ils_elles_aident_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_help/ex_j_aide_mon_ami_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_tu_aides_ta_soeur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_il_aide_son_voisin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_nous_aidons_le_professeur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_vous_aidez_l_equipe_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_ils_aident_l_eleve_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_help/ex_j_aide_mon_ami_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_tu_aides_ta_soeur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_il_aide_son_voisin_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_nous_aidons_le_professeur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_vous_aidez_l_equipe_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_ils_aident_l_eleve_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_help/audio_vous_aiderez_f.mp3",
         "audio/fr/verbs/fr_audio_to_help/audio_ils_elles_aideront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_help/ex_j_aiderai_mon_ami_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_tu_aideras_ta_soeur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_il_aidera_son_voisin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_nous_aiderons_le_professeur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_vous_aiderez_l_equipe_m.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_ils_aideront_l_eleve_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_help/ex_j_aiderai_mon_ami_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_tu_aideras_ta_soeur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_il_aidera_son_voisin_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_nous_aiderons_le_professeur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_vous_aiderez_l_equipe_f.mp3",
+        "audio/fr/verbs/fr_audio_to_help/ex_ils_aideront_l_eleve_f.mp3"
+      ]
+    }
   }
 }

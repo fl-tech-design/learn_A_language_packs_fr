@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_have/audio_vous_aviez_f.mp3",
         "audio/fr/verbs/fr_audio_to_have/audio_ils_elles_avaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_have/ex_j_avais_un_chien_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_tu_avais_une_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_il_avait_un_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_nous_avions_le_temps_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_vous_vous_amusiez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_ils_avaient_une_maison_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_have/ex_j_avais_un_chien_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_tu_avais_une_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_il_avait_un_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_nous_avions_le_temps_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_vous_vous_amusiez_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_ils_avaient_une_maison_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_have/audio_vous_avez_f.mp3",
         "audio/fr/verbs/fr_audio_to_have/audio_ils_elles_ont_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_have/ex_j_ai_un_chat_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_tu_as_un_stylo_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_il_a_un_velo_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_nous_avons_le_temps_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_vous_vous_amusez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_ils_ont_une_maison_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_have/ex_j_ai_un_chat_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_tu_as_un_stylo_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_il_a_un_velo_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_nous_avons_le_temps_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_vous_vous_amusez_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_ils_ont_une_maison_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_have/audio_vous_aurez_f.mp3",
         "audio/fr/verbs/fr_audio_to_have/audio_ils_elles_auront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_have/ex_j_aurai_une_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_tu_auras_le_temps_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_il_aura_un_velo_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_nous_nous_amuserons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_vous_aurez_une_maison_m.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_ils_auront_le_temps_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_have/ex_j_aurai_une_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_tu_auras_le_temps_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_il_aura_un_velo_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_nous_nous_amuserons_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_vous_aurez_une_maison_f.mp3",
+        "audio/fr/verbs/fr_audio_to_have/ex_ils_auront_le_temps_f.mp3"
+      ]
+    }
   }
 }

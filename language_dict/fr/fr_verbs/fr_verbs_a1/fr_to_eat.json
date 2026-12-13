@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_eat/audio_vous_mangeates_f.mp3",
         "audio/fr/verbs/fr_audio_to_eat/audio_ils_elles_mangerent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_eat/ex_je_mangeai_mon_petit_dejeuner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_tu_mangeas_ton_dejeuner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_il_mangea_son_diner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_nous_mangeames_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_vous_mangeates_une_pizza_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_ils_mangerent_des_sushis_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_eat/ex_je_mangeai_mon_petit_dejeuner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_tu_mangeas_ton_dejeuner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_il_mangea_son_diner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_nous_mangeames_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_vous_mangeates_une_pizza_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_ils_mangerent_des_sushis_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_eat/audio_vous_mangez_f.mp3",
         "audio/fr/verbs/fr_audio_to_eat/audio_ils_elles_mangent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_eat/ex_je_mange_mon_petit_dejeuner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_tu_manges_ton_dejeuner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_il_mange_son_diner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_nous_mangeons_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_vous_mangez_une_pizza_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_ils_mangent_des_sushis_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_eat/ex_je_mange_mon_petit_dejeuner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_tu_manges_ton_dejeuner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_il_mange_son_diner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_nous_mangeons_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_vous_mangez_une_pizza_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_ils_mangent_des_sushis_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_eat/audio_vous_mangerez_f.mp3",
         "audio/fr/verbs/fr_audio_to_eat/audio_ils_elles_mangeront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_eat/ex_je_mangerai_mon_petit_dejeuner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_tu_mangeras_ton_dejeuner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_il_mangera_son_diner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_nous_mangerons_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_vous_mangerez_une_pizza_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_ils_mangeront_des_sushis_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_eat/ex_je_mangerai_mon_petit_dejeuner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_tu_mangeras_ton_dejeuner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_il_mangera_son_diner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_nous_mangerons_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_vous_mangerez_une_pizza_f.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/ex_ils_mangeront_des_sushis_f.mp3"
+      ]
+    }
   }
 }

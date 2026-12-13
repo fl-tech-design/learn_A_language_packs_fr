@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_want/audio_vous_vouliez_f.mp3",
         "audio/fr/verbs/fr_audio_to_want/audio_ils_elles_voulaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_want/ex_je_voulais_une_glace_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_tu_voulais_un_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_il_voulait_une_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_nous_voulions_une_pause_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_vous_vouliez_un_en_cas_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_ils_elles_voulaient_une_boisson_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_want/ex_je_voulais_une_glace_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_tu_voulais_un_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_il_voulait_une_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_nous_voulions_une_pause_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_vous_vouliez_un_en_cas_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_ils_elles_voulaient_une_boisson_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_want/audio_vous_voulez_f.mp3",
         "audio/fr/verbs/fr_audio_to_want/audio_ils_elles_veulent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_want/ex_je_veux_une_glace_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_tu_veux_un_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_il_veut_une_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_nous_voulons_une_pause_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_vous_voulez_un_en_cas_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_ils_elles_veulent_une_boisson_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_want/ex_je_veux_une_glace_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_tu_veux_un_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_il_veut_une_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_nous_voulons_une_pause_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_vous_voulez_un_en_cas_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_ils_elles_veulent_une_boisson_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_want/audio_vous_voudrez_f.mp3",
         "audio/fr/verbs/fr_audio_to_want/audio_ils_elles_voudront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_want/ex_je_voudrai_une_glace_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_tu_voudras_un_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_il_voudra_une_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_nous_voudrons_une_pause_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_vous_voudrez_un_en_cas_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_ils_elles_voudront_une_boisson_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_want/ex_je_voudrai_une_glace_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_tu_voudras_un_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_il_voudra_une_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_nous_voudrons_une_pause_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_vous_voudrez_un_en_cas_f.mp3",
+        "audio/fr/verbs/fr_audio_to_want/ex_ils_elles_voudront_une_boisson_f.mp3"
+      ]
+    }
   }
 }

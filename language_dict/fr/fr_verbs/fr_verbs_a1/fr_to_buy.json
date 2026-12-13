@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_buy/audio_vous_achetiez_f.mp3",
         "audio/fr/verbs/fr_audio_to_buy/audio_ils_elles_achetaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_buy/ex_j_achetais_du_pain_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_tu_achetais_un_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_il_achetait_une_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_nous_achetions_de_la_nourriture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_vous_achetiez_des_vetements_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_ils_achetaient_une_maison_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_buy/ex_j_achetais_du_pain_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_tu_achetais_un_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_il_achetait_une_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_nous_achetions_de_la_nourriture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_vous_achetiez_des_vetements_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_ils_achetaient_une_maison_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_buy/audio_vous_achetez_f.mp3",
         "audio/fr/verbs/fr_audio_to_buy/audio_ils_elles_achetent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_buy/ex_j_achete_du_pain_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_tu_achetes_un_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_il_achete_une_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_nous_achetons_de_la_nourriture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_vous_achetez_des_vetements_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_ils_achetent_une_maison_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_buy/ex_j_achete_du_pain_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_tu_achetes_un_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_il_achete_une_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_nous_achetons_de_la_nourriture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_vous_achetez_des_vetements_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_ils_achetent_une_maison_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_buy/audio_vous_acheterez_f.mp3",
         "audio/fr/verbs/fr_audio_to_buy/audio_ils_elles_acheteront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_buy/ex_j_acheterai_du_pain_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_tu_acheteras_un_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_il_achetera_une_voiture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_nous_acheterons_de_la_nourriture_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_vous_acheterez_des_vetements_m.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_ils_acheteront_une_maison_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_buy/ex_j_acheterai_du_pain_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_tu_acheteras_un_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_il_achetera_une_voiture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_nous_acheterons_de_la_nourriture_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_vous_acheterez_des_vetements_f.mp3",
+        "audio/fr/verbs/fr_audio_to_buy/ex_ils_acheteront_une_maison_f.mp3"
+      ]
+    }
   }
 }

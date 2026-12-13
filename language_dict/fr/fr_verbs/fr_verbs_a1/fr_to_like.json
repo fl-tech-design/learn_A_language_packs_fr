@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_like/audio_vous_aimiez_f.mp3",
         "audio/fr/verbs/fr_audio_to_like/audio_ils_elles_aimaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_like/ex_j_aimais_le_chocolat_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_tu_aimais_la_glace_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_il_aimait_la_pizza_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_nous_aimions_le_film_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_vous_aimiez_le_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_ils_elles_aimaient_la_musique_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_like/ex_j_aimais_le_chocolat_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_tu_aimais_la_glace_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_il_aimait_la_pizza_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_nous_aimions_le_film_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_vous_aimiez_le_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_ils_elles_aimaient_la_musique_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_like/audio_vous_aimez_f.mp3",
         "audio/fr/verbs/fr_audio_to_like/audio_ils_elles_aiment_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_like/ex_j_aime_le_chocolat_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_tu_aimes_la_glace_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_il_aime_la_pizza_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_nous_aimons_le_film_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_vous_aimez_le_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_ils_elles_aiment_la_musique_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_like/ex_j_aime_le_chocolat_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_tu_aimes_la_glace_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_il_aime_la_pizza_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_nous_aimons_le_film_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_vous_aimez_le_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_ils_elles_aiment_la_musique_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_like/audio_vous_aimerez_f.mp3",
         "audio/fr/verbs/fr_audio_to_like/audio_ils_elles_aimeront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_like/ex_j_aimerai_le_chocolat_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_tu_aimeras_la_glace_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_il_aimera_la_pizza_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_nous_aimerons_le_film_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_vous_aimerez_le_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_ils_elles_aimeront_la_musique_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_like/ex_j_aimerai_le_chocolat_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_tu_aimeras_la_glace_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_il_aimera_la_pizza_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_nous_aimerons_le_film_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_vous_aimerez_le_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_like/ex_ils_elles_aimeront_la_musique_f.mp3"
+      ]
+    }
   }
 }

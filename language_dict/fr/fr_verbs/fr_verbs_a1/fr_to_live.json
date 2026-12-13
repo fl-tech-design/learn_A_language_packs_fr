@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_live/audio_vous_habitiez_f.mp3",
         "audio/fr/verbs/fr_audio_to_live/audio_ils_elles_habitaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_live/ex_j_habitais_a_berlin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_tu_habitais_dans_une_maison_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_il_habitait_dans_un_appartement_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_nous_habitions_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_vous_habitiez_en_ville_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_ils_habitaient_dans_un_village_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_live/ex_j_habitais_a_berlin_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_tu_habitais_dans_une_maison_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_il_habitait_dans_un_appartement_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_nous_habitions_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_vous_habitiez_en_ville_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_ils_habitaient_dans_un_village_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_live/audio_vous_habitez_f.mp3",
         "audio/fr/verbs/fr_audio_to_live/audio_ils_elles_habitent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_live/ex_j_habite_a_berlin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_tu_habites_dans_une_maison_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_il_habite_dans_un_appartement_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_nous_habitons_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_vous_habitez_en_ville_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_ils_habitent_dans_un_village_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_live/ex_j_habite_a_berlin_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_tu_habites_dans_une_maison_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_il_habite_dans_un_appartement_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_nous_habitons_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_vous_habitez_en_ville_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_ils_habitent_dans_un_village_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_live/audio_vous_habiterez_f.mp3",
         "audio/fr/verbs/fr_audio_to_live/audio_ils_elles_habiteront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_live/ex_j_habiterai_a_berlin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_tu_habiteras_dans_une_maison_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_il_habitera_dans_un_appartement_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_nous_habiterons_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_vous_habiterez_en_ville_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_ils_habiteront_dans_un_village_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_live/ex_j_habiterai_a_berlin_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_tu_habiteras_dans_une_maison_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_il_habitera_dans_un_appartement_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_nous_habiterons_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_vous_habiterez_en_ville_f.mp3",
+        "audio/fr/verbs/fr_audio_to_live/ex_ils_habiteront_dans_un_village_f.mp3"
+      ]
+    }
   }
 }

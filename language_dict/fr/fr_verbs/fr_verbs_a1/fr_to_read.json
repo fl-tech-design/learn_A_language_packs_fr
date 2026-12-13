@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_read/audio_vous_avez_lu_f.mp3",
         "audio/fr/verbs/fr_audio_to_read/audio_ils_elles_ont_lu_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_read/ex_j_ai_lu_un_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_tu_as_lu_un_magazine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_il_elle_on_a_lu_un_journal_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_nous_avons_lu_une_histoire_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_vous_avez_lu_un_poeme_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_ils_elles_ont_lu_une_lettre_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_read/ex_j_ai_lu_un_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_tu_as_lu_un_magazine_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_il_elle_on_a_lu_un_journal_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_nous_avons_lu_une_histoire_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_vous_avez_lu_un_poeme_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_ils_elles_ont_lu_une_lettre_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_read/audio_vous_lisez_f.mp3",
         "audio/fr/verbs/fr_audio_to_read/audio_ils_elles_lisent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_read/ex_je_lis_un_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_tu_lis_un_magazine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_il_elle_on_lit_un_journal_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_nous_lisons_une_histoire_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_vous_lisez_un_poeme_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_ils_elles_lisent_une_lettre_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_read/ex_je_lis_un_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_tu_lis_un_magazine_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_il_elle_on_lit_un_journal_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_nous_lisons_une_histoire_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_vous_lisez_un_poeme_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_ils_elles_lisent_une_lettre_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_read/audio_vous_lirez_f.mp3",
         "audio/fr/verbs/fr_audio_to_read/audio_ils_elles_liront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_read/ex_je_lirai_un_livre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_tu_liras_un_magazine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_il_elle_on_lira_un_journal_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_nous_lirons_une_histoire_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_vous_lirez_un_poeme_m.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_ils_elles_liront_une_lettre_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_read/ex_je_lirai_un_livre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_tu_liras_un_magazine_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_il_elle_on_lira_un_journal_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_nous_lirons_une_histoire_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_vous_lirez_un_poeme_f.mp3",
+        "audio/fr/verbs/fr_audio_to_read/ex_ils_elles_liront_une_lettre_f.mp3"
+      ]
+    }
   }
 }

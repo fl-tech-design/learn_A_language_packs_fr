@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_work/audio_vous_travailliez_f.mp3",
         "audio/fr/verbs/fr_audio_to_work/audio_ils_elles_travaillaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_work/ex_je_travaillais_dans_un_bureau_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_tu_travaillais_dur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_il_travaillait_dans_une_usine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_nous_travaillions_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_vous_travailliez_tard_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_ils_travaillaient_sur_un_projet_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_work/ex_je_travaillais_dans_un_bureau_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_tu_travaillais_dur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_il_travaillait_dans_une_usine_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_nous_travaillions_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_vous_travailliez_tard_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_ils_travaillaient_sur_un_projet_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_work/audio_vous_travaillez_f.mp3",
         "audio/fr/verbs/fr_audio_to_work/audio_ils_elles_travaillent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_work/ex_je_travaille_dans_un_bureau_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_tu_travailles_dur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_il_travaille_dans_une_usine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_nous_travaillons_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_vous_travaillez_tard_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_ils_travaillent_sur_un_projet_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_work/ex_je_travaille_dans_un_bureau_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_tu_travailles_dur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_il_travaille_dans_une_usine_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_nous_travaillons_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_vous_travaillez_tard_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_ils_travaillent_sur_un_projet_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_work/audio_vous_travaillerez_f.mp3",
         "audio/fr/verbs/fr_audio_to_work/audio_ils_elles_travailleront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_work/ex_je_travaillerai_dans_un_bureau_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_tu_travailleras_dur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_il_travaillera_dans_une_usine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_nous_travaillerons_ensemble_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_vous_travaillerez_tard_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_ils_travailleront_sur_un_projet_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_work/ex_je_travaillerai_dans_un_bureau_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_tu_travailleras_dur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_il_travaillera_dans_une_usine_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_nous_travaillerons_ensemble_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_vous_travaillerez_tard_f.mp3",
+        "audio/fr/verbs/fr_audio_to_work/ex_ils_travailleront_sur_un_projet_f.mp3"
+      ]
+    }
   }
 }

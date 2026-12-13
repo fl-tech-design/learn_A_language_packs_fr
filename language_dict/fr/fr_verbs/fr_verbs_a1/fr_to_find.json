@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_find/audio_vous_avez_trouve_f.mp3",
         "audio/fr/verbs/fr_audio_to_find/audio_ils_elles_ont_trouve_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_find/ex_j_ai_trouve_ma_cle_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_tu_as_trouve_ton_portable_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_il_a_trouve_son_portefeuille_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_nous_avons_trouve_la_solution_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_vous_avez_trouve_les_cles_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_ils_ont_trouve_le_chat_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_find/ex_j_ai_trouve_ma_cle_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_tu_as_trouve_ton_portable_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_il_a_trouve_son_portefeuille_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_nous_avons_trouve_la_solution_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_vous_avez_trouve_les_cles_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_ils_ont_trouve_le_chat_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_find/audio_vous_trouvez_f.mp3",
         "audio/fr/verbs/fr_audio_to_find/audio_ils_elles_trouvent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_find/ex_je_ne_trouve_pas_ma_cle_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_tu_trouves_ton_portable_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_il_trouve_son_portefeuille_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_nous_trouvons_la_solution_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_vous_trouvez_les_cles_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_ils_trouvent_le_chat_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_find/ex_je_ne_trouve_pas_ma_cle_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_tu_trouves_ton_portable_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_il_trouve_son_portefeuille_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_nous_trouvons_la_solution_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_vous_trouvez_les_cles_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_ils_trouvent_le_chat_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_find/audio_vous_trouverez_f.mp3",
         "audio/fr/verbs/fr_audio_to_find/audio_ils_elles_trouveront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_find/ex_je_trouverai_ma_cle_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_tu_trouveras_ton_portable_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_il_trouvera_son_portefeuille_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_nous_trouverons_la_solution_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_vous_trouverez_les_cles_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_ils_trouveront_le_chat_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_find/ex_je_trouverai_ma_cle_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_tu_trouveras_ton_portable_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_il_trouvera_son_portefeuille_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_nous_trouverons_la_solution_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_vous_trouverez_les_cles_f.mp3",
+        "audio/fr/verbs/fr_audio_to_find/ex_ils_trouveront_le_chat_f.mp3"
+      ]
+    }
   }
 }

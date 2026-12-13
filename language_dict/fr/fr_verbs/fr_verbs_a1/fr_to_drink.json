@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_drink/audio_vous_buviez_f.mp3",
         "audio/fr/verbs/fr_audio_to_drink/audio_ils_elles_buvaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_drink/ex_je_buvais_de_l_eau_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_tu_buvais_du_cafe_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_il_elle_buvait_du_the_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_nous_buvions_de_la_biere_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_vous_buviez_du_vin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_ils_elles_buvaient_du_jus_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_drink/ex_je_buvais_de_l_eau_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_tu_buvais_du_cafe_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_il_elle_buvait_du_the_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_nous_buvions_de_la_biere_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_vous_buviez_du_vin_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_ils_elles_buvaient_du_jus_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_drink/audio_vous_buvez_f.mp3",
         "audio/fr/verbs/fr_audio_to_drink/audio_ils_elles_boivent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_drink/ex_je_bois_de_l_eau_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_tu_bois_du_cafe_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_il_elle_boit_du_the_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_nous_buvons_de_la_biere_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_vous_buvez_du_vin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_ils_elles_boivent_du_jus_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_drink/ex_je_bois_de_l_eau_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_tu_bois_du_cafe_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_il_elle_boit_du_the_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_nous_buvons_de_la_biere_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_vous_buvez_du_vin_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_ils_elles_boivent_du_jus_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_drink/audio_vous_boirez_f.mp3",
         "audio/fr/verbs/fr_audio_to_drink/audio_ils_elles_boiront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_drink/ex_je_boirai_de_l_eau_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_tu_boiras_du_cafe_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_il_elle_boira_du_the_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_nous_boirons_de_la_biere_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_vous_boirez_du_vin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_ils_elles_boiront_du_jus_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_drink/ex_je_boirai_de_l_eau_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_tu_boiras_du_cafe_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_il_elle_boira_du_the_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_nous_boirons_de_la_biere_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_vous_boirez_du_vin_f.mp3",
+        "audio/fr/verbs/fr_audio_to_drink/ex_ils_elles_boiront_du_jus_f.mp3"
+      ]
+    }
   }
 }

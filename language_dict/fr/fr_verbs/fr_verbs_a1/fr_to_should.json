@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_should/audio_vous_deviez_f.mp3",
         "audio/fr/verbs/fr_audio_to_should/audio_ils_elles_devaient_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_should/ex_je_devais_etudier_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_tu_devais_aider_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_il_devait_ecouter_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_nous_devions_attendre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_vous_deviez_demander_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_ils_devaient_rester_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_should/ex_je_devais_etudier_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_tu_devais_aider_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_il_devait_ecouter_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_nous_devions_attendre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_vous_deviez_demander_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_ils_devaient_rester_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_should/audio_vous_devez_f.mp3",
         "audio/fr/verbs/fr_audio_to_should/audio_ils_elles_doivent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_should/ex_je_dois_etudier_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_tu_dois_aider_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_il_doit_ecouter_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_nous_devons_attendre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_vous_devez_demander_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_ils_doivent_rester_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_should/ex_je_dois_etudier_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_tu_dois_aider_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_il_doit_ecouter_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_nous_devons_attendre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_vous_devez_demander_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_ils_doivent_rester_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_should/audio_vous_devrez_f.mp3",
         "audio/fr/verbs/fr_audio_to_should/audio_ils_elles_devront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_should/ex_je_devrai_etudier_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_tu_devras_aider_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_il_devra_ecouter_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_nous_devrons_attendre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_vous_devrez_demander_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_ils_devront_rester_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_should/ex_je_devrai_etudier_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_tu_devras_aider_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_il_devra_ecouter_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_nous_devrons_attendre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_vous_devrez_demander_f.mp3",
+        "audio/fr/verbs/fr_audio_to_should/ex_ils_devront_rester_f.mp3"
+      ]
+    }
   }
 }

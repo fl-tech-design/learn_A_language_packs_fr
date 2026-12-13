@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_make/audio_vous_avez_fait_f.mp3",
         "audio/fr/verbs/fr_audio_to_make/audio_ils_elles_ont_fait_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_make/ex_j_ai_fait_un_gateau_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_tu_as_fait_du_cafe_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_il_a_fait_le_diner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_nous_avons_fait_un_plan_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_vous_avez_fait_une_erreur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_ils_ont_fait_un_film_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_make/ex_j_ai_fait_un_gateau_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_tu_as_fait_du_cafe_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_il_a_fait_le_diner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_nous_avons_fait_un_plan_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_vous_avez_fait_une_erreur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_ils_ont_fait_un_film_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_make/audio_vous_faites_f.mp3",
         "audio/fr/verbs/fr_audio_to_make/audio_ils_elles_font_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_make/ex_je_fais_du_cafe_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_tu_fais_le_diner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_il_fait_un_plan_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_nous_faisons_un_film_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_vous_faites_une_erreur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_ils_font_du_cafe_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_make/ex_je_fais_du_cafe_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_tu_fais_le_diner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_il_fait_un_plan_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_nous_faisons_un_film_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_vous_faites_une_erreur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_ils_font_du_cafe_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_make/audio_vous_ferez_f.mp3",
         "audio/fr/verbs/fr_audio_to_make/audio_ils_elles_feront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_make/ex_je_ferai_un_gateau_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_tu_feras_du_cafe_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_il_fera_le_diner_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_nous_ferons_un_plan_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_vous_ferez_une_erreur_m.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_ils_feront_un_film_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_make/ex_je_ferai_un_gateau_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_tu_feras_du_cafe_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_il_fera_le_diner_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_nous_ferons_un_plan_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_vous_ferez_une_erreur_f.mp3",
+        "audio/fr/verbs/fr_audio_to_make/ex_ils_feront_un_film_f.mp3"
+      ]
+    }
   }
 }

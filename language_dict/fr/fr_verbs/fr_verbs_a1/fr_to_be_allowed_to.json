@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_be_allowed_to/audio_vous_aviez_le_droit_de_f.mp3",
         "audio/fr/verbs/fr_audio_to_be_allowed_to/audio_ils_elles_avaient_le_droit_de_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_j_avais_le_droit_de_partir_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_tu_avais_le_droit_de_rester_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_il_avait_le_droit_de_jouer_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_nous_avions_le_droit_de_partir_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_vous_aviez_le_droit_de_parler_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_ils_avaient_le_droit_de_rire_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_j_avais_le_droit_de_partir_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_tu_avais_le_droit_de_rester_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_il_avait_le_droit_de_jouer_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_nous_avions_le_droit_de_partir_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_vous_aviez_le_droit_de_parler_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_ils_avaient_le_droit_de_rire_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_be_allowed_to/audio_vous_avez_le_droit_de_f.mp3",
         "audio/fr/verbs/fr_audio_to_be_allowed_to/audio_ils_elles_ont_le_droit_de_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_j_ai_le_droit_de_partir_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_tu_as_le_droit_de_rester_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_il_a_le_droit_de_jouer_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_nous_avons_le_droit_de_partir_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_vous_avez_le_droit_de_parler_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_ils_ont_le_droit_de_rire_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_j_ai_le_droit_de_partir_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_tu_as_le_droit_de_rester_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_il_a_le_droit_de_jouer_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_nous_avons_le_droit_de_partir_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_vous_avez_le_droit_de_parler_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_ils_ont_le_droit_de_rire_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_be_allowed_to/audio_vous_aurez_le_droit_de_f.mp3",
         "audio/fr/verbs/fr_audio_to_be_allowed_to/audio_ils_elles_auront_le_droit_de_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_j_aurai_le_droit_de_partir_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_tu_auras_le_droit_de_rester_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_il_aura_le_droit_de_jouer_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_nous_aurons_le_droit_de_partir_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_vous_aurez_le_droit_de_parler_m.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_ils_auront_le_droit_de_rire_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_j_aurai_le_droit_de_partir_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_tu_auras_le_droit_de_rester_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_il_aura_le_droit_de_jouer_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_nous_aurons_le_droit_de_partir_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_vous_aurez_le_droit_de_parler_f.mp3",
+        "audio/fr/verbs/fr_audio_to_be_allowed_to/ex_ils_auront_le_droit_de_rire_f.mp3"
+      ]
+    }
   }
 }

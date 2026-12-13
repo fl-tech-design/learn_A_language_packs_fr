@@ -58,7 +58,25 @@
         "audio/fr/verbs/fr_audio_to_close/audio_vous_fermates_f.mp3",
         "audio/fr/verbs/fr_audio_to_close/audio_ils_elles_fermerent_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_close/ex_je_fermai_la_porte_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_tu_fermas_la_fenetre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_il_ferma_la_caisse_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_nous_fermames_le_colis_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_vous_fermates_les_portes_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_ils_fermerent_les_fenetres_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_close/ex_je_fermai_la_porte_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_tu_fermas_la_fenetre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_il_ferma_la_caisse_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_nous_fermames_le_colis_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_vous_fermates_les_portes_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_ils_fermerent_les_fenetres_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/fr/verbs/fr_audio_to_close/audio_vous_fermez_f.mp3",
         "audio/fr/verbs/fr_audio_to_close/audio_ils_elles_ferment_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_close/ex_je_ferme_la_porte_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_tu_fermes_la_fenetre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_il_ferme_la_caisse_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_nous_fermons_le_colis_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_vous_fermez_les_portes_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_ils_ferment_les_fenetres_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_close/ex_je_ferme_la_porte_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_tu_fermes_la_fenetre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_il_ferme_la_caisse_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_nous_fermons_le_colis_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_vous_fermez_les_portes_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_ils_ferment_les_fenetres_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/fr/verbs/fr_audio_to_close/audio_vous_fermerez_f.mp3",
         "audio/fr/verbs/fr_audio_to_close/audio_ils_elles_fermeront_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/fr/verbs/fr_audio_to_close/ex_je_fermerai_la_porte_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_tu_fermeras_la_fenetre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_il_fermera_la_caisse_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_nous_fermerons_le_colis_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_vous_fermerez_les_portes_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_ils_fermeront_les_fenetres_m.mp3"
+      ],
+      "female": [
+        "audio/fr/verbs/fr_audio_to_close/ex_je_fermerai_la_porte_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_tu_fermeras_la_fenetre_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_il_fermera_la_caisse_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_nous_fermerons_le_colis_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_vous_fermerez_les_portes_f.mp3",
+        "audio/fr/verbs/fr_audio_to_close/ex_ils_fermeront_les_fenetres_f.mp3"
+      ]
+    }
   }
 }
