@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_need/audio_j_avais_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_tu_avais_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_il_elle_on_avait_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_nous_avions_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_vous_aviez_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_ils_elles_avaient_besoin_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_need/audio_javais_besoin_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_need/audio_j_ai_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_tu_as_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_il_elle_on_a_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_nous_avons_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_vous_avez_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_ils_elles_ont_besoin_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_need/audio_jai_besoin_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_need/audio_j_aurai_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_tu_auras_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_il_elle_on_aura_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_nous_aurons_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_vous_aurez_besoin_m.mp3",
+        "audio/fr/verbs/fr_audio_to_need/audio_ils_elles_auront_besoin_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_need/audio_jaurai_besoin_f.mp3",

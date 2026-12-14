@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_find/audio_j_ai_trouve_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_tu_as_trouve_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_il_elle_on_a_trouve_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_nous_avons_trouve_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_vous_avez_trouve_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_ils_elles_ont_trouve_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_find/audio_jai_trouve_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_find/audio_je_trouve_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_tu_trouves_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_il_elle_on_trouve_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_nous_trouvons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_vous_trouvez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_ils_elles_trouvent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_find/audio_je_trouve_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_find/audio_je_trouverai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_tu_trouveras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_il_elle_on_trouvera_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_nous_trouverons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_vous_trouverez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_find/audio_ils_elles_trouveront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_find/audio_je_trouverai_f.mp3",

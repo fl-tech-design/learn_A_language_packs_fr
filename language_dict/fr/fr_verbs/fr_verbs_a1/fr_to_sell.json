@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_sell/audio_je_vendais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_tu_vendais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_il_elle_on_vendait_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_nous_vendions_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_vous_vendiez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_ils_elles_vendaient_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_sell/audio_je_vendais_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_sell/audio_je_vends_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_tu_vends_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_il_elle_on_vend_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_nous_vendons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_vous_vendez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_ils_elles_vendent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_sell/audio_je_vends_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_sell/audio_je_vendrai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_tu_vendras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_il_elle_on_vendra_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_nous_vendrons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_vous_vendrez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_sell/audio_ils_elles_vendront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_sell/audio_je_vendrai_f.mp3",

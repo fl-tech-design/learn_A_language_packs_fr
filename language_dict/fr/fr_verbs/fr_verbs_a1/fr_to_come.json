@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_come/audio_je_suis_venu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_tu_es_venu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_il_elle_est_venu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_nous_sommes_venus_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_vous_etes_venus_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_ils_elles_sont_venus_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_come/audio_je_suis_venu_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_come/audio_je_viens_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_tu_viens_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_il_elle_vient_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_nous_venons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_vous_venez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_ils_elles_viennent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_come/audio_je_viens_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_come/audio_je_viendrai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_tu_viendras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_il_elle_viendra_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_nous_viendrons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_vous_viendrez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_come/audio_ils_elles_viendront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_come/audio_je_viendrai_f.mp3",

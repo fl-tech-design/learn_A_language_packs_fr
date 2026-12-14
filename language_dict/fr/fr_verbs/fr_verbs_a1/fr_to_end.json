@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_end/audio_j_ai_termine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_tu_as_termine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_il_elle_a_termine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_nous_avons_termine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_vous_avez_termine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_ils_elles_ont_termine_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_end/audio_jai_termine_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_end/audio_je_termine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_tu_termines_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_il_elle_termine_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_nous_terminons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_vous_terminez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_ils_elles_terminent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_end/audio_je_termine_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_end/audio_je_terminerai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_tu_termineras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_il_elle_terminera_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_nous_terminerons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_vous_terminerez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_end/audio_ils_elles_termineront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_end/audio_je_terminerai_f.mp3",

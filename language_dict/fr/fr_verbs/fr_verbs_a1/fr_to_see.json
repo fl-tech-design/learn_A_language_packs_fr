@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_see/audio_j_ai_vu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_tu_as_vu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_il_elle_on_a_vu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_nous_avons_vu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_vous_avez_vu_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_ils_elles_ont_vu_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_see/audio_jai_vu_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_see/audio_je_vois_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_tu_vois_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_il_elle_on_voit_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_nous_voyons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_vous_voyez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_ils_elles_voient_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_see/audio_je_vois_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_see/audio_je_verrai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_tu_verras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_il_elle_on_verra_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_nous_verrons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_vous_verrez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_see/audio_ils_elles_verront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_see/audio_je_verrai_f.mp3",

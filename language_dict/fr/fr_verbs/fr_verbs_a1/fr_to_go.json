@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_go/audio_je_suis_alle_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_tu_es_alle_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_il_elle_on_est_alle_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_nous_sommes_alles_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_vous_etes_alles_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_ils_elles_sont_alles_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_go/audio_je_suis_alle_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_go/audio_je_vais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_tu_vas_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_il_elle_on_va_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_nous_allons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_vous_allez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_ils_elles_vont_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_go/audio_je_vais_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_go/audio_j_irai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_tu_iras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_il_elle_on_ira_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_nous_irons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_vous_irez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_go/audio_ils_elles_iront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_go/audio_jirai_f.mp3",

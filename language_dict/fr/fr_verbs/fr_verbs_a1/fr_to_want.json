@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_want/audio_je_voulais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_tu_voulais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_il_elle_on_voulait_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_nous_voulions_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_vous_vouliez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_ils_elles_voulaient_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_want/audio_je_voulais_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_want/audio_je_veux_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_tu_veux_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_il_elle_on_veut_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_nous_voulons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_vous_voulez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_ils_elles_veulent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_want/audio_je_veux_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_want/audio_je_voudrai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_tu_voudras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_il_elle_on_voudra_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_nous_voudrons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_vous_voudrez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_want/audio_ils_elles_voudront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_want/audio_je_voudrai_f.mp3",

@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_like/audio_j_aimais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_tu_aimais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_il_elle_aimait_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_nous_aimions_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_vous_aimiez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_ils_elles_aimaient_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_like/audio_jaimais_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_like/audio_j_aime_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_tu_aimes_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_il_elle_aime_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_nous_aimons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_vous_aimez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_ils_elles_aiment_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_like/audio_jaime_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_like/audio_j_aimerai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_tu_aimeras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_il_elle_aimera_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_nous_aimerons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_vous_aimerez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_like/audio_ils_elles_aimeront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_like/audio_jaimerai_f.mp3",

@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_should/audio_je_devais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_tu_devais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_il_elle_on_devait_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_nous_devions_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_vous_deviez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_ils_elles_devaient_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_should/audio_je_devais_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_should/audio_je_dois_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_tu_dois_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_il_elle_on_doit_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_nous_devons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_vous_devez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_ils_elles_doivent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_should/audio_je_dois_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_should/audio_je_devrai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_tu_devras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_il_elle_on_devra_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_nous_devrons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_vous_devrez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_should/audio_ils_elles_devront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_should/audio_je_devrai_f.mp3",

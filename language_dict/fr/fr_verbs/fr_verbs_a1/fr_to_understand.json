@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_understand/audio_j_ai_compris_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_tu_as_compris_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_il_elle_on_a_compris_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_nous_avons_compris_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_vous_avez_compris_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_ils_elles_ont_compris_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_understand/audio_jai_compris_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_understand/audio_je_comprends_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_tu_comprends_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_il_elle_on_comprend_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_nous_comprenons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_vous_comprenez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_ils_elles_comprennent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_understand/audio_je_comprends_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_understand/audio_je_comprendrai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_tu_comprendras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_il_elle_on_comprendra_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_nous_comprendrons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_vous_comprendrez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_understand/audio_ils_elles_comprendront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_understand/audio_je_comprendrai_f.mp3",

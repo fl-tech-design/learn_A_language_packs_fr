@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_live/audio_j_habitais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_tu_habitais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_il_elle_on_habitait_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_nous_habitions_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_vous_habitiez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_ils_elles_habitaient_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_live/audio_jhabitais_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_live/audio_j_habite_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_tu_habites_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_il_elle_on_habite_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_nous_habitons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_vous_habitez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_ils_elles_habitent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_live/audio_jhabite_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_live/audio_j_habiterai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_tu_habiteras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_il_elle_on_habitera_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_nous_habiterons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_vous_habiterez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_live/audio_ils_elles_habiteront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_live/audio_jhabiterai_f.mp3",

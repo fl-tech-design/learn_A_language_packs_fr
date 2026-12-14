@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_eat/audio_je_mangeai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_tu_mangeas_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_il_elle_mangea_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_nous_mangeames_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_vous_mangeates_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_ils_elles_mangerent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_eat/audio_je_mangeai_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_eat/audio_je_mange_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_tu_manges_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_il_elle_mange_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_nous_mangeons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_vous_mangez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_ils_elles_mangent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_eat/audio_je_mange_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_eat/audio_je_mangerai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_tu_mangeras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_il_elle_mangera_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_nous_mangerons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_vous_mangerez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_eat/audio_ils_elles_mangeront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_eat/audio_je_mangerai_f.mp3",

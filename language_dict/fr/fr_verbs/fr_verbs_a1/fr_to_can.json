@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_can/audio_je_pouvais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_tu_pouvais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_il_elle_on_pouvait_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_nous_pouvions_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_vous_pouviez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_ils_elles_pouvaient_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_can/audio_je_pouvais_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_can/audio_je_peux_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_tu_peux_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_il_elle_on_peut_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_nous_pouvons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_vous_pouvez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_ils_elles_peuvent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_can/audio_je_peux_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_can/audio_je_pourrai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_tu_pourras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_il_elle_on_pourra_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_nous_pourrons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_vous_pourrez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_can/audio_ils_elles_pourront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_can/audio_je_pourrai_f.mp3",

@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_learn/audio_j_ai_appris_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_tu_as_appris_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_il_elle_a_appris_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_nous_avons_appris_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_vous_avez_appris_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_ils_elles_ont_appris_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_learn/audio_jai_appris_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_learn/audio_j_apprends_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_tu_apprends_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_il_elle_apprend_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_nous_apprenons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_vous_apprenez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_ils_elles_apprennent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_learn/audio_japprends_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_learn/audio_j_apprendrai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_tu_apprendras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_il_elle_apprendra_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_nous_apprendrons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_vous_apprendrez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_learn/audio_ils_elles_apprendront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_learn/audio_japprendrai_f.mp3",

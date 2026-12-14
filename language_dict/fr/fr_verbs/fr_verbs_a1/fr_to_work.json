@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_work/audio_je_travaillais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_tu_travaillais_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_il_elle_on_travaillait_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_nous_travaillions_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_vous_travailliez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_ils_elles_travaillaient_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_work/audio_je_travaillais_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_work/audio_je_travaille_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_tu_travailles_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_il_elle_on_travaille_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_nous_travaillons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_vous_travaillez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_ils_elles_travaillent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_work/audio_je_travaille_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_work/audio_je_travaillerai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_tu_travailleras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_il_elle_on_travaillera_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_nous_travaillerons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_vous_travaillerez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_work/audio_ils_elles_travailleront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_work/audio_je_travaillerai_f.mp3",

@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_open/audio_j_ai_ouvert_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_tu_as_ouvert_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_il_elle_on_a_ouvert_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_nous_avons_ouvert_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_vous_avez_ouvert_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_ils_elles_ont_ouvert_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_open/audio_jai_ouvert_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_open/audio_j_ouvre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_tu_ouvres_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_il_elle_on_ouvre_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_nous_ouvrons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_vous_ouvrez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_ils_elles_ouvrent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_open/audio_jouvre_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_open/audio_j_ouvrirai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_tu_ouvriras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_il_elle_on_ouvrira_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_nous_ouvrirons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_vous_ouvrirez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_open/audio_ils_elles_ouvriront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_open/audio_jouvrirai_f.mp3",

@@ -43,12 +43,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_close/audio_je_fermai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_tu_fermas_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_il_elle_ferma_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_nous_fermames_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_vous_fermates_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_ils_elles_fermerent_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_close/audio_je_fermai_f.mp3",
@@ -121,12 +121,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_close/audio_je_ferme_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_tu_fermes_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_il_elle_ferme_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_nous_fermons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_vous_fermez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_ils_elles_ferment_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_close/audio_je_ferme_f.mp3",
@@ -199,12 +199,12 @@
     ],
     "audio": [
       [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "audio/fr/verbs/fr_audio_to_close/audio_je_fermerai_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_tu_fermeras_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_il_elle_fermera_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_nous_fermerons_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_vous_fermerez_m.mp3",
+        "audio/fr/verbs/fr_audio_to_close/audio_ils_elles_fermeront_m.mp3"
       ],
       [
         "audio/fr/verbs/fr_audio_to_close/audio_je_fermerai_f.mp3",
