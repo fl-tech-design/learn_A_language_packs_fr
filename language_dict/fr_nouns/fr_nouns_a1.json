@@ -13,12 +13,18 @@
         "Je connais l'homme."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_homme_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_homme_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_hommes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_hommes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_homme_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_homme_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_homme_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_homme_ex2_f.mp3"
@@ -35,12 +41,18 @@
         "La femme habite ici."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_femme_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_femme_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_femmes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_femmes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_femme_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_femme_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_femme_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_femme_ex2_f.mp3"
@@ -57,12 +69,18 @@
         "Je vois un enfant."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_enfant_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_enfant_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_enfants_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_enfants_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_enfant_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_enfant_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_enfant_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_enfant_ex2_f.mp3"
@@ -79,12 +97,18 @@
         "La famille habite à Berlin."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_famille_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_famille_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_familles_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_familles_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_famille_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_famille_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_famille_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_famille_ex2_f.mp3"
@@ -101,12 +125,18 @@
         "Mon ami vient d'Espagne."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_ami_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_ami_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_amis_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_amis_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_ami_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_ami_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_ami_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_ami_ex2_f.mp3"
@@ -123,12 +153,18 @@
         "Je rencontre mon amie."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_amie_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_amie_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_amies_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_amies_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_amie_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_amie_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_amie_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_amie_ex2_f.mp3"
@@ -145,12 +181,18 @@
         "Le père cuisine aujourd'hui."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_pere_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_pere_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_peres_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_peres_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_pere_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_pere_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_pere_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_pere_ex2_f.mp3"
@@ -167,12 +209,18 @@
         "La mère lit un livre."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_mere_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_mere_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_meres_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_meres_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_mere_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_mere_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_mere_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_mere_ex2_f.mp3"
@@ -189,12 +237,18 @@
         "J'ai un frère."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_frere_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_frere_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_freres_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_freres_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_frere_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_frere_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_frere_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_frere_ex2_f.mp3"
@@ -211,12 +265,18 @@
         "J'aime ma sœur."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_soeur_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_soeur_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_soeurs_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_soeurs_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_soeur_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_soeur_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_soeur_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_soeur_ex2_f.mp3"
@@ -233,12 +293,18 @@
         "C'est mon fils."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_fils_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_fils_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_fils_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_fils_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_fils_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_fils_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_fils_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_fils_ex2_f.mp3"
@@ -256,12 +322,18 @@
         "Elle a une fille."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_fille_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_fille_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_filles_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_filles_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_fille_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_fille_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_fille_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_fille_ex2_f.mp3"
@@ -278,12 +350,18 @@
         "Le garçon aime jouer."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_garcon_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_garcon_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_garcons_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_garcons_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_garcon_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_garcon_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_garcon_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_garcon_ex2_f.mp3"
@@ -301,12 +379,18 @@
         "Je connais la fille."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_fille_people_14_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_fille_people_14_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_filles_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_filles_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_fille_people_14_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_fille_people_14_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_fille_people_14_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_fille_people_14_ex2_f.mp3"
@@ -323,12 +407,18 @@
         "Le voisin m'aide."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_voisin_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_voisin_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_voisins_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_voisins_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_voisin_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_voisin_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_voisin_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_voisin_ex2_f.mp3"
@@ -345,12 +435,18 @@
         "Je cherche un appartement."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_appartement_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_appartement_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_appartements_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_appartements_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_appartement_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_appartement_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_appartement_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_appartement_ex2_f.mp3"
@@ -367,12 +463,18 @@
         "Nous avons une maison."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_maison_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_maison_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_maisons_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_maisons_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_maison_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_maison_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_maison_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_maison_ex2_f.mp3"
@@ -389,12 +491,18 @@
         "La chambre a une fenêtre."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_chambre_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_chambre_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_chambres_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_chambres_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_chambre_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_chambre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_chambre_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_chambre_ex2_f.mp3"
@@ -411,12 +519,18 @@
         "Je cuisine dans la cuisine."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_cuisine_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_cuisine_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_cuisines_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_cuisines_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_cuisine_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_cuisine_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_cuisine_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_cuisine_ex2_f.mp3"
@@ -433,12 +547,18 @@
         "Je nettoie la salle de bain."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_salle_de_bain_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_salle_de_bain_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_salles_de_bain_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_salles_de_bain_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_salle_de_bain_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_salle_de_bain_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_salle_de_bain_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_salle_de_bain_ex2_f.mp3"
@@ -455,12 +575,18 @@
         "Je dors dans la chambre à coucher."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_chambre_a_coucher_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_chambre_a_coucher_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_chambres_a_coucher_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_chambres_a_coucher_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_chambre_a_coucher_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_chambre_a_coucher_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_chambre_a_coucher_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_chambre_a_coucher_ex2_f.mp3"
@@ -477,12 +603,18 @@
         "Nous nous asseyons dans le salon."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_salon_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_salon_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_salons_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_salons_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_salon_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_salon_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_salon_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_salon_ex2_f.mp3"
@@ -499,12 +631,18 @@
         "Le livre est sur la table."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_table_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_table_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_tables_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_tables_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_table_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_table_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_table_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_table_ex2_f.mp3"
@@ -521,12 +659,18 @@
         "Je m'assois sur la chaise."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_chaise_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_chaise_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_chaises_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_chaises_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_chaise_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_chaise_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_chaise_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_chaise_ex2_f.mp3"
@@ -543,12 +687,18 @@
         "Je vais au lit."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_lit_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_lit_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_lits_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_lits_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_lit_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_lit_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_lit_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_lit_ex2_f.mp3"
@@ -565,12 +715,18 @@
         "Les vêtements sont dans l'armoire."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_armoire_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_armoire_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_armoires_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_armoires_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_armoire_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_armoire_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_armoire_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_armoire_ex2_f.mp3"
@@ -587,12 +743,18 @@
         "Nous nous asseyons sur le canapé."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_canape_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_canape_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_canapes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_canapes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_canape_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_canape_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_canape_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_canape_ex2_f.mp3"
@@ -609,12 +771,18 @@
         "La lampe est sur la table."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_lampe_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_lampe_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_lampes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_lampes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_lampe_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_lampe_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_lampe_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_lampe_ex2_f.mp3"
@@ -631,12 +799,18 @@
         "Ferme la porte, s'il te plaît."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_porte_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_porte_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_portes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_portes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_porte_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_porte_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_porte_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_porte_ex2_f.mp3"
@@ -653,12 +827,18 @@
         "Ouvre la fenêtre, s'il te plaît."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_fenetre_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_fenetre_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_fenetres_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_fenetres_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_fenetre_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_fenetre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_fenetre_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_fenetre_ex2_f.mp3"
@@ -675,12 +855,18 @@
         "J'aime m'asseoir sur le balcon."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_balcon_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_balcon_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_balcons_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_balcons_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_balcon_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_balcon_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_balcon_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_balcon_ex2_f.mp3"
@@ -697,12 +883,18 @@
         "Les enfants jouent dans le jardin."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_jardin_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_jardin_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_jardins_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_jardins_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_jardin_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_jardin_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_jardin_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_jardin_ex2_f.mp3"
@@ -719,12 +911,18 @@
         "Je paie le loyer à la fin du mois."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_loyer_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_loyer_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_loyers_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_loyers_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_loyer_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_loyer_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_loyer_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_loyer_ex2_f.mp3"
@@ -741,12 +939,18 @@
         "J'achète du pain à la boulangerie."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_pain_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_pain_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_pains_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_pains_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_pain_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_pain_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_pain_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_pain_ex2_f.mp3"
@@ -763,12 +967,18 @@
         "Je mange du pain avec du fromage."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_fromage_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_fromage_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_fromages_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_fromages_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_fromage_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_fromage_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_fromage_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_fromage_ex2_f.mp3"
@@ -785,12 +995,18 @@
         "Je mange une pomme chaque jour."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_pomme_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_pomme_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_pommes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_pommes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_pomme_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_pomme_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_pomme_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_pomme_ex2_f.mp3"
@@ -807,12 +1023,18 @@
         "J'achète trois bananes."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_banane_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_banane_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_bananes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_bananes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_banane_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_banane_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_banane_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_banane_ex2_f.mp3"
@@ -830,9 +1052,14 @@
         "Je bois beaucoup d'eau."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_eau_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_eau_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_eau_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_eau_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_eau_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_eau_ex2_f.mp3"
@@ -850,9 +1077,14 @@
         "Je voudrais un café, s'il vous plaît."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_cafe_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_cafe_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_cafe_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_cafe_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_cafe_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_cafe_ex2_f.mp3"
@@ -869,12 +1101,18 @@
         "J'aime boire du thé."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_the_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_the_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_thes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_thes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_the_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_the_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_the_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_the_ex2_f.mp3"
@@ -892,9 +1130,14 @@
         "J'ai besoin de lait pour le gâteau."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_lait_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_lait_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_lait_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_lait_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_lait_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_lait_ex2_f.mp3"
@@ -911,12 +1154,18 @@
         "Je mange deux œufs au petit-déjeuner."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_oeuf_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_oeuf_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_oeufs_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_oeufs_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_oeuf_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_oeuf_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_oeuf_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_oeuf_ex2_f.mp3"
@@ -933,12 +1182,18 @@
         "J'aime manger du poisson."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_poisson_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_poisson_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_poissons_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_poissons_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_poisson_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_poisson_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_poisson_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_poisson_ex2_f.mp3"
@@ -956,9 +1211,14 @@
         "Je ne mange pas de viande."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_viande_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_viande_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_viande_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_viande_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_viande_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_viande_ex2_f.mp3"
@@ -975,12 +1235,18 @@
         "Je prends la salade."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_salade_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_salade_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_salades_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_salades_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_salade_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_salade_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_salade_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_salade_ex2_f.mp3"
@@ -997,12 +1263,18 @@
         "La soupe est bonne."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_soupe_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_soupe_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_soupes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_soupes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_soupe_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_soupe_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_soupe_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_soupe_ex2_f.mp3"
@@ -1019,12 +1291,18 @@
         "Je fais un gâteau."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_gateau_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_gateau_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_gateaux_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_gateaux_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_gateau_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_gateau_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_gateau_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_gateau_ex2_f.mp3"
@@ -1042,9 +1320,14 @@
         "Je voudrais une glace, s'il vous plaît."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_glace_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_glace_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_glace_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_glace_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_glace_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_glace_ex2_f.mp3"
@@ -1062,9 +1345,14 @@
         "Je mange beaucoup de fruits."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_les_fruits_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_fruits_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_les_fruits_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_les_fruits_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_les_fruits_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_les_fruits_ex2_f.mp3"
@@ -1082,9 +1370,14 @@
         "J'achète des légumes au marché."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_les_legumes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_legumes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_les_legumes_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_les_legumes_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_les_legumes_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_les_legumes_ex2_f.mp3"
@@ -1101,12 +1394,18 @@
         "Je bois un jus."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_jus_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_jus_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_jus_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_jus_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_jus_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_jus_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_jus_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_jus_ex2_f.mp3"
@@ -1123,12 +1422,18 @@
         "Je vais au travail."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_travail_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_travail_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_travaux_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_travaux_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_travail_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_travail_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_travail_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_travail_ex2_f.mp3"
@@ -1145,12 +1450,18 @@
         "Mon métier est professeur."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_metier_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_metier_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_metiers_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_metiers_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_metier_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_metier_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_metier_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_metier_ex2_f.mp3"
@@ -1167,12 +1478,18 @@
         "Je travaille au bureau."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_bureau_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_bureau_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_bureaux_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_bureaux_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_bureau_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_bureau_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_bureau_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_bureau_ex2_f.mp3"
@@ -1189,12 +1506,18 @@
         "Le rendez-vous est important."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_rendez_vous_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_rendez_vous_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_rendez_vous_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_rendez_vous_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_rendez_vous_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_rendez_vous_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_rendez_vous_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_rendez_vous_ex2_f.mp3"
@@ -1211,12 +1534,18 @@
         "La pause est à 12 heures."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_pause_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_pause_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_pauses_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_pauses_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_pause_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_pause_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_pause_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_pause_ex2_f.mp3"
@@ -1233,12 +1562,18 @@
         "Je travaille sur l'ordinateur."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_ordinateur_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_ordinateur_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_ordinateurs_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_ordinateurs_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_ordinateur_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_ordinateur_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_ordinateur_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_ordinateur_ex2_f.mp3"
@@ -1255,12 +1590,18 @@
         "Mon téléphone est cassé."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_telephone_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_telephone_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_telephones_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_telephones_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_telephone_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_telephone_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_telephone_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_telephone_ex2_f.mp3"
@@ -1277,12 +1618,18 @@
         "J'ai reçu un e-mail."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_e_mail_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_e_mail_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_e_mails_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_e_mails_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_e_mail_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_e_mail_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_e_mail_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_e_mail_ex2_f.mp3"
@@ -1299,12 +1646,18 @@
         "J'ai un bon jour."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_jour_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_jour_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_jours_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_jours_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_jour_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_jour_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_jour_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_jour_ex2_f.mp3"
@@ -1321,12 +1674,18 @@
         "Je travaille cinq jours par semaine."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_semaine_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_semaine_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_semaines_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_semaines_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_semaine_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_semaine_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_semaine_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_semaine_ex2_f.mp3"
@@ -1343,12 +1702,18 @@
         "Je paie le loyer chaque mois."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_mois_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_mois_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_mois_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_mois_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_mois_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_mois_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_mois_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_mois_ex2_f.mp3"
@@ -1365,12 +1730,18 @@
         "J'apprends l'allemand depuis un an."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_annee_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_annee_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_annees_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_annees_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_annee_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_annee_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_annee_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_annee_ex2_f.mp3"
@@ -1387,12 +1758,18 @@
         "Quelle heure est-il ?"
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_l_horloge_m.mp3",
         "female": "audio/fr/nouns/fr_noun_l_horloge_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_horloges_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_horloges_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_l_horloge_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_l_horloge_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_l_horloge_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_l_horloge_ex2_f.mp3"
@@ -1409,12 +1786,18 @@
         "Le matin, je bois du café."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_matin_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_matin_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_matins_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_matins_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_matin_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_matin_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_matin_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_matin_ex2_f.mp3"
@@ -1431,12 +1814,18 @@
         "Le soir, je regarde la télé."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_soir_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_soir_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_soirs_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_soirs_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_soir_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_soir_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_soir_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_soir_ex2_f.mp3"
@@ -1454,9 +1843,14 @@
         "Je fais du sport tous les jours."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_sport_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_sport_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_sport_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_sport_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_sport_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_sport_ex2_f.mp3"
@@ -1473,12 +1867,18 @@
         "Nous allons au cinéma."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_cinema_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_cinema_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_cinemas_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_cinemas_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_cinema_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_cinema_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_cinema_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_cinema_ex2_f.mp3"
@@ -1496,9 +1896,14 @@
         "J'aime écouter de la musique."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_musique_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_musique_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_musique_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_musique_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_musique_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_musique_ex2_f.mp3"
@@ -1515,12 +1920,18 @@
         "Nous allons au parc."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_parc_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_parc_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_parcs_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_parcs_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_parc_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_parc_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_parc_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_parc_ex2_f.mp3"
@@ -1538,9 +1949,14 @@
         "Quel temps fait-il aujourd'hui ?"
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_temps_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_temps_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_temps_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_temps_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_temps_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_temps_ex2_f.mp3"
@@ -1557,12 +1973,18 @@
         "Je lis un livre."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_livre_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_livre_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_livres_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_livres_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_livre_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_livre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_livre_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_livre_ex2_f.mp3"
@@ -1579,12 +2001,18 @@
         "Je regarde un film."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_film_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_film_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_films_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_films_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_film_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_film_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_film_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_film_ex2_f.mp3"
@@ -1601,12 +2029,18 @@
         "Nous jouons à un jeu."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_jeu_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_jeu_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_jeux_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_jeux_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_jeu_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_jeu_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_jeu_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_jeu_ex2_f.mp3"
@@ -1623,12 +2057,18 @@
         "Les enfants jouent avec le ballon."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_ballon_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_ballon_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_ballons_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_ballons_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_ballon_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_ballon_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_ballon_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_ballon_ex2_f.mp3"
@@ -1645,12 +2085,18 @@
         "Je fais du vélo."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_velo_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_velo_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_velos_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_velos_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_velo_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_velo_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_velo_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_velo_ex2_f.mp3"
@@ -1667,12 +2113,18 @@
         "Nous nageons dans le lac."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_lac_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_lac_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_lacs_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_lacs_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_lac_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_lac_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_lac_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_lac_ex2_f.mp3"
@@ -1689,12 +2141,18 @@
         "Nous faisons de la randonnée en montagne."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_montagne_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_montagne_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_montagnes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_montagnes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_montagne_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_montagne_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_montagne_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_montagne_ex2_f.mp3"
@@ -1711,12 +2169,18 @@
         "J'habite dans une petite ville."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_ville_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_ville_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_villes_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_villes_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_ville_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_ville_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_ville_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_ville_ex2_f.mp3"
@@ -1733,12 +2197,18 @@
         "Je viens d'un pays chaud."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_le_pays_m.mp3",
         "female": "audio/fr/nouns/fr_noun_le_pays_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_pays_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_pays_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_le_pays_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_le_pays_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_le_pays_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_le_pays_ex2_f.mp3"
@@ -1755,12 +2225,18 @@
         "J'habite dans cette rue."
       ],
       "audio": {
+        "male": "audio/fr/nouns/fr_noun_la_rue_m.mp3",
         "female": "audio/fr/nouns/fr_noun_la_rue_f.mp3"
       },
       "plural_audio": {
+        "male": "audio/fr/nouns/fr_noun_les_rues_m.mp3",
         "female": "audio/fr/nouns/fr_noun_les_rues_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/nouns/fr_noun_la_rue_ex1_m.mp3",
+          "audio/fr/nouns/fr_noun_la_rue_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/nouns/fr_noun_la_rue_ex1_f.mp3",
           "audio/fr/nouns/fr_noun_la_rue_ex2_f.mp3"

@@ -11,10 +11,14 @@
         "comparative": "plus grand",
         "superlative": "le plus grand",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_grand_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_grand_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_grand_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_grand_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_grand_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_grand_ex2_f.mp3"
@@ -33,10 +37,14 @@
         "comparative": "plus petit",
         "superlative": "le plus petit",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_petit_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_petit_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_petit_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_petit_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_petit_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_petit_ex2_f.mp3"
@@ -55,10 +63,14 @@
         "comparative": "plus long",
         "superlative": "le plus long",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_long_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_long_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_long_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_long_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_long_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_long_ex2_f.mp3"
@@ -77,10 +89,14 @@
         "comparative": "plus court",
         "superlative": "le plus court",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_court_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_court_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_court_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_court_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_court_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_court_ex2_f.mp3"
@@ -99,10 +115,14 @@
         "comparative": "plus haut",
         "superlative": "le plus haut",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_haut_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_haut_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_haut_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_haut_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_haut_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_haut_ex2_f.mp3"
@@ -121,10 +141,14 @@
         "comparative": "plus bas",
         "superlative": "le plus bas",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_bas_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_bas_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_bas_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_bas_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_bas_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_bas_ex2_f.mp3"
@@ -143,10 +167,14 @@
         "comparative": "plus profond",
         "superlative": "le plus profond",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_profond_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_profond_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_profond_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_profond_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_profond_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_profond_ex2_f.mp3"
@@ -165,10 +193,14 @@
         "comparative": "plus large",
         "superlative": "le plus large",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_large_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_large_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_large_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_large_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_large_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_large_ex2_f.mp3"
@@ -187,10 +219,14 @@
         "comparative": "plus étroit",
         "superlative": "le plus étroit",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_etroit_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_etroit_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_etroit_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_etroit_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_etroit_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_etroit_ex2_f.mp3"
@@ -209,10 +245,14 @@
         "comparative": "plus épais",
         "superlative": "le plus épais",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_epais_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_epais_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_epais_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_epais_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_epais_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_epais_ex2_f.mp3"
@@ -231,10 +271,14 @@
         "comparative": "plus mince",
         "superlative": "le plus mince",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_mince_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_mince_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_mince_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_mince_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_mince_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_mince_ex2_f.mp3"
@@ -253,10 +297,14 @@
         "comparative": "plus éloigné",
         "superlative": "le plus éloigné",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_eloigne_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_eloigne_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_eloigne_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_eloigne_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_eloigne_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_eloigne_ex2_f.mp3"
@@ -275,10 +323,14 @@
         "comparative": "plus serré",
         "superlative": "le plus serré",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_serre_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_serre_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_serre_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_serre_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_serre_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_serre_ex2_f.mp3"
@@ -297,10 +349,14 @@
         "comparative": "plus léger",
         "superlative": "le plus léger",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_leger_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_leger_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_leger_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_leger_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_leger_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_leger_ex2_f.mp3"
@@ -319,10 +375,14 @@
         "comparative": "plus lourd",
         "superlative": "le plus lourd",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_lourd_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_lourd_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_lourd_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_lourd_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_lourd_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_lourd_ex2_f.mp3"
@@ -341,10 +401,14 @@
         "comparative": "meilleur",
         "superlative": "le meilleur",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_bon_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_bon_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_bon_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_bon_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_bon_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_bon_ex2_f.mp3"
@@ -363,10 +427,14 @@
         "comparative": "pire",
         "superlative": "le pire",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_mauvais_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_mauvais_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_mauvais_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_mauvais_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_mauvais_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_mauvais_ex2_f.mp3"
@@ -384,10 +452,14 @@
         "opposite": "cher",
         "note": "invariable, kein Komparativ/Superlativ im A1-Kontext",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_bon_marche_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_bon_marche_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_bon_marche_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_bon_marche_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_bon_marche_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_bon_marche_ex2_f.mp3"
@@ -406,10 +478,14 @@
         "comparative": "plus cher",
         "superlative": "le plus cher",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_cher_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_cher_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_cher_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_cher_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_cher_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_cher_ex2_f.mp3"
@@ -428,10 +504,14 @@
         "comparative": "plus facile",
         "superlative": "le plus facile",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_facile_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_facile_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_facile_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_facile_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_facile_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_facile_ex2_f.mp3"
@@ -450,10 +530,14 @@
         "comparative": "plus difficile",
         "superlative": "le plus difficile",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_difficile_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_difficile_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_difficile_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_difficile_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_difficile_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_difficile_ex2_f.mp3"
@@ -472,10 +556,14 @@
         "comparative": "plus important",
         "superlative": "le plus important",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_important_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_important_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_important_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_important_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_important_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_important_ex2_f.mp3"
@@ -492,10 +580,14 @@
         ],
         "opposite": "faux",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_correct_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_correct_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_correct_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_correct_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_correct_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_correct_ex2_f.mp3"
@@ -512,10 +604,14 @@
         ],
         "opposite": "correct",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_faux_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_faux_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_faux_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_faux_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_faux_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_faux_ex2_f.mp3"
@@ -534,10 +630,14 @@
         "comparative": "plus beau",
         "superlative": "le plus beau",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_beau_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_beau_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_beau_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_beau_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_beau_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_beau_ex2_f.mp3"
@@ -556,10 +656,14 @@
         "comparative": "plus laid",
         "superlative": "le plus laid",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_laid_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_laid_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_laid_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_laid_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_laid_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_laid_ex2_f.mp3"
@@ -578,10 +682,14 @@
         "comparative": "plus intéressant",
         "superlative": "le plus intéressant",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_interessant_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_interessant_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_interessant_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_interessant_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_interessant_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_interessant_ex2_f.mp3"
@@ -600,10 +708,14 @@
         "comparative": "plus ennuyeux",
         "superlative": "le plus ennuyeux",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_ennuyeux_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_ennuyeux_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_ennuyeux_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_ennuyeux_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_ennuyeux_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_ennuyeux_ex2_f.mp3"
@@ -622,10 +734,14 @@
         "comparative": "plus confortable",
         "superlative": "le plus confortable",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_confortable_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_confortable_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_confortable_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_confortable_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_confortable_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_confortable_ex2_f.mp3"
@@ -644,10 +760,14 @@
         "comparative": "plus pratique",
         "superlative": "le plus pratique",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_pratique_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_pratique_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_pratique_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_pratique_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_pratique_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_pratique_ex2_f.mp3"
@@ -666,10 +786,14 @@
         "comparative": "plus vieux",
         "superlative": "le plus vieux",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_vieux_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_vieux_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_vieux_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_vieux_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_vieux_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_vieux_ex2_f.mp3"
@@ -688,10 +812,14 @@
         "comparative": "plus jeune",
         "superlative": "le plus jeune",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_jeune_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_jeune_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_jeune_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_jeune_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_jeune_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_jeune_ex2_f.mp3"
@@ -710,10 +838,14 @@
         "comparative": "plus nouveau",
         "superlative": "le plus nouveau",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_nouveau_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_nouveau_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_nouveau_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_nouveau_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_nouveau_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_nouveau_ex2_f.mp3"
@@ -730,10 +862,14 @@
         ],
         "opposite": "inachevé",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_fini_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_fini_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_fini_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_fini_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_fini_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_fini_ex2_f.mp3"
@@ -750,10 +886,14 @@
         ],
         "opposite": "entier",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_casse_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_casse_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_casse_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_casse_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_casse_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_casse_ex2_f.mp3"
@@ -770,10 +910,14 @@
         ],
         "opposite": "fermé",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_ouvert_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_ouvert_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_ouvert_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_ouvert_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_ouvert_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_ouvert_ex2_f.mp3"
@@ -790,10 +934,14 @@
         ],
         "opposite": "ouvert",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_ferme_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_ferme_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_ferme_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_ferme_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_ferme_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_ferme_ex2_f.mp3"
@@ -812,10 +960,14 @@
         "comparative": "plus libre",
         "superlative": "le plus libre",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_libre_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_libre_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_libre_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_libre_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_libre_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_libre_ex2_f.mp3"
@@ -832,10 +984,14 @@
         ],
         "opposite": "libre",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_occupe_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_occupe_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_occupe_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_occupe_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_occupe_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_occupe_ex2_f.mp3"
@@ -854,10 +1010,14 @@
         "comparative": "plus plein",
         "superlative": "le plus plein",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_plein_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_plein_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_plein_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_plein_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_plein_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_plein_ex2_f.mp3"
@@ -876,10 +1036,14 @@
         "comparative": "plus vide",
         "superlative": "le plus vide",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_vide_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_vide_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_vide_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_vide_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_vide_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_vide_ex2_f.mp3"
@@ -898,10 +1062,14 @@
         "comparative": "plus propre",
         "superlative": "le plus propre",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_propre_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_propre_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_propre_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_propre_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_propre_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_propre_ex2_f.mp3"
@@ -920,10 +1088,14 @@
         "comparative": "plus sale",
         "superlative": "le plus sale",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_sale_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_sale_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_sale_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_sale_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_sale_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_sale_ex2_f.mp3"
@@ -940,10 +1112,14 @@
         ],
         "opposite": "célibataire",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_marie_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_marie_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_marie_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_marie_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_marie_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_marie_ex2_f.mp3"
@@ -960,10 +1136,14 @@
         ],
         "opposite": "marié",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_celibataire_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_celibataire_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_celibataire_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_celibataire_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_celibataire_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_celibataire_ex2_f.mp3"
@@ -982,10 +1162,14 @@
         "comparative": "plus chaud",
         "superlative": "le plus chaud",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_chaud_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_chaud_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_chaud_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_chaud_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_chaud_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_chaud_ex2_f.mp3"
@@ -1004,10 +1188,14 @@
         "comparative": "plus froid",
         "superlative": "le plus froid",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_froid_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_froid_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_froid_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_froid_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_froid_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_froid_ex2_f.mp3"
@@ -1026,10 +1214,14 @@
         "comparative": "plus brûlant",
         "superlative": "le plus brûlant",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_brulant_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_brulant_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_brulant_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_brulant_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_brulant_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_brulant_ex2_f.mp3"
@@ -1048,10 +1240,14 @@
         "comparative": "plus frais",
         "superlative": "le plus frais",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_frais_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_frais_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_frais_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_frais_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_frais_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_frais_ex2_f.mp3"
@@ -1070,10 +1266,14 @@
         "comparative": "plus mouillé",
         "superlative": "le plus mouillé",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_mouille_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_mouille_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_mouille_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_mouille_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_mouille_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_mouille_ex2_f.mp3"
@@ -1092,10 +1292,14 @@
         "comparative": "plus sec",
         "superlative": "le plus sec",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_sec_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_sec_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_sec_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_sec_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_sec_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_sec_ex2_f.mp3"
@@ -1114,10 +1318,14 @@
         "comparative": "plus lumineux",
         "superlative": "le plus lumineux",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_lumineux_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_lumineux_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_lumineux_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_lumineux_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_lumineux_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_lumineux_ex2_f.mp3"
@@ -1136,10 +1344,14 @@
         "comparative": "plus sombre",
         "superlative": "le plus sombre",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_sombre_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_sombre_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_sombre_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_sombre_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_sombre_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_sombre_ex2_f.mp3"
@@ -1158,10 +1370,14 @@
         "comparative": "plus bruyant",
         "superlative": "le plus bruyant",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_bruyant_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_bruyant_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_bruyant_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_bruyant_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_bruyant_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_bruyant_ex2_f.mp3"
@@ -1180,10 +1396,14 @@
         "comparative": "plus silencieux",
         "superlative": "le plus silencieux",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_silencieux_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_silencieux_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_silencieux_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_silencieux_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_silencieux_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_silencieux_ex2_f.mp3"
@@ -1202,10 +1422,14 @@
         "comparative": "plus sain",
         "superlative": "le plus sain",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_sain_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_sain_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_sain_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_sain_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_sain_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_sain_ex2_f.mp3"
@@ -1224,10 +1448,14 @@
         "comparative": "plus malade",
         "superlative": "le plus malade",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_malade_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_malade_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_malade_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_malade_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_malade_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_malade_ex2_f.mp3"
@@ -1247,10 +1475,14 @@
         "comparative": "plus affamé",
         "superlative": "le plus affamé",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_affame_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_affame_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_affame_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_affame_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_affame_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_affame_ex2_f.mp3"
@@ -1269,10 +1501,14 @@
         "comparative": "plus assoiffé",
         "superlative": "le plus assoiffé",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_assoiffe_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_assoiffe_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_assoiffe_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_assoiffe_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_assoiffe_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_assoiffe_ex2_f.mp3"
@@ -1291,10 +1527,14 @@
         "comparative": "plus fatigué",
         "superlative": "le plus fatigué",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_fatigue_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_fatigue_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_fatigue_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_fatigue_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_fatigue_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_fatigue_ex2_f.mp3"
@@ -1314,10 +1554,14 @@
         "comparative": "plus tardif",
         "superlative": "le plus tardif",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_tardif_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_tardif_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_tardif_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_tardif_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_tardif_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_tardif_ex2_f.mp3"
@@ -1337,10 +1581,14 @@
         "comparative": "plus précoce",
         "superlative": "le plus précoce",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_precoce_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_precoce_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_precoce_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_precoce_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_precoce_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_precoce_ex2_f.mp3"
@@ -1359,10 +1607,14 @@
         "comparative": "plus rapide",
         "superlative": "le plus rapide",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_rapide_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_rapide_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_rapide_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_rapide_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_rapide_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_rapide_ex2_f.mp3"
@@ -1381,10 +1633,14 @@
         "comparative": "plus lent",
         "superlative": "le plus lent",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_lent_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_lent_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_lent_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_lent_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_lent_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_lent_ex2_f.mp3"
@@ -1403,10 +1659,14 @@
         "comparative": "plus aimable",
         "superlative": "le plus aimable",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_aimable_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_aimable_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_aimable_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_aimable_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_aimable_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_aimable_ex2_f.mp3"
@@ -1426,10 +1686,14 @@
         "comparative": "plus sympa",
         "superlative": "le plus sympa",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_sympa_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_sympa_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_sympa_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_sympa_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_sympa_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_sympa_ex2_f.mp3"
@@ -1448,10 +1712,14 @@
         "comparative": "plus amusant",
         "superlative": "le plus amusant",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_amusant_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_amusant_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_amusant_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_amusant_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_amusant_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_amusant_ex2_f.mp3"
@@ -1470,10 +1738,14 @@
         "comparative": "plus triste",
         "superlative": "le plus triste",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_triste_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_triste_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_triste_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_triste_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_triste_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_triste_ex2_f.mp3"
@@ -1492,10 +1764,14 @@
         "comparative": "plus heureux",
         "superlative": "le plus heureux",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_heureux_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_heureux_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_heureux_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_heureux_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_heureux_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_heureux_ex2_f.mp3"
@@ -1514,10 +1790,14 @@
         "comparative": "plus méchant",
         "superlative": "le plus méchant",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_mechant_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_mechant_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_mechant_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_mechant_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_mechant_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_mechant_ex2_f.mp3"
@@ -1536,10 +1816,14 @@
         "comparative": "plus calme",
         "superlative": "le plus calme",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_calme_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_calme_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_calme_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_calme_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_calme_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_calme_ex2_f.mp3"
@@ -1557,10 +1841,14 @@
         "comparative": "plus délicieux",
         "superlative": "le plus délicieux",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_delicieux_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_delicieux_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_delicieux_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_delicieux_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_delicieux_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_delicieux_ex2_f.mp3"
@@ -1579,10 +1867,14 @@
         "comparative": "plus sucré",
         "superlative": "le plus sucré",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_sucre_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_sucre_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_sucre_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_sucre_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_sucre_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_sucre_ex2_f.mp3"
@@ -1601,10 +1893,14 @@
         "comparative": "plus salé",
         "superlative": "le plus salé",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_sale_salty_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_sale_salty_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_sale_salty_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_sale_salty_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_sale_salty_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_sale_salty_ex2_f.mp3"
@@ -1623,10 +1919,14 @@
         "comparative": "plus acide",
         "superlative": "le plus acide",
         "audio": {
-            "male": "",
+            "male": "audio/fr/adjectives/fr_audio_acide_m.mp3",
             "female": "audio/fr/adjectives/fr_audio_acide_f.mp3"
         },
         "examples_audio": {
+            "male": [
+                "audio/fr/adjectives/fr_audio_acide_ex1_m.mp3",
+                "audio/fr/adjectives/fr_audio_acide_ex2_m.mp3"
+            ],
             "female": [
                 "audio/fr/adjectives/fr_audio_acide_ex1_f.mp3",
                 "audio/fr/adjectives/fr_audio_acide_ex2_f.mp3"

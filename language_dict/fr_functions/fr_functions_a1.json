@@ -12,9 +12,14 @@
         "La température est de zéro degré."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_zero_m.mp3",
         "female": "audio/fr/functions/fr_func_zero_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_zero_ex1_m.mp3",
+          "audio/fr/functions/fr_func_zero_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_zero_ex1_f.mp3",
           "audio/fr/functions/fr_func_zero_ex2_f.mp3"
@@ -31,9 +36,14 @@
         "Un plus un font deux."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_un_m.mp3",
         "female": "audio/fr/functions/fr_func_un_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_un_ex1_m.mp3",
+          "audio/fr/functions/fr_func_un_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_un_ex1_f.mp3",
           "audio/fr/functions/fr_func_un_ex2_f.mp3"
@@ -49,9 +59,14 @@
         "Deux cafés, s'il vous plaît."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_deux_m.mp3",
         "female": "audio/fr/functions/fr_func_deux_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_deux_ex1_m.mp3",
+          "audio/fr/functions/fr_func_deux_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_deux_ex1_f.mp3",
           "audio/fr/functions/fr_func_deux_ex2_f.mp3"
@@ -67,9 +82,14 @@
         "J'habite dans la chambre trois."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_trois_m.mp3",
         "female": "audio/fr/functions/fr_func_trois_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_trois_ex1_m.mp3",
+          "audio/fr/functions/fr_func_trois_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_trois_ex1_f.mp3",
           "audio/fr/functions/fr_func_trois_ex2_f.mp3"
@@ -85,9 +105,14 @@
         "Je viens à quatre heures."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_quatre_m.mp3",
         "female": "audio/fr/functions/fr_func_quatre_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_quatre_ex1_m.mp3",
+          "audio/fr/functions/fr_func_quatre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_quatre_ex1_f.mp3",
           "audio/fr/functions/fr_func_quatre_ex2_f.mp3"
@@ -103,9 +128,14 @@
         "Ça coûte cinq euros."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_cinq_m.mp3",
         "female": "audio/fr/functions/fr_func_cinq_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_cinq_ex1_m.mp3",
+          "audio/fr/functions/fr_func_cinq_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_cinq_ex1_f.mp3",
           "audio/fr/functions/fr_func_cinq_ex2_f.mp3"
@@ -121,9 +151,14 @@
         "Je me lève à six heures."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_six_m.mp3",
         "female": "audio/fr/functions/fr_func_six_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_six_ex1_m.mp3",
+          "audio/fr/functions/fr_func_six_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_six_ex1_f.mp3",
           "audio/fr/functions/fr_func_six_ex2_f.mp3"
@@ -139,9 +174,14 @@
         "Je me lève à sept heures."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_sept_m.mp3",
         "female": "audio/fr/functions/fr_func_sept_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_sept_ex1_m.mp3",
+          "audio/fr/functions/fr_func_sept_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_sept_ex1_f.mp3",
           "audio/fr/functions/fr_func_sept_ex2_f.mp3"
@@ -157,9 +197,14 @@
         "Je travaille huit heures."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_huit_m.mp3",
         "female": "audio/fr/functions/fr_func_huit_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_huit_ex1_m.mp3",
+          "audio/fr/functions/fr_func_huit_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_huit_ex1_f.mp3",
           "audio/fr/functions/fr_func_huit_ex2_f.mp3"
@@ -175,9 +220,14 @@
         "Neuf heures, c'est trop tard."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_neuf_m.mp3",
         "female": "audio/fr/functions/fr_func_neuf_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_neuf_ex1_m.mp3",
+          "audio/fr/functions/fr_func_neuf_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_neuf_ex1_f.mp3",
           "audio/fr/functions/fr_func_neuf_ex2_f.mp3"
@@ -193,9 +243,14 @@
         "Dix minutes, s'il vous plaît."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_dix_m.mp3",
         "female": "audio/fr/functions/fr_func_dix_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_dix_ex1_m.mp3",
+          "audio/fr/functions/fr_func_dix_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_dix_ex1_f.mp3",
           "audio/fr/functions/fr_func_dix_ex2_f.mp3"
@@ -211,9 +266,14 @@
         "Onze enfants sont ici."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_onze_m.mp3",
         "female": "audio/fr/functions/fr_func_onze_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_onze_ex1_m.mp3",
+          "audio/fr/functions/fr_func_onze_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_onze_ex1_f.mp3",
           "audio/fr/functions/fr_func_onze_ex2_f.mp3"
@@ -229,9 +289,14 @@
         "Il est douze heures."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_douze_m.mp3",
         "female": "audio/fr/functions/fr_func_douze_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_douze_ex1_m.mp3",
+          "audio/fr/functions/fr_func_douze_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_douze_ex1_f.mp3",
           "audio/fr/functions/fr_func_douze_ex2_f.mp3"
@@ -247,9 +312,14 @@
         "Nous sommes treize personnes."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_treize_m.mp3",
         "female": "audio/fr/functions/fr_func_treize_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_treize_ex1_m.mp3",
+          "audio/fr/functions/fr_func_treize_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_treize_ex1_f.mp3",
           "audio/fr/functions/fr_func_treize_ex2_f.mp3"
@@ -265,9 +335,14 @@
         "J'ai vingt ans."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_vingt_m.mp3",
         "female": "audio/fr/functions/fr_func_vingt_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_vingt_ex1_m.mp3",
+          "audio/fr/functions/fr_func_vingt_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_vingt_ex1_f.mp3",
           "audio/fr/functions/fr_func_vingt_ex2_f.mp3"
@@ -283,9 +358,14 @@
         "J'ai besoin de trente minutes."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_trente_m.mp3",
         "female": "audio/fr/functions/fr_func_trente_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_trente_ex1_m.mp3",
+          "audio/fr/functions/fr_func_trente_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_trente_ex1_f.mp3",
           "audio/fr/functions/fr_func_trente_ex2_f.mp3"
@@ -301,9 +381,14 @@
         "Je compte jusqu'à cent."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_cent_m.mp3",
         "female": "audio/fr/functions/fr_func_cent_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_cent_ex1_m.mp3",
+          "audio/fr/functions/fr_func_cent_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_cent_ex1_f.mp3",
           "audio/fr/functions/fr_func_cent_ex2_f.mp3"
@@ -319,9 +404,14 @@
         "Mille mercis !"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_mille_m.mp3",
         "female": "audio/fr/functions/fr_func_mille_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_mille_ex1_m.mp3",
+          "audio/fr/functions/fr_func_mille_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_mille_ex1_f.mp3",
           "audio/fr/functions/fr_func_mille_ex2_f.mp3"
@@ -338,9 +428,14 @@
         "Le premier janvier est un jour férié."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_premier_m.mp3",
         "female": "audio/fr/functions/fr_func_premier_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_premier_ex1_m.mp3",
+          "audio/fr/functions/fr_func_premier_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_premier_ex1_f.mp3",
           "audio/fr/functions/fr_func_premier_ex2_f.mp3"
@@ -357,9 +452,14 @@
         "C'est la deuxième question."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_deuxieme_m.mp3",
         "female": "audio/fr/functions/fr_func_deuxieme_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_deuxieme_ex1_m.mp3",
+          "audio/fr/functions/fr_func_deuxieme_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_deuxieme_ex1_f.mp3",
           "audio/fr/functions/fr_func_deuxieme_ex2_f.mp3"
@@ -375,9 +475,14 @@
         "Quelle heure est-il maintenant ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_quelle_heure_est_il_m.mp3",
         "female": "audio/fr/functions/fr_func_quelle_heure_est_il_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_quelle_heure_est_il_ex1_m.mp3",
+          "audio/fr/functions/fr_func_quelle_heure_est_il_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_quelle_heure_est_il_ex1_f.mp3",
           "audio/fr/functions/fr_func_quelle_heure_est_il_ex2_f.mp3"
@@ -393,9 +498,14 @@
         "Le train arrive à huit heures."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_huit_heures_m.mp3",
         "female": "audio/fr/functions/fr_func_huit_heures_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_huit_heures_ex1_m.mp3",
+          "audio/fr/functions/fr_func_huit_heures_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_huit_heures_ex1_f.mp3",
           "audio/fr/functions/fr_func_huit_heures_ex2_f.mp3"
@@ -412,9 +522,14 @@
         "Je viens à huit heures et demie."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_huit_heures_et_demie_m.mp3",
         "female": "audio/fr/functions/fr_func_huit_heures_et_demie_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_huit_heures_et_demie_ex1_m.mp3",
+          "audio/fr/functions/fr_func_huit_heures_et_demie_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_huit_heures_et_demie_ex1_f.mp3",
           "audio/fr/functions/fr_func_huit_heures_et_demie_ex2_f.mp3"
@@ -431,9 +546,14 @@
         "Le cours commence à huit heures et quart."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_huit_heures_et_quart_m.mp3",
         "female": "audio/fr/functions/fr_func_huit_heures_et_quart_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_huit_heures_et_quart_ex1_m.mp3",
+          "audio/fr/functions/fr_func_huit_heures_et_quart_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_huit_heures_et_quart_ex1_f.mp3",
           "audio/fr/functions/fr_func_huit_heures_et_quart_ex2_f.mp3"
@@ -450,9 +570,14 @@
         "On se voit à neuf heures moins le quart."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_neuf_heures_moins_le_quart_m.mp3",
         "female": "audio/fr/functions/fr_func_neuf_heures_moins_le_quart_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_neuf_heures_moins_le_quart_ex1_m.mp3",
+          "audio/fr/functions/fr_func_neuf_heures_moins_le_quart_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_neuf_heures_moins_le_quart_ex1_f.mp3",
           "audio/fr/functions/fr_func_neuf_heures_moins_le_quart_ex2_f.mp3"
@@ -469,9 +594,14 @@
         "Le train part à huit heures pile."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_huit_heures_pile_m.mp3",
         "female": "audio/fr/functions/fr_func_huit_heures_pile_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_huit_heures_pile_ex1_m.mp3",
+          "audio/fr/functions/fr_func_huit_heures_pile_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_huit_heures_pile_ex1_f.mp3",
           "audio/fr/functions/fr_func_huit_heures_pile_ex2_f.mp3"
@@ -488,9 +618,14 @@
         "Je viens un peu après huit heures."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_un_peu_apres_huit_heures_m.mp3",
         "female": "audio/fr/functions/fr_func_un_peu_apres_huit_heures_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_un_peu_apres_huit_heures_ex1_m.mp3",
+          "audio/fr/functions/fr_func_un_peu_apres_huit_heures_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_un_peu_apres_huit_heures_ex1_f.mp3",
           "audio/fr/functions/fr_func_un_peu_apres_huit_heures_ex2_f.mp3"
@@ -507,9 +642,14 @@
         "Nous sommes là un peu avant huit heures."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_un_peu_avant_huit_heures_m.mp3",
         "female": "audio/fr/functions/fr_func_un_peu_avant_huit_heures_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_un_peu_avant_huit_heures_ex1_m.mp3",
+          "audio/fr/functions/fr_func_un_peu_avant_huit_heures_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_un_peu_avant_huit_heures_ex1_f.mp3",
           "audio/fr/functions/fr_func_un_peu_avant_huit_heures_ex2_f.mp3"
@@ -525,9 +665,14 @@
         "Nous mangeons à midi."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_midi_m.mp3",
         "female": "audio/fr/functions/fr_func_midi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_midi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_midi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_midi_ex1_f.mp3",
           "audio/fr/functions/fr_func_midi_ex2_f.mp3"
@@ -543,9 +688,14 @@
         "Le train part à minuit."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_minuit_m.mp3",
         "female": "audio/fr/functions/fr_func_minuit_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_minuit_ex1_m.mp3",
+          "audio/fr/functions/fr_func_minuit_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_minuit_ex1_f.mp3",
           "audio/fr/functions/fr_func_minuit_ex2_f.mp3"
@@ -562,9 +712,14 @@
         "Le matin, je bois du café."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_le_matin_m.mp3",
         "female": "audio/fr/functions/fr_func_le_matin_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_le_matin_ex1_m.mp3",
+          "audio/fr/functions/fr_func_le_matin_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_le_matin_ex1_f.mp3",
           "audio/fr/functions/fr_func_le_matin_ex2_f.mp3"
@@ -581,9 +736,14 @@
         "Je travaille le matin."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_le_matin_time_12_m.mp3",
         "female": "audio/fr/functions/fr_func_le_matin_time_12_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_le_matin_time_12_ex1_m.mp3",
+          "audio/fr/functions/fr_func_le_matin_time_12_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_le_matin_time_12_ex1_f.mp3",
           "audio/fr/functions/fr_func_le_matin_time_12_ex2_f.mp3"
@@ -599,9 +759,14 @@
         "À midi, la rue est pleine."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_a_midi_m.mp3",
         "female": "audio/fr/functions/fr_func_a_midi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_a_midi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_a_midi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_a_midi_ex1_f.mp3",
           "audio/fr/functions/fr_func_a_midi_ex2_f.mp3"
@@ -617,9 +782,14 @@
         "J'apprends l'allemand l'après-midi."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_l_apres_midi_m.mp3",
         "female": "audio/fr/functions/fr_func_l_apres_midi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_l_apres_midi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_l_apres_midi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_l_apres_midi_ex1_f.mp3",
           "audio/fr/functions/fr_func_l_apres_midi_ex2_f.mp3"
@@ -636,9 +806,14 @@
         "On se voit le soir."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_le_soir_m.mp3",
         "female": "audio/fr/functions/fr_func_le_soir_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_le_soir_ex1_m.mp3",
+          "audio/fr/functions/fr_func_le_soir_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_le_soir_ex1_f.mp3",
           "audio/fr/functions/fr_func_le_soir_ex2_f.mp3"
@@ -655,9 +830,14 @@
         "Je travaille la nuit."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_la_nuit_m.mp3",
         "female": "audio/fr/functions/fr_func_la_nuit_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_la_nuit_ex1_m.mp3",
+          "audio/fr/functions/fr_func_la_nuit_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_la_nuit_ex1_f.mp3",
           "audio/fr/functions/fr_func_la_nuit_ex2_f.mp3"
@@ -673,9 +853,14 @@
         "Le matin, il est encore tôt."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_tot_m.mp3",
         "female": "audio/fr/functions/fr_func_tot_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_tot_ex1_m.mp3",
+          "audio/fr/functions/fr_func_tot_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_tot_ex1_f.mp3",
           "audio/fr/functions/fr_func_tot_ex2_f.mp3"
@@ -691,9 +876,14 @@
         "Je rentre tard à la maison."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_tard_m.mp3",
         "female": "audio/fr/functions/fr_func_tard_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_tard_ex1_m.mp3",
+          "audio/fr/functions/fr_func_tard_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_tard_ex1_f.mp3",
           "audio/fr/functions/fr_func_tard_ex2_f.mp3"
@@ -709,9 +899,14 @@
         "Lundi, j'ai un rendez-vous."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_lundi_m.mp3",
         "female": "audio/fr/functions/fr_func_lundi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_lundi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_lundi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_lundi_ex1_f.mp3",
           "audio/fr/functions/fr_func_lundi_ex2_f.mp3"
@@ -727,9 +922,14 @@
         "Mardi, je travaille."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_mardi_m.mp3",
         "female": "audio/fr/functions/fr_func_mardi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_mardi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_mardi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_mardi_ex1_f.mp3",
           "audio/fr/functions/fr_func_mardi_ex2_f.mp3"
@@ -745,9 +945,14 @@
         "Mercredi, il y a cours."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_mercredi_m.mp3",
         "female": "audio/fr/functions/fr_func_mercredi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_mercredi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_mercredi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_mercredi_ex1_f.mp3",
           "audio/fr/functions/fr_func_mercredi_ex2_f.mp3"
@@ -763,9 +968,14 @@
         "Jeudi, je vais nager."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_jeudi_m.mp3",
         "female": "audio/fr/functions/fr_func_jeudi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_jeudi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_jeudi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_jeudi_ex1_f.mp3",
           "audio/fr/functions/fr_func_jeudi_ex2_f.mp3"
@@ -781,9 +991,14 @@
         "Vendredi, c'est mon jour préféré."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_vendredi_m.mp3",
         "female": "audio/fr/functions/fr_func_vendredi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_vendredi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_vendredi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_vendredi_ex1_f.mp3",
           "audio/fr/functions/fr_func_vendredi_ex2_f.mp3"
@@ -799,9 +1014,14 @@
         "Le samedi, je fais la grasse matinée."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_samedi_m.mp3",
         "female": "audio/fr/functions/fr_func_samedi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_samedi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_samedi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_samedi_ex1_f.mp3",
           "audio/fr/functions/fr_func_samedi_ex2_f.mp3"
@@ -817,9 +1037,14 @@
         "Le dimanche, tout est fermé."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_dimanche_m.mp3",
         "female": "audio/fr/functions/fr_func_dimanche_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_dimanche_ex1_m.mp3",
+          "audio/fr/functions/fr_func_dimanche_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_dimanche_ex1_f.mp3",
           "audio/fr/functions/fr_func_dimanche_ex2_f.mp3"
@@ -835,9 +1060,14 @@
         "Bon week-end !"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_le_week_end_m.mp3",
         "female": "audio/fr/functions/fr_func_le_week_end_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_le_week_end_ex1_m.mp3",
+          "audio/fr/functions/fr_func_le_week_end_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_le_week_end_ex1_f.mp3",
           "audio/fr/functions/fr_func_le_week_end_ex2_f.mp3"
@@ -853,9 +1083,14 @@
         "Les jours ouvrables, c'est bruyant ici."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_le_jour_ouvrable_m.mp3",
         "female": "audio/fr/functions/fr_func_le_jour_ouvrable_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_le_jour_ouvrable_ex1_m.mp3",
+          "audio/fr/functions/fr_func_le_jour_ouvrable_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_le_jour_ouvrable_ex1_f.mp3",
           "audio/fr/functions/fr_func_le_jour_ouvrable_ex2_f.mp3"
@@ -871,9 +1106,14 @@
         "Le jour férié, je suis libre."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_le_jour_ferie_m.mp3",
         "female": "audio/fr/functions/fr_func_le_jour_ferie_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_le_jour_ferie_ex1_m.mp3",
+          "audio/fr/functions/fr_func_le_jour_ferie_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_le_jour_ferie_ex1_f.mp3",
           "audio/fr/functions/fr_func_le_jour_ferie_ex2_f.mp3"
@@ -889,9 +1129,14 @@
         "Le quotidien est parfois stressant."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_le_quotidien_m.mp3",
         "female": "audio/fr/functions/fr_func_le_quotidien_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_le_quotidien_ex1_m.mp3",
+          "audio/fr/functions/fr_func_le_quotidien_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_le_quotidien_ex1_f.mp3",
           "audio/fr/functions/fr_func_le_quotidien_ex2_f.mp3"
@@ -907,9 +1152,14 @@
         "Mon anniversaire est en janvier."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_janvier_m.mp3",
         "female": "audio/fr/functions/fr_func_janvier_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_janvier_ex1_m.mp3",
+          "audio/fr/functions/fr_func_janvier_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_janvier_ex1_f.mp3",
           "audio/fr/functions/fr_func_janvier_ex2_f.mp3"
@@ -925,9 +1175,14 @@
         "Février a 28 jours."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_fevrier_m.mp3",
         "female": "audio/fr/functions/fr_func_fevrier_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_fevrier_ex1_m.mp3",
+          "audio/fr/functions/fr_func_fevrier_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_fevrier_ex1_f.mp3",
           "audio/fr/functions/fr_func_fevrier_ex2_f.mp3"
@@ -943,9 +1198,14 @@
         "Mon cours commence en mars."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_mars_m.mp3",
         "female": "audio/fr/functions/fr_func_mars_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_mars_ex1_m.mp3",
+          "audio/fr/functions/fr_func_mars_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_mars_ex1_f.mp3",
           "audio/fr/functions/fr_func_mars_ex2_f.mp3"
@@ -961,9 +1221,14 @@
         "Poisson d'avril !"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_avril_m.mp3",
         "female": "audio/fr/functions/fr_func_avril_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_avril_ex1_m.mp3",
+          "audio/fr/functions/fr_func_avril_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_avril_ex1_f.mp3",
           "audio/fr/functions/fr_func_avril_ex2_f.mp3"
@@ -979,9 +1244,14 @@
         "Mai a 31 jours."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_mai_m.mp3",
         "female": "audio/fr/functions/fr_func_mai_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_mai_ex1_m.mp3",
+          "audio/fr/functions/fr_func_mai_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_mai_ex1_f.mp3",
           "audio/fr/functions/fr_func_mai_ex2_f.mp3"
@@ -997,9 +1267,14 @@
         "Mes vacances sont en juin."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_juin_m.mp3",
         "female": "audio/fr/functions/fr_func_juin_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_juin_ex1_m.mp3",
+          "audio/fr/functions/fr_func_juin_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_juin_ex1_f.mp3",
           "audio/fr/functions/fr_func_juin_ex2_f.mp3"
@@ -1015,9 +1290,14 @@
         "Les vacances sont en juillet."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_juillet_m.mp3",
         "female": "audio/fr/functions/fr_func_juillet_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_juillet_ex1_m.mp3",
+          "audio/fr/functions/fr_func_juillet_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_juillet_ex1_f.mp3",
           "audio/fr/functions/fr_func_juillet_ex2_f.mp3"
@@ -1033,9 +1313,14 @@
         "Août est chaud."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_aout_m.mp3",
         "female": "audio/fr/functions/fr_func_aout_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_aout_ex1_m.mp3",
+          "audio/fr/functions/fr_func_aout_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_aout_ex1_f.mp3",
           "audio/fr/functions/fr_func_aout_ex2_f.mp3"
@@ -1051,9 +1336,14 @@
         "L'automne commence en septembre."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_septembre_m.mp3",
         "female": "audio/fr/functions/fr_func_septembre_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_septembre_ex1_m.mp3",
+          "audio/fr/functions/fr_func_septembre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_septembre_ex1_f.mp3",
           "audio/fr/functions/fr_func_septembre_ex2_f.mp3"
@@ -1069,9 +1359,14 @@
         "Les feuilles tombent en octobre."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_octobre_m.mp3",
         "female": "audio/fr/functions/fr_func_octobre_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_octobre_ex1_m.mp3",
+          "audio/fr/functions/fr_func_octobre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_octobre_ex1_f.mp3",
           "audio/fr/functions/fr_func_octobre_ex2_f.mp3"
@@ -1087,9 +1382,14 @@
         "Novembre est froid."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_novembre_m.mp3",
         "female": "audio/fr/functions/fr_func_novembre_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_novembre_ex1_m.mp3",
+          "audio/fr/functions/fr_func_novembre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_novembre_ex1_f.mp3",
           "audio/fr/functions/fr_func_novembre_ex2_f.mp3"
@@ -1105,9 +1405,14 @@
         "Décembre est mon mois préféré."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_decembre_m.mp3",
         "female": "audio/fr/functions/fr_func_decembre_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_decembre_ex1_m.mp3",
+          "audio/fr/functions/fr_func_decembre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_decembre_ex1_f.mp3",
           "audio/fr/functions/fr_func_decembre_ex2_f.mp3"
@@ -1123,9 +1428,14 @@
         "Au printemps, les fleurs fleurissent."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_le_printemps_m.mp3",
         "female": "audio/fr/functions/fr_func_le_printemps_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_le_printemps_ex1_m.mp3",
+          "audio/fr/functions/fr_func_le_printemps_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_le_printemps_ex1_f.mp3",
           "audio/fr/functions/fr_func_le_printemps_ex2_f.mp3"
@@ -1141,9 +1451,14 @@
         "En été, nous allons nager."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_l_ete_m.mp3",
         "female": "audio/fr/functions/fr_func_l_ete_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_l_ete_ex1_m.mp3",
+          "audio/fr/functions/fr_func_l_ete_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_l_ete_ex1_f.mp3",
           "audio/fr/functions/fr_func_l_ete_ex2_f.mp3"
@@ -1159,9 +1474,14 @@
         "En automne, il pleut souvent."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_l_automne_m.mp3",
         "female": "audio/fr/functions/fr_func_l_automne_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_l_automne_ex1_m.mp3",
+          "audio/fr/functions/fr_func_l_automne_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_l_automne_ex1_f.mp3",
           "audio/fr/functions/fr_func_l_automne_ex2_f.mp3"
@@ -1177,9 +1497,14 @@
         "En hiver, il neige."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_l_hiver_m.mp3",
         "female": "audio/fr/functions/fr_func_l_hiver_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_l_hiver_ex1_m.mp3",
+          "audio/fr/functions/fr_func_l_hiver_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_l_hiver_ex1_f.mp3",
           "audio/fr/functions/fr_func_l_hiver_ex2_f.mp3"
@@ -1196,9 +1521,14 @@
         "Au printemps, les arbres fleurissent."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_au_printemps_m.mp3",
         "female": "audio/fr/functions/fr_func_au_printemps_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_au_printemps_ex1_m.mp3",
+          "audio/fr/functions/fr_func_au_printemps_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_au_printemps_ex1_f.mp3",
           "audio/fr/functions/fr_func_au_printemps_ex2_f.mp3"
@@ -1215,9 +1545,14 @@
         "En été, il fait très chaud."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_en_ete_m.mp3",
         "female": "audio/fr/functions/fr_func_en_ete_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_en_ete_ex1_m.mp3",
+          "audio/fr/functions/fr_func_en_ete_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_en_ete_ex1_f.mp3",
           "audio/fr/functions/fr_func_en_ete_ex2_f.mp3"
@@ -1234,9 +1569,14 @@
         "En automne, il fait froid."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_en_automne_m.mp3",
         "female": "audio/fr/functions/fr_func_en_automne_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_en_automne_ex1_m.mp3",
+          "audio/fr/functions/fr_func_en_automne_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_en_automne_ex1_f.mp3",
           "audio/fr/functions/fr_func_en_automne_ex2_f.mp3"
@@ -1253,9 +1593,14 @@
         "En hiver, je porte une veste."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_en_hiver_m.mp3",
         "female": "audio/fr/functions/fr_func_en_hiver_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_en_hiver_ex1_m.mp3",
+          "audio/fr/functions/fr_func_en_hiver_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_en_hiver_ex1_f.mp3",
           "audio/fr/functions/fr_func_en_hiver_ex2_f.mp3"
@@ -1272,9 +1617,14 @@
         "J'aime les roses rouges."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_rouge_m.mp3",
         "female": "audio/fr/functions/fr_func_rouge_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_rouge_ex1_m.mp3",
+          "audio/fr/functions/fr_func_rouge_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_rouge_ex1_f.mp3",
           "audio/fr/functions/fr_func_rouge_ex2_f.mp3"
@@ -1291,9 +1641,14 @@
         "J'aime les jeans bleus."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_bleu_m.mp3",
         "female": "audio/fr/functions/fr_func_bleu_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_bleu_ex1_m.mp3",
+          "audio/fr/functions/fr_func_bleu_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_bleu_ex1_f.mp3",
           "audio/fr/functions/fr_func_bleu_ex2_f.mp3"
@@ -1310,9 +1665,14 @@
         "J'ai une voiture jaune."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_jaune_m.mp3",
         "female": "audio/fr/functions/fr_func_jaune_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_jaune_ex1_m.mp3",
+          "audio/fr/functions/fr_func_jaune_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_jaune_ex1_f.mp3",
           "audio/fr/functions/fr_func_jaune_ex2_f.mp3"
@@ -1329,9 +1689,14 @@
         "J'aime le thé vert."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_vert_m.mp3",
         "female": "audio/fr/functions/fr_func_vert_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_vert_ex1_m.mp3",
+          "audio/fr/functions/fr_func_vert_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_vert_ex1_f.mp3",
           "audio/fr/functions/fr_func_vert_ex2_f.mp3"
@@ -1348,9 +1713,14 @@
         "Je porte des chaussures noires."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_noir_m.mp3",
         "female": "audio/fr/functions/fr_func_noir_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_noir_ex1_m.mp3",
+          "audio/fr/functions/fr_func_noir_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_noir_ex1_f.mp3",
           "audio/fr/functions/fr_func_noir_ex2_f.mp3"
@@ -1367,9 +1737,14 @@
         "J'ai une chemise blanche."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_blanc_m.mp3",
         "female": "audio/fr/functions/fr_func_blanc_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_blanc_ex1_m.mp3",
+          "audio/fr/functions/fr_func_blanc_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_blanc_ex1_f.mp3",
           "audio/fr/functions/fr_func_blanc_ex2_f.mp3"
@@ -1386,9 +1761,14 @@
         "La souris est grise."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_gris_m.mp3",
         "female": "audio/fr/functions/fr_func_gris_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_gris_ex1_m.mp3",
+          "audio/fr/functions/fr_func_gris_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_gris_ex1_f.mp3",
           "audio/fr/functions/fr_func_gris_ex2_f.mp3"
@@ -1405,9 +1785,14 @@
         "J'aime les chaussures marron."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_marron_m.mp3",
         "female": "audio/fr/functions/fr_func_marron_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_marron_ex1_m.mp3",
+          "audio/fr/functions/fr_func_marron_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_marron_ex1_f.mp3",
           "audio/fr/functions/fr_func_marron_ex2_f.mp3"
@@ -1424,9 +1809,14 @@
         "J'aime les fleurs orange."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_orange_m.mp3",
         "female": "audio/fr/functions/fr_func_orange_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_orange_ex1_m.mp3",
+          "audio/fr/functions/fr_func_orange_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_orange_ex1_f.mp3",
           "audio/fr/functions/fr_func_orange_ex2_f.mp3"
@@ -1443,9 +1833,14 @@
         "Elle aime les couleurs roses."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_rose_m.mp3",
         "female": "audio/fr/functions/fr_func_rose_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_rose_ex1_m.mp3",
+          "audio/fr/functions/fr_func_rose_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_rose_ex1_f.mp3",
           "audio/fr/functions/fr_func_rose_ex2_f.mp3"
@@ -1462,9 +1857,14 @@
         "J'aime les chaussettes violettes."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_violet_m.mp3",
         "female": "audio/fr/functions/fr_func_violet_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_violet_ex1_m.mp3",
+          "audio/fr/functions/fr_func_violet_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_violet_ex1_f.mp3",
           "audio/fr/functions/fr_func_violet_ex2_f.mp3"
@@ -1480,9 +1880,14 @@
         "Le bleu est ma couleur préférée."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_la_couleur_m.mp3",
         "female": "audio/fr/functions/fr_func_la_couleur_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_la_couleur_ex1_m.mp3",
+          "audio/fr/functions/fr_func_la_couleur_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_la_couleur_ex1_f.mp3",
           "audio/fr/functions/fr_func_la_couleur_ex2_f.mp3"
@@ -1499,9 +1904,14 @@
         "J'habite à Berlin."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_dans_m.mp3",
         "female": "audio/fr/functions/fr_func_dans_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_dans_ex1_m.mp3",
+          "audio/fr/functions/fr_func_dans_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_dans_ex1_f.mp3",
           "audio/fr/functions/fr_func_dans_ex2_f.mp3"
@@ -1518,9 +1928,14 @@
         "J'habite au bord de l'Elbe."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_a_m.mp3",
         "female": "audio/fr/functions/fr_func_a_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_a_ex1_m.mp3",
+          "audio/fr/functions/fr_func_a_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_a_ex1_f.mp3",
           "audio/fr/functions/fr_func_a_ex2_f.mp3"
@@ -1537,9 +1952,14 @@
         "Je vais sur la rue."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_sur_m.mp3",
         "female": "audio/fr/functions/fr_func_sur_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_sur_ex1_m.mp3",
+          "audio/fr/functions/fr_func_sur_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_sur_ex1_f.mp3",
           "audio/fr/functions/fr_func_sur_ex2_f.mp3"
@@ -1556,9 +1976,14 @@
         "Je mets le panier sous la table."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_sous_m.mp3",
         "female": "audio/fr/functions/fr_func_sous_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_sous_ex1_m.mp3",
+          "audio/fr/functions/fr_func_sous_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_sous_ex1_f.mp3",
           "audio/fr/functions/fr_func_sous_ex2_f.mp3"
@@ -1575,9 +2000,14 @@
         "Je vole au-dessus de la ville."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_au_dessus_de_m.mp3",
         "female": "audio/fr/functions/fr_func_au_dessus_de_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_au_dessus_de_ex1_m.mp3",
+          "audio/fr/functions/fr_func_au_dessus_de_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_au_dessus_de_ex1_f.mp3",
           "audio/fr/functions/fr_func_au_dessus_de_ex2_f.mp3"
@@ -1594,9 +2024,14 @@
         "La voiture est devant la maison."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_devant_m.mp3",
         "female": "audio/fr/functions/fr_func_devant_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_devant_ex1_m.mp3",
+          "audio/fr/functions/fr_func_devant_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_devant_ex1_f.mp3",
           "audio/fr/functions/fr_func_devant_ex2_f.mp3"
@@ -1613,9 +2048,14 @@
         "Je me cache derrière l'arbre."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_derriere_m.mp3",
         "female": "audio/fr/functions/fr_func_derriere_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_derriere_ex1_m.mp3",
+          "audio/fr/functions/fr_func_derriere_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_derriere_ex1_f.mp3",
           "audio/fr/functions/fr_func_derriere_ex2_f.mp3"
@@ -1632,9 +2072,14 @@
         "Je m'assois à côté de mon ami."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_a_cote_de_m.mp3",
         "female": "audio/fr/functions/fr_func_a_cote_de_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_a_cote_de_ex1_m.mp3",
+          "audio/fr/functions/fr_func_a_cote_de_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_a_cote_de_ex1_f.mp3",
           "audio/fr/functions/fr_func_a_cote_de_ex2_f.mp3"
@@ -1651,9 +2096,14 @@
         "Je m'assois entre Tom et Anna."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_entre_m.mp3",
         "female": "audio/fr/functions/fr_func_entre_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_entre_ex1_m.mp3",
+          "audio/fr/functions/fr_func_entre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_entre_ex1_f.mp3",
           "audio/fr/functions/fr_func_entre_ex2_f.mp3"
@@ -1670,9 +2120,14 @@
         "Je bois du café avec du lait."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_avec_m.mp3",
         "female": "audio/fr/functions/fr_func_avec_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_avec_ex1_m.mp3",
+          "audio/fr/functions/fr_func_avec_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_avec_ex1_f.mp3",
           "audio/fr/functions/fr_func_avec_ex2_f.mp3"
@@ -1689,9 +2144,14 @@
         "Je vais sans toi."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_sans_m.mp3",
         "female": "audio/fr/functions/fr_func_sans_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_sans_ex1_m.mp3",
+          "audio/fr/functions/fr_func_sans_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_sans_ex1_f.mp3",
           "audio/fr/functions/fr_func_sans_ex2_f.mp3"
@@ -1708,9 +2168,14 @@
         "Je travaille chez Siemens."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_chez_m.mp3",
         "female": "audio/fr/functions/fr_func_chez_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_chez_ex1_m.mp3",
+          "audio/fr/functions/fr_func_chez_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_chez_ex1_f.mp3",
           "audio/fr/functions/fr_func_chez_ex2_f.mp3"
@@ -1727,9 +2192,14 @@
         "Je vais chez ma mère."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_a_prep_13_m.mp3",
         "female": "audio/fr/functions/fr_func_a_prep_13_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_a_prep_13_ex1_m.mp3",
+          "audio/fr/functions/fr_func_a_prep_13_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_a_prep_13_ex1_f.mp3",
           "audio/fr/functions/fr_func_a_prep_13_ex2_f.mp3"
@@ -1746,9 +2216,14 @@
         "Le livre est d'Anna."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_de_m.mp3",
         "female": "audio/fr/functions/fr_func_de_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_de_ex1_m.mp3",
+          "audio/fr/functions/fr_func_de_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_de_ex1_f.mp3",
           "audio/fr/functions/fr_func_de_ex2_f.mp3"
@@ -1765,9 +2240,14 @@
         "Après le repas, nous allons nous promener."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_a_apres_m.mp3",
         "female": "audio/fr/functions/fr_func_a_apres_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_a_apres_ex1_m.mp3",
+          "audio/fr/functions/fr_func_a_apres_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_a_apres_ex1_f.mp3",
           "audio/fr/functions/fr_func_a_apres_ex2_f.mp3"
@@ -1784,9 +2264,14 @@
         "Je bois dans le verre."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_de_prep_16_m.mp3",
         "female": "audio/fr/functions/fr_func_de_prep_16_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_de_prep_16_ex1_m.mp3",
+          "audio/fr/functions/fr_func_de_prep_16_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_de_prep_16_ex1_f.mp3",
           "audio/fr/functions/fr_func_de_prep_16_ex2_f.mp3"
@@ -1803,9 +2288,14 @@
         "Je suis malade depuis hier."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_depuis_m.mp3",
         "female": "audio/fr/functions/fr_func_depuis_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_depuis_ex1_m.mp3",
+          "audio/fr/functions/fr_func_depuis_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_depuis_ex1_f.mp3",
           "audio/fr/functions/fr_func_depuis_ex2_f.mp3"
@@ -1822,9 +2312,14 @@
         "Je te remercie pour l'aide."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_pour_m.mp3",
         "female": "audio/fr/functions/fr_func_pour_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_pour_ex1_m.mp3",
+          "audio/fr/functions/fr_func_pour_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_pour_ex1_f.mp3",
           "audio/fr/functions/fr_func_pour_ex2_f.mp3"
@@ -1841,9 +2336,14 @@
         "Qui vient ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_qui_m.mp3",
         "female": "audio/fr/functions/fr_func_qui_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_qui_ex1_m.mp3",
+          "audio/fr/functions/fr_func_qui_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_qui_ex1_f.mp3",
           "audio/fr/functions/fr_func_qui_ex2_f.mp3"
@@ -1860,9 +2360,14 @@
         "Qu'est-ce que tu fais ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_quoi_m.mp3",
         "female": "audio/fr/functions/fr_func_quoi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_quoi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_quoi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_quoi_ex1_f.mp3",
           "audio/fr/functions/fr_func_quoi_ex2_f.mp3"
@@ -1879,9 +2384,14 @@
         "Où est la gare ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_ou_m.mp3",
         "female": "audio/fr/functions/fr_func_ou_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_ou_ex1_m.mp3",
+          "audio/fr/functions/fr_func_ou_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_ou_ex1_f.mp3",
           "audio/fr/functions/fr_func_ou_ex2_f.mp3"
@@ -1898,9 +2408,14 @@
         "Quand commence le cours ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_quand_m.mp3",
         "female": "audio/fr/functions/fr_func_quand_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_quand_ex1_m.mp3",
+          "audio/fr/functions/fr_func_quand_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_quand_ex1_f.mp3",
           "audio/fr/functions/fr_func_quand_ex2_f.mp3"
@@ -1917,9 +2432,14 @@
         "Comment tu t'appelles ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_comment_m.mp3",
         "female": "audio/fr/functions/fr_func_comment_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_comment_ex1_m.mp3",
+          "audio/fr/functions/fr_func_comment_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_comment_ex1_f.mp3",
           "audio/fr/functions/fr_func_comment_ex2_f.mp3"
@@ -1936,9 +2456,14 @@
         "Pourquoi est-ce si cher ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_pourquoi_m.mp3",
         "female": "audio/fr/functions/fr_func_pourquoi_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_pourquoi_ex1_m.mp3",
+          "audio/fr/functions/fr_func_pourquoi_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_pourquoi_ex1_f.mp3",
           "audio/fr/functions/fr_func_pourquoi_ex2_f.mp3"
@@ -1955,9 +2480,14 @@
         "D'où sais-tu ça ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_d_ou_m.mp3",
         "female": "audio/fr/functions/fr_func_d_ou_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_d_ou_ex1_m.mp3",
+          "audio/fr/functions/fr_func_d_ou_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_d_ou_ex1_f.mp3",
           "audio/fr/functions/fr_func_d_ou_ex2_f.mp3"
@@ -1974,9 +2504,14 @@
         "Où allons-nous en vacances ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_ou_qword_08_m.mp3",
         "female": "audio/fr/functions/fr_func_ou_qword_08_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_ou_qword_08_ex1_m.mp3",
+          "audio/fr/functions/fr_func_ou_qword_08_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_ou_qword_08_ex1_f.mp3",
           "audio/fr/functions/fr_func_ou_qword_08_ex2_f.mp3"
@@ -1993,9 +2528,14 @@
         "Quelle heure est-il ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_combien_m.mp3",
         "female": "audio/fr/functions/fr_func_combien_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_combien_ex1_m.mp3",
+          "audio/fr/functions/fr_func_combien_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_combien_ex1_f.mp3",
           "audio/fr/functions/fr_func_combien_ex2_f.mp3"
@@ -2012,9 +2552,14 @@
         "Combien de langues parles-tu ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_combien_de_m.mp3",
         "female": "audio/fr/functions/fr_func_combien_de_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_combien_de_ex1_m.mp3",
+          "audio/fr/functions/fr_func_combien_de_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_combien_de_ex1_f.mp3",
           "audio/fr/functions/fr_func_combien_de_ex2_f.mp3"
@@ -2031,9 +2576,14 @@
         "Quel jour sommes-nous ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_quel_m.mp3",
         "female": "audio/fr/functions/fr_func_quel_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_quel_ex1_m.mp3",
+          "audio/fr/functions/fr_func_quel_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_quel_ex1_f.mp3",
           "audio/fr/functions/fr_func_quel_ex2_f.mp3"
@@ -2050,9 +2600,14 @@
         "Combien de temps dure le film ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_combien_de_temps_m.mp3",
         "female": "audio/fr/functions/fr_func_combien_de_temps_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_combien_de_temps_ex1_m.mp3",
+          "audio/fr/functions/fr_func_combien_de_temps_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_combien_de_temps_ex1_f.mp3",
           "audio/fr/functions/fr_func_combien_de_temps_ex2_f.mp3"
@@ -2069,9 +2624,14 @@
         "À quelle fréquence bois-tu du café ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_a_quelle_frequence_m.mp3",
         "female": "audio/fr/functions/fr_func_a_quelle_frequence_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_a_quelle_frequence_ex1_m.mp3",
+          "audio/fr/functions/fr_func_a_quelle_frequence_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_a_quelle_frequence_ex1_f.mp3",
           "audio/fr/functions/fr_func_a_quelle_frequence_ex2_f.mp3"
@@ -2088,9 +2648,14 @@
         "Quel âge a ton fils ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_quel_age_m.mp3",
         "female": "audio/fr/functions/fr_func_quel_age_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_quel_age_ex1_m.mp3",
+          "audio/fr/functions/fr_func_quel_age_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_quel_age_ex1_f.mp3",
           "audio/fr/functions/fr_func_quel_age_ex2_f.mp3"
@@ -2107,9 +2672,14 @@
         "Mon portable est neuf."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_mon_m.mp3",
         "female": "audio/fr/functions/fr_func_mon_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_mon_ex1_m.mp3",
+          "audio/fr/functions/fr_func_mon_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_mon_ex1_f.mp3",
           "audio/fr/functions/fr_func_mon_ex2_f.mp3"
@@ -2126,9 +2696,14 @@
         "Comment s'appelle ton chien ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_ton_m.mp3",
         "female": "audio/fr/functions/fr_func_ton_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_ton_ex1_m.mp3",
+          "audio/fr/functions/fr_func_ton_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_ton_ex1_f.mp3",
           "audio/fr/functions/fr_func_ton_ex2_f.mp3"
@@ -2145,9 +2720,14 @@
         "Son portable est vieux."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_son_m.mp3",
         "female": "audio/fr/functions/fr_func_son_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_son_ex1_m.mp3",
+          "audio/fr/functions/fr_func_son_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_son_ex1_f.mp3",
           "audio/fr/functions/fr_func_son_ex2_f.mp3"
@@ -2164,9 +2744,14 @@
         "Son portable est neuf."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_son_poss_04_m.mp3",
         "female": "audio/fr/functions/fr_func_son_poss_04_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_son_poss_04_ex1_m.mp3",
+          "audio/fr/functions/fr_func_son_poss_04_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_son_poss_04_ex1_f.mp3",
           "audio/fr/functions/fr_func_son_poss_04_ex2_f.mp3"
@@ -2183,9 +2768,14 @@
         "Notre professeur est sympa."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_notre_m.mp3",
         "female": "audio/fr/functions/fr_func_notre_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_notre_ex1_m.mp3",
+          "audio/fr/functions/fr_func_notre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_notre_ex1_f.mp3",
           "audio/fr/functions/fr_func_notre_ex2_f.mp3"
@@ -2202,9 +2792,14 @@
         "Votre voiture est belle."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_votre_m.mp3",
         "female": "audio/fr/functions/fr_func_votre_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_votre_ex1_m.mp3",
+          "audio/fr/functions/fr_func_votre_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_votre_ex1_f.mp3",
           "audio/fr/functions/fr_func_votre_ex2_f.mp3"
@@ -2221,9 +2816,14 @@
         "Leur voiture est neuve."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_leur_m.mp3",
         "female": "audio/fr/functions/fr_func_leur_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_leur_ex1_m.mp3",
+          "audio/fr/functions/fr_func_leur_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_leur_ex1_f.mp3",
           "audio/fr/functions/fr_func_leur_ex2_f.mp3"
@@ -2240,9 +2840,14 @@
         "Quel est votre nom ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_votre_poss_08_m.mp3",
         "female": "audio/fr/functions/fr_func_votre_poss_08_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_votre_poss_08_ex1_m.mp3",
+          "audio/fr/functions/fr_func_votre_poss_08_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_votre_poss_08_ex1_f.mp3",
           "audio/fr/functions/fr_func_votre_poss_08_ex2_f.mp3"
@@ -2259,9 +2864,14 @@
         "Mes chaussures sont neuves."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_ma_m.mp3",
         "female": "audio/fr/functions/fr_func_ma_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_ma_ex1_m.mp3",
+          "audio/fr/functions/fr_func_ma_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_ma_ex1_f.mp3",
           "audio/fr/functions/fr_func_ma_ex2_f.mp3"
@@ -2278,9 +2888,14 @@
         "Où sont tes clés ?"
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_ta_m.mp3",
         "female": "audio/fr/functions/fr_func_ta_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_ta_ex1_m.mp3",
+          "audio/fr/functions/fr_func_ta_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_ta_ex1_f.mp3",
           "audio/fr/functions/fr_func_ta_ex2_f.mp3"
@@ -2297,9 +2912,14 @@
         "Sa fille va à l'école."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_sa_m.mp3",
         "female": "audio/fr/functions/fr_func_sa_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_sa_ex1_m.mp3",
+          "audio/fr/functions/fr_func_sa_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_sa_ex1_f.mp3",
           "audio/fr/functions/fr_func_sa_ex2_f.mp3"
@@ -2316,9 +2936,14 @@
         "Ses parents habitent ici."
       ],
       "audio": {
+        "male": "audio/fr/functions/fr_func_sa_poss_12_m.mp3",
         "female": "audio/fr/functions/fr_func_sa_poss_12_f.mp3"
       },
       "examples_audio": {
+        "male": [
+          "audio/fr/functions/fr_func_sa_poss_12_ex1_m.mp3",
+          "audio/fr/functions/fr_func_sa_poss_12_ex2_m.mp3"
+        ],
         "female": [
           "audio/fr/functions/fr_func_sa_poss_12_ex1_f.mp3",
           "audio/fr/functions/fr_func_sa_poss_12_ex2_f.mp3"
