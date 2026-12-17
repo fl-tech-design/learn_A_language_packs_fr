@@ -1,6 +1,7 @@
 {
     "grand": {
         "word": "grand",
+        "ipa": "ɡʁɑ̃",
         "id": "size_01",
         "group": "size",
         "examples": [
@@ -27,6 +28,7 @@
     },
     "petit": {
         "word": "petit",
+        "ipa": "pəti",
         "id": "size_02",
         "group": "size",
         "examples": [
@@ -53,6 +55,7 @@
     },
     "long": {
         "word": "long",
+        "ipa": "lɔ̃",
         "id": "size_03",
         "group": "size",
         "examples": [
@@ -79,6 +82,7 @@
     },
     "court": {
         "word": "court",
+        "ipa": "kuʁ",
         "id": "size_04",
         "group": "size",
         "examples": [
@@ -105,6 +109,7 @@
     },
     "haut": {
         "word": "haut",
+        "ipa": "o",
         "id": "size_05",
         "group": "size",
         "examples": [
@@ -131,6 +136,7 @@
     },
     "bas": {
         "word": "bas",
+        "ipa": "bɑ",
         "id": "size_06",
         "group": "size",
         "examples": [
@@ -157,6 +163,7 @@
     },
     "profond": {
         "word": "profond",
+        "ipa": "pʁɔfɔ̃",
         "id": "size_07",
         "group": "size",
         "examples": [
@@ -183,6 +190,7 @@
     },
     "large": {
         "word": "large",
+        "ipa": "laʁʒ",
         "id": "size_08",
         "group": "size",
         "examples": [
@@ -209,6 +217,7 @@
     },
     "étroit": {
         "word": "étroit",
+        "ipa": "etʁwa",
         "id": "size_09",
         "group": "size",
         "examples": [
@@ -235,6 +244,7 @@
     },
     "épais": {
         "word": "épais",
+        "ipa": "epɛ",
         "id": "size_10",
         "group": "size",
         "examples": [
@@ -261,6 +271,7 @@
     },
     "mince": {
         "word": "mince",
+        "ipa": "mɛ̃s",
         "id": "size_11",
         "group": "size",
         "examples": [
@@ -287,6 +298,7 @@
     },
     "éloigné": {
         "word": "éloigné",
+        "ipa": "elwaɲe",
         "id": "size_12",
         "group": "size",
         "examples": [
@@ -313,6 +325,7 @@
     },
     "serré": {
         "word": "serré",
+        "ipa": "seʁe",
         "id": "size_13",
         "group": "size",
         "examples": [
@@ -339,6 +352,7 @@
     },
     "léger": {
         "word": "léger",
+        "ipa": "leʒe",
         "id": "size_14",
         "group": "size",
         "examples": [
@@ -365,6 +379,7 @@
     },
     "lourd": {
         "word": "lourd",
+        "ipa": "luʁ",
         "id": "size_15",
         "group": "size",
         "examples": [
@@ -391,6 +406,7 @@
     },
     "bon": {
         "word": "bon",
+        "ipa": "bɔ̃",
         "id": "quality_01",
         "group": "quality",
         "examples": [
@@ -417,6 +433,7 @@
     },
     "mauvais": {
         "word": "mauvais",
+        "ipa": "mɔvɛ",
         "id": "quality_02",
         "group": "quality",
         "examples": [
@@ -443,6 +460,7 @@
     },
     "bon marché": {
         "word": "bon marché",
+        "ipa": "bɔ̃ maʁʃe",
         "id": "quality_03",
         "group": "quality",
         "examples": [
@@ -468,6 +486,7 @@
     },
     "cher": {
         "word": "cher",
+        "ipa": "ʃɛʁ",
         "id": "quality_04",
         "group": "quality",
         "examples": [
@@ -494,6 +513,7 @@
     },
     "facile": {
         "word": "facile",
+        "ipa": "fasil",
         "id": "quality_05",
         "group": "quality",
         "examples": [
@@ -520,6 +540,7 @@
     },
     "difficile": {
         "word": "difficile",
+        "ipa": "difisil",
         "id": "quality_06",
         "group": "quality",
         "examples": [
@@ -546,6 +567,7 @@
     },
     "important": {
         "word": "important",
+        "ipa": "ɛ̃pɔʁtɑ̃",
         "id": "quality_07",
         "group": "quality",
         "examples": [
@@ -572,6 +594,7 @@
     },
     "correct": {
         "word": "correct",
+        "ipa": "kɔʁɛkt",
         "id": "quality_08",
         "group": "quality",
         "examples": [
@@ -596,6 +619,7 @@
     },
     "faux": {
         "word": "faux",
+        "ipa": "fo",
         "id": "quality_09",
         "group": "quality",
         "examples": [
@@ -620,6 +644,7 @@
     },
     "beau": {
         "word": "beau",
+        "ipa": "bo",
         "id": "quality_10",
         "group": "quality",
         "examples": [
@@ -646,6 +671,7 @@
     },
     "laid": {
         "word": "laid",
+        "ipa": "lɛ",
         "id": "quality_11",
         "group": "quality",
         "examples": [
@@ -672,6 +698,7 @@
     },
     "intéressant": {
         "word": "intéressant",
+        "ipa": "ɛ̃teʁesɑ̃",
         "id": "quality_12",
         "group": "quality",
         "examples": [
@@ -698,6 +725,7 @@
     },
     "ennuyeux": {
         "word": "ennuyeux",
+        "ipa": "ɑ̃nɥijø",
         "id": "quality_13",
         "group": "quality",
         "examples": [
@@ -724,6 +752,7 @@
     },
     "confortable": {
         "word": "confortable",
+        "ipa": "kɔ̃fɔʁtabl",
         "id": "quality_14",
         "group": "quality",
         "examples": [
@@ -750,6 +779,7 @@
     },
     "pratique": {
         "word": "pratique",
+        "ipa": "pʁatik",
         "id": "quality_15",
         "group": "quality",
         "examples": [
@@ -776,6 +806,7 @@
     },
     "vieux": {
         "word": "vieux",
+        "ipa": "vjø",
         "id": "state_01",
         "group": "state",
         "examples": [
@@ -802,6 +833,7 @@
     },
     "jeune": {
         "word": "jeune",
+        "ipa": "ʒœn",
         "id": "state_02",
         "group": "state",
         "examples": [
@@ -828,6 +860,7 @@
     },
     "nouveau": {
         "word": "nouveau",
+        "ipa": "nuvo",
         "id": "state_03",
         "group": "state",
         "examples": [
@@ -854,6 +887,7 @@
     },
     "fini": {
         "word": "fini",
+        "ipa": "fini",
         "id": "state_04",
         "group": "state",
         "examples": [
@@ -878,6 +912,7 @@
     },
     "cassé": {
         "word": "cassé",
+        "ipa": "kase",
         "id": "state_05",
         "group": "state",
         "examples": [
@@ -902,6 +937,7 @@
     },
     "ouvert": {
         "word": "ouvert",
+        "ipa": "uvɛʁ",
         "id": "state_06",
         "group": "state",
         "examples": [
@@ -926,6 +962,7 @@
     },
     "fermé": {
         "word": "fermé",
+        "ipa": "fɛʁme",
         "id": "state_07",
         "group": "state",
         "examples": [
@@ -950,6 +987,7 @@
     },
     "libre": {
         "word": "libre",
+        "ipa": "libʁ",
         "id": "state_08",
         "group": "state",
         "examples": [
@@ -976,6 +1014,7 @@
     },
     "occupé": {
         "word": "occupé",
+        "ipa": "ɔkype",
         "id": "state_09",
         "group": "state",
         "examples": [
@@ -1000,6 +1039,7 @@
     },
     "plein": {
         "word": "plein",
+        "ipa": "plɛ̃",
         "id": "state_10",
         "group": "state",
         "examples": [
@@ -1026,6 +1066,7 @@
     },
     "vide": {
         "word": "vide",
+        "ipa": "vid",
         "id": "state_11",
         "group": "state",
         "examples": [
@@ -1052,6 +1093,7 @@
     },
     "propre": {
         "word": "propre",
+        "ipa": "pʁɔpʁ",
         "id": "state_12",
         "group": "state",
         "examples": [
@@ -1078,6 +1120,7 @@
     },
     "sale": {
         "word": "sale",
+        "ipa": "sal",
         "id": "state_13",
         "group": "state",
         "examples": [
@@ -1104,6 +1147,7 @@
     },
     "marié": {
         "word": "marié",
+        "ipa": "maʁje",
         "id": "state_14",
         "group": "state",
         "examples": [
@@ -1128,6 +1172,7 @@
     },
     "célibataire": {
         "word": "célibataire",
+        "ipa": "selibatɛʁ",
         "id": "state_15",
         "group": "state",
         "examples": [
@@ -1152,6 +1197,7 @@
     },
     "chaud": {
         "word": "chaud",
+        "ipa": "ʃo",
         "id": "senses_01",
         "group": "senses",
         "examples": [
@@ -1178,6 +1224,7 @@
     },
     "froid": {
         "word": "froid",
+        "ipa": "fʁwa",
         "id": "senses_02",
         "group": "senses",
         "examples": [
@@ -1204,6 +1251,7 @@
     },
     "brûlant": {
         "word": "brûlant",
+        "ipa": "bʁylɑ̃",
         "id": "senses_03",
         "group": "senses",
         "examples": [
@@ -1230,6 +1278,7 @@
     },
     "frais": {
         "word": "frais",
+        "ipa": "fʁɛ",
         "id": "senses_04",
         "group": "senses",
         "examples": [
@@ -1256,6 +1305,7 @@
     },
     "mouillé": {
         "word": "mouillé",
+        "ipa": "muje",
         "id": "senses_05",
         "group": "senses",
         "examples": [
@@ -1282,6 +1332,7 @@
     },
     "sec": {
         "word": "sec",
+        "ipa": "sɛk",
         "id": "senses_06",
         "group": "senses",
         "examples": [
@@ -1308,6 +1359,7 @@
     },
     "lumineux": {
         "word": "lumineux",
+        "ipa": "lyminø",
         "id": "senses_07",
         "group": "senses",
         "examples": [
@@ -1334,6 +1386,7 @@
     },
     "sombre": {
         "word": "sombre",
+        "ipa": "sɔ̃bʁ",
         "id": "senses_08",
         "group": "senses",
         "examples": [
@@ -1360,6 +1413,7 @@
     },
     "bruyant": {
         "word": "bruyant",
+        "ipa": "bʁɥijɑ̃",
         "id": "senses_09",
         "group": "senses",
         "examples": [
@@ -1386,6 +1440,7 @@
     },
     "silencieux": {
         "word": "silencieux",
+        "ipa": "silɑ̃sjø",
         "id": "senses_10",
         "group": "senses",
         "examples": [
@@ -1412,6 +1467,7 @@
     },
     "sain": {
         "word": "sain",
+        "ipa": "sɛ̃",
         "id": "senses_11",
         "group": "senses",
         "examples": [
@@ -1438,6 +1494,7 @@
     },
     "malade": {
         "word": "malade",
+        "ipa": "malad",
         "id": "senses_12",
         "group": "senses",
         "examples": [
@@ -1464,6 +1521,7 @@
     },
     "affamé": {
         "word": "affamé",
+        "ipa": "afame",
         "id": "senses_13",
         "group": "senses",
         "examples": [
@@ -1491,6 +1549,7 @@
     },
     "assoiffé": {
         "word": "assoiffé",
+        "ipa": "aswafe",
         "id": "senses_14",
         "group": "senses",
         "examples": [
@@ -1517,6 +1576,7 @@
     },
     "fatigué": {
         "word": "fatigué",
+        "ipa": "fatiɡe",
         "id": "senses_15",
         "group": "senses",
         "examples": [
@@ -1543,6 +1603,7 @@
     },
     "tardif": {
         "word": "tardif",
+        "ipa": "taʁdif",
         "id": "feelings_01",
         "group": "feelings",
         "examples": [
@@ -1570,6 +1631,7 @@
     },
     "précoce": {
         "word": "précoce",
+        "ipa": "pʁekɔs",
         "id": "feelings_02",
         "group": "feelings",
         "examples": [
@@ -1597,6 +1659,7 @@
     },
     "rapide": {
         "word": "rapide",
+        "ipa": "ʁapid",
         "id": "feelings_03",
         "group": "feelings",
         "examples": [
@@ -1623,6 +1686,7 @@
     },
     "lent": {
         "word": "lent",
+        "ipa": "lɑ̃",
         "id": "feelings_04",
         "group": "feelings",
         "examples": [
@@ -1649,6 +1713,7 @@
     },
     "aimable": {
         "word": "aimable",
+        "ipa": "ɛmabl",
         "id": "feelings_05",
         "group": "feelings",
         "examples": [
@@ -1675,6 +1740,7 @@
     },
     "sympa": {
         "word": "sympa",
+        "ipa": "sɛ̃pa",
         "id": "feelings_06",
         "group": "feelings",
         "examples": [
@@ -1702,6 +1768,7 @@
     },
     "amusant": {
         "word": "amusant",
+        "ipa": "amyzɑ̃",
         "id": "feelings_07",
         "group": "feelings",
         "examples": [
@@ -1728,6 +1795,7 @@
     },
     "triste": {
         "word": "triste",
+        "ipa": "tʁist",
         "id": "feelings_08",
         "group": "feelings",
         "examples": [
@@ -1754,6 +1822,7 @@
     },
     "heureux": {
         "word": "heureux",
+        "ipa": "øʁø",
         "id": "feelings_09",
         "group": "feelings",
         "examples": [
@@ -1780,6 +1849,7 @@
     },
     "méchant": {
         "word": "méchant",
+        "ipa": "meʃɑ̃",
         "id": "feelings_10",
         "group": "feelings",
         "examples": [
@@ -1806,6 +1876,7 @@
     },
     "calme": {
         "word": "calme",
+        "ipa": "kalm",
         "id": "feelings_11",
         "group": "feelings",
         "examples": [
@@ -1832,6 +1903,7 @@
     },
     "délicieux": {
         "word": "délicieux",
+        "ipa": "delisjø",
         "id": "feelings_12",
         "group": "feelings",
         "examples": [
@@ -1857,6 +1929,7 @@
     },
     "sucré": {
         "word": "sucré",
+        "ipa": "sykʁe",
         "id": "feelings_13",
         "group": "feelings",
         "examples": [
@@ -1883,6 +1956,7 @@
     },
     "salé": {
         "word": "salé",
+        "ipa": "sale",
         "id": "feelings_14",
         "group": "feelings",
         "examples": [
@@ -1909,6 +1983,7 @@
     },
     "acide": {
         "word": "acide",
+        "ipa": "asid",
         "id": "feelings_15",
         "group": "feelings",
         "examples": [
