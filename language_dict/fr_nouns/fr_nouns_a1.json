@@ -11,6 +11,11 @@
       "plural": "les hommes",
       "plural_type": "regular",
       "ipa": "ɔm",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'homme est grand.",
         "Je connais l'homme."
@@ -42,6 +47,11 @@
       "plural": "les femmes",
       "plural_type": "regular",
       "ipa": "fam",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La femme est professeur.",
         "La femme habite ici."
@@ -73,6 +83,11 @@
       "plural": "les enfants",
       "plural_type": "regular",
       "ipa": "ɑ̃fɑ̃",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'enfant joue dans le jardin.",
         "Je vois un enfant."
@@ -104,6 +119,11 @@
       "plural": "les familles",
       "plural_type": "regular",
       "ipa": "famij",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ma famille est grande.",
         "La famille habite à Berlin."
@@ -135,6 +155,11 @@
       "plural": "les amis",
       "plural_type": "regular",
       "ipa": "ami",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "C'est mon ami.",
         "Mon ami vient d'Espagne."
@@ -166,6 +191,11 @@
       "plural": "les amies",
       "plural_type": "regular",
       "ipa": "ami",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mon amie s'appelle Anna.",
         "Je rencontre mon amie."
@@ -197,6 +227,11 @@
       "plural": "les pères",
       "plural_type": "regular",
       "ipa": "pɛʁ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mon père travaille beaucoup.",
         "Le père cuisine aujourd'hui."
@@ -228,6 +263,11 @@
       "plural": "les mères",
       "plural_type": "regular",
       "ipa": "mɛʁ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ma mère est médecin.",
         "La mère lit un livre."
@@ -259,6 +299,11 @@
       "plural": "les frères",
       "plural_type": "regular",
       "ipa": "fʁɛʁ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mon frère a dix ans.",
         "J'ai un frère."
@@ -290,6 +335,11 @@
       "plural": "les sœurs",
       "plural_type": "regular",
       "ipa": "sœʁ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ma sœur habite à Hambourg.",
         "J'aime ma sœur."
@@ -321,6 +371,11 @@
       "plural": "les fils",
       "plural_type": "regular",
       "ipa": "fis",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Le fils joue au football.",
         "C'est mon fils."
@@ -352,6 +407,11 @@
       "plural": "les filles",
       "plural_type": "regular",
       "ipa": "fij",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "note": "hier: Tochter (la fille)",
       "examples": [
         "Ma fille va à l'école.",
@@ -384,6 +444,11 @@
       "plural": "les garçons",
       "plural_type": "regular",
       "ipa": "ɡaʁsɔ̃",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le garçon est très gentil.",
         "Le garçon aime jouer."
@@ -415,6 +480,11 @@
       "plural": "les filles",
       "plural_type": "regular",
       "ipa": "fij",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "hier: Mädchen (la fille)",
       "examples": [
         "La fille chante bien.",
@@ -447,6 +517,11 @@
       "plural": "les voisins",
       "plural_type": "regular",
       "ipa": "vwazɛ̃",
+      "tags": {
+        "topic": "people",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Mon voisin est sympathique.",
         "Le voisin m'aide."
@@ -478,6 +553,11 @@
       "plural": "les appartements",
       "plural_type": "regular",
       "ipa": "apaʁtəmɑ̃",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'appartement est petit.",
         "Je cherche un appartement."
@@ -513,6 +593,11 @@
       "plural": "les maisons",
       "plural_type": "regular",
       "ipa": "mɛzɔ̃",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La maison est vieille.",
         "Nous avons une maison."
@@ -544,6 +629,11 @@
       "plural": "les chambres",
       "plural_type": "regular",
       "ipa": "ʃɑ̃bʁ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ma chambre est grande.",
         "La chambre a une fenêtre."
@@ -579,6 +669,11 @@
       "plural": "les cuisines",
       "plural_type": "regular",
       "ipa": "kɥizin",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La cuisine est moderne.",
         "Je cuisine dans la cuisine."
@@ -610,6 +705,11 @@
       "plural": "les salles de bain",
       "plural_type": "regular",
       "ipa": "sal də bɛ̃",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La salle de bain est propre.",
         "Je nettoie la salle de bain."
@@ -641,6 +741,11 @@
       "plural": "les chambres à coucher",
       "plural_type": "regular",
       "ipa": "ʃɑ̃bʁ a kuʃe",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La chambre à coucher est en haut.",
         "Je dors dans la chambre à coucher."
@@ -672,6 +777,11 @@
       "plural": "les salons",
       "plural_type": "regular",
       "ipa": "salɔ̃",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Dans le salon, il y a un canapé.",
         "Nous nous asseyons dans le salon."
@@ -703,6 +813,11 @@
       "plural": "les tables",
       "plural_type": "regular",
       "ipa": "tabl",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La table est grande.",
         "Le livre est sur la table."
@@ -734,6 +849,11 @@
       "plural": "les chaises",
       "plural_type": "regular",
       "ipa": "ʃɛz",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La chaise est confortable.",
         "Je m'assois sur la chaise."
@@ -765,6 +885,11 @@
       "plural": "les lits",
       "plural_type": "regular",
       "ipa": "li",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le lit est doux.",
         "Je vais au lit."
@@ -796,6 +921,11 @@
       "plural": "les armoires",
       "plural_type": "regular",
       "ipa": "aʁmwaʁ",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "L'armoire est neuve.",
         "Les vêtements sont dans l'armoire."
@@ -827,6 +957,11 @@
       "plural": "les canapés",
       "plural_type": "regular",
       "ipa": "kanape",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Le canapé est gris.",
         "Nous nous asseyons sur le canapé."
@@ -858,6 +993,11 @@
       "plural": "les lampes",
       "plural_type": "regular",
       "ipa": "lɑ̃p",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La lampe est cassée.",
         "La lampe est sur la table."
@@ -889,6 +1029,11 @@
       "plural": "les portes",
       "plural_type": "regular",
       "ipa": "pɔʁt",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La porte est ouverte.",
         "Ferme la porte, s'il te plaît."
@@ -920,6 +1065,11 @@
       "plural": "les fenêtres",
       "plural_type": "regular",
       "ipa": "fənɛtʁ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La fenêtre est grande.",
         "Ouvre la fenêtre, s'il te plaît."
@@ -951,6 +1101,11 @@
       "plural": "les balcons",
       "plural_type": "regular",
       "ipa": "balkɔ̃",
+      "tags": {
+        "topic": "home",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Nous avons un balcon.",
         "J'aime m'asseoir sur le balcon."
@@ -982,6 +1137,11 @@
       "plural": "les jardins",
       "plural_type": "regular",
       "ipa": "ʒaʁdɛ̃",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Le jardin est beau.",
         "Les enfants jouent dans le jardin."
@@ -1013,6 +1173,11 @@
       "plural": "les loyers",
       "plural_type": "regular",
       "ipa": "lwaje",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Le loyer est cher.",
         "Je paie le loyer à la fin du mois."
@@ -1044,6 +1209,11 @@
       "plural": "les pains",
       "plural_type": "regular",
       "ipa": "pɛ̃",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le pain est frais.",
         "J'achète du pain à la boulangerie."
@@ -1075,6 +1245,11 @@
       "plural": "les fromages",
       "plural_type": "regular",
       "ipa": "fʁɔmaʒ",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le fromage est bon.",
         "Je mange du pain avec du fromage."
@@ -1106,6 +1281,11 @@
       "plural": "les pommes",
       "plural_type": "regular",
       "ipa": "pɔm",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La pomme est rouge.",
         "Je mange une pomme chaque jour."
@@ -1137,6 +1317,11 @@
       "plural": "les bananes",
       "plural_type": "regular",
       "ipa": "banan",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La banane est jaune.",
         "J'achète trois bananes."
@@ -1168,6 +1353,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "o",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "L'eau est froide.",
@@ -1196,6 +1386,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "kafe",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Le café est chaud.",
@@ -1228,6 +1423,11 @@
       "plural": "les thés",
       "plural_type": "regular",
       "ipa": "te",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le thé est bon.",
         "J'aime boire du thé."
@@ -1259,6 +1459,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "lɛ",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually no plural",
       "examples": [
         "Le lait est frais.",
@@ -1287,6 +1492,11 @@
       "plural": "les œufs",
       "plural_type": "regular",
       "ipa": "œf",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'œuf est cuit.",
         "Je mange deux œufs au petit-déjeuner."
@@ -1318,6 +1528,11 @@
       "plural": "les poissons",
       "plural_type": "regular",
       "ipa": "pwasɔ̃",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le poisson est délicieux.",
         "J'aime manger du poisson."
@@ -1349,6 +1564,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "vjɑ̃d",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "La viande est chère.",
@@ -1377,6 +1597,11 @@
       "plural": "les salades",
       "plural_type": "regular",
       "ipa": "salad",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La salade est fraîche.",
         "Je prends la salade."
@@ -1408,6 +1633,11 @@
       "plural": "les soupes",
       "plural_type": "regular",
       "ipa": "sup",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La soupe est chaude.",
         "La soupe est bonne."
@@ -1439,6 +1669,11 @@
       "plural": "les gâteaux",
       "plural_type": "irregular",
       "ipa": "ɡato",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le gâteau est sucré.",
         "Je fais un gâteau."
@@ -1470,6 +1705,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ɡlas",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "La glace est froide.",
@@ -1498,6 +1738,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "fʁɥi",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually plural",
       "examples": [
         "Les fruits sont frais.",
@@ -1526,6 +1771,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "leɡym",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually plural",
       "examples": [
         "Les légumes sont sains.",
@@ -1554,6 +1804,11 @@
       "plural": "les jus",
       "plural_type": "regular",
       "ipa": "ʒy",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Le jus est sucré.",
         "Je bois un jus."
@@ -1585,6 +1840,11 @@
       "plural": "les travaux",
       "plural_type": "irregular",
       "ipa": "tʁavaj",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le travail me plaît.",
         "Je vais au travail."
@@ -1620,6 +1880,11 @@
       "plural": "les métiers",
       "plural_type": "regular",
       "ipa": "metje",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Quel est ton métier ?",
         "Mon métier est professeur."
@@ -1651,6 +1916,11 @@
       "plural": "les bureaux",
       "plural_type": "irregular",
       "ipa": "byʁo",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Le bureau est au troisième étage.",
         "Je travaille au bureau."
@@ -1682,6 +1952,11 @@
       "plural": "les rendez-vous",
       "plural_type": "regular",
       "ipa": "ʁɑ̃devu",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "J'ai un rendez-vous à 10 heures.",
         "Le rendez-vous est important."
@@ -1717,6 +1992,11 @@
       "plural": "les pauses",
       "plural_type": "regular",
       "ipa": "poz",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Nous faisons une pause.",
         "La pause est à 12 heures."
@@ -1752,6 +2032,11 @@
       "plural": "les ordinateurs",
       "plural_type": "regular",
       "ipa": "ɔʁdinatœʁ",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'ordinateur est neuf.",
         "Je travaille sur l'ordinateur."
@@ -1783,6 +2068,11 @@
       "plural": "les téléphones",
       "plural_type": "regular",
       "ipa": "telefɔn",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le téléphone sonne.",
         "Mon téléphone est cassé."
@@ -1814,6 +2104,11 @@
       "plural": "les e-mails",
       "plural_type": "regular",
       "ipa": "imɛl",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "J'écris un e-mail.",
         "J'ai reçu un e-mail."
@@ -1849,6 +2144,11 @@
       "plural": "les jours",
       "plural_type": "regular",
       "ipa": "ʒuʁ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le jour est beau.",
         "J'ai un bon jour."
@@ -1880,6 +2180,11 @@
       "plural": "les semaines",
       "plural_type": "regular",
       "ipa": "səmɛn",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La semaine est longue.",
         "Je travaille cinq jours par semaine."
@@ -1911,6 +2216,11 @@
       "plural": "les mois",
       "plural_type": "regular",
       "ipa": "mwa",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le mois est presque fini.",
         "Je paie le loyer chaque mois."
@@ -1942,6 +2252,11 @@
       "plural": "les années",
       "plural_type": "regular",
       "ipa": "ane",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'année a douze mois.",
         "J'apprends l'allemand depuis un an."
@@ -1973,6 +2288,11 @@
       "plural": "les horloges",
       "plural_type": "regular",
       "ipa": "ɔʁlɔʒ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "L'horloge est cassée.",
         "Quelle heure est-il ?"
@@ -2004,6 +2324,11 @@
       "plural": "les matins",
       "plural_type": "regular",
       "ipa": "matɛ̃",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le matin est calme.",
         "Le matin, je bois du café."
@@ -2035,6 +2360,11 @@
       "plural": "les soirs",
       "plural_type": "regular",
       "ipa": "swaʁ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le soir est beau.",
         "Le soir, je regarde la télé."
@@ -2066,6 +2396,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "spɔʁ",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Le sport est sain.",
@@ -2098,6 +2433,11 @@
       "plural": "les cinémas",
       "plural_type": "regular",
       "ipa": "sinema",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le cinéma est nouveau.",
         "Nous allons au cinéma."
@@ -2133,6 +2473,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "myzik",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "La musique est forte.",
@@ -2165,6 +2510,11 @@
       "plural": "les parcs",
       "plural_type": "regular",
       "ipa": "paʁk",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le parc est grand.",
         "Nous allons au parc."
@@ -2196,6 +2546,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "tɑ̃",
+      "tags": {
+        "topic": "weather",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "Le temps est beau.",
@@ -2224,6 +2579,11 @@
       "plural": "les livres",
       "plural_type": "regular",
       "ipa": "livʁ",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le livre est intéressant.",
         "Je lis un livre."
@@ -2255,6 +2615,11 @@
       "plural": "les films",
       "plural_type": "regular",
       "ipa": "film",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le film est bien.",
         "Je regarde un film."
@@ -2286,6 +2651,11 @@
       "plural": "les jeux",
       "plural_type": "irregular",
       "ipa": "ʒø",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le jeu est amusant.",
         "Nous jouons à un jeu."
@@ -2317,6 +2687,11 @@
       "plural": "les ballons",
       "plural_type": "regular",
       "ipa": "balɔ̃",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le ballon est rond.",
         "Les enfants jouent avec le ballon."
@@ -2348,6 +2723,11 @@
       "plural": "les vélos",
       "plural_type": "regular",
       "ipa": "velo",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le vélo est neuf.",
         "Je fais du vélo."
@@ -2379,6 +2759,11 @@
       "plural": "les lacs",
       "plural_type": "regular",
       "ipa": "lak",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Le lac est profond.",
         "Nous nageons dans le lac."
@@ -2410,6 +2795,11 @@
       "plural": "les montagnes",
       "plural_type": "regular",
       "ipa": "mɔ̃taɲ",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La montagne est haute.",
         "Nous faisons de la randonnée en montagne."
@@ -2441,6 +2831,11 @@
       "plural": "les villes",
       "plural_type": "regular",
       "ipa": "vil",
+      "tags": {
+        "topic": "nature",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La ville est grande.",
         "J'habite dans une petite ville."
@@ -2472,6 +2867,11 @@
       "plural": "les pays",
       "plural_type": "regular",
       "ipa": "pei",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Le pays est beau.",
         "Je viens d'un pays chaud."
@@ -2503,6 +2903,11 @@
       "plural": "les rues",
       "plural_type": "regular",
       "ipa": "ʁy",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La rue est longue.",
         "J'habite dans cette rue."

@@ -1,6 +1,11 @@
 {
   "infinitive": "manger",
   "ipa": "mɑ̃ʒe",
+  "tags": {
+    "topic": "food",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "past": {
     "translations": [

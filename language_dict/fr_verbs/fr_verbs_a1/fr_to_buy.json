@@ -1,6 +1,11 @@
 {
   "infinitive": "acheter",
   "ipa": "aʃte",
+  "tags": {
+    "topic": "work",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "acheter une voiture",

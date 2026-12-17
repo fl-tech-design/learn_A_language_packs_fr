@@ -1,6 +1,11 @@
 {
   "infinitive": "vendre",
   "ipa": "vɑ̃dʁ",
+  "tags": {
+    "topic": "work",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "vendre une voiture",

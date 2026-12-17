@@ -1,6 +1,11 @@
 {
   "infinitive": "boire",
   "ipa": "bwaʁ",
+  "tags": {
+    "topic": "food",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

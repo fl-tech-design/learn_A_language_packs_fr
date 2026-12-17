@@ -1,6 +1,11 @@
 {
   "infinitive": "travailler",
   "ipa": "tʁavaje",
+  "tags": {
+    "topic": "work",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "travailler dans un bureau",

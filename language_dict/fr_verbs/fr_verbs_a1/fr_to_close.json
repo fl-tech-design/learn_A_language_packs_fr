@@ -1,6 +1,11 @@
 {
   "infinitive": "fermer",
   "ipa": "fɛʁme",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "fermer la porte",

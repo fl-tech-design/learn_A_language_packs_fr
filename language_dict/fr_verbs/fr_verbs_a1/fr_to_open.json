@@ -1,6 +1,11 @@
 {
   "infinitive": "ouvrir",
   "ipa": "uvʁiʁ",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "ouvrir la porte",
