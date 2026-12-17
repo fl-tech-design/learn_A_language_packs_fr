@@ -2,6 +2,17 @@
   "infinitive": "parler",
   "ipa": "paʁle",
   "conjugation_type": "regular",
+  "collocations": [
+    "parler français",
+    "parler au téléphone"
+  ],
+  "word_family": [
+    "la parole",
+    "le parler"
+  ],
+  "synonyms": [
+    "bavarder"
+  ],
   "past": {
     "translations": [
       "je parlais",

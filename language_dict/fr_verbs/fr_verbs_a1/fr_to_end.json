@@ -2,6 +2,20 @@
   "infinitive": "terminer",
   "ipa": "tɛʁmine",
   "conjugation_type": "regular",
+  "collocations": [
+    "terminer bien",
+    "terminer mal"
+  ],
+  "word_family": [
+    "le terme",
+    "la terminaison"
+  ],
+  "synonyms": [
+    "finir"
+  ],
+  "antonyms": [
+    "commencer"
+  ],
   "past": {
     "translations": [
       "j'ai terminé",

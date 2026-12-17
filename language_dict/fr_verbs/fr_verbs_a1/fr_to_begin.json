@@ -2,6 +2,16 @@
   "infinitive": "commencer",
   "ipa": "kɔmɑ̃se",
   "conjugation_type": "regular",
+  "collocations": [
+    "commencer le travail",
+    "commencer une conversation"
+  ],
+  "synonyms": [
+    "débuter"
+  ],
+  "antonyms": [
+    "terminer"
+  ],
   "past": {
     "translations": [
       "je commençais",

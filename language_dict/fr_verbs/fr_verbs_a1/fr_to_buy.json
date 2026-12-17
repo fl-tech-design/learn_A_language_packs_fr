@@ -2,6 +2,17 @@
   "infinitive": "acheter",
   "ipa": "aʃte",
   "conjugation_type": "irregular",
+  "collocations": [
+    "acheter une voiture",
+    "acheter du pain"
+  ],
+  "word_family": [
+    "l'achat",
+    "l'acheteur"
+  ],
+  "antonyms": [
+    "vendre"
+  ],
   "past": {
     "translations": [
       "j'achetais",

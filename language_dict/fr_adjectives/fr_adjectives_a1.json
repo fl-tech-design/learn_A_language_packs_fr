@@ -8,6 +8,9 @@
             "La maison est grande.",
             "Mon frère est très grand."
         ],
+        "synonyms": [
+            "immense"
+        ],
         "opposite": "petit",
         "comparative": "plus grand",
         "superlative": "le plus grand",
@@ -34,6 +37,9 @@
         "examples": [
             "L'enfant est petit.",
             "L'appartement est petit."
+        ],
+        "synonyms": [
+            "minuscule"
         ],
         "opposite": "grand",
         "comparative": "plus petit",
@@ -224,6 +230,9 @@
             "Le chemin est étroit.",
             "La rue est étroite."
         ],
+        "synonyms": [
+            "serré"
+        ],
         "opposite": "large",
         "comparative": "plus étroit",
         "superlative": "le plus étroit",
@@ -413,6 +422,9 @@
             "La nourriture est bonne.",
             "Je vais bien."
         ],
+        "synonyms": [
+            "excellent"
+        ],
         "opposite": "mauvais",
         "comparative": "meilleur",
         "superlative": "le meilleur",
@@ -440,6 +452,9 @@
             "Le temps est mauvais.",
             "Le film est mauvais."
         ],
+        "synonyms": [
+            "médiocre"
+        ],
         "opposite": "bon",
         "comparative": "pire",
         "superlative": "le pire",
@@ -466,6 +481,9 @@
         "examples": [
             "Le pain est bon marché.",
             "Les chaussures sont bon marché."
+        ],
+        "synonyms": [
+            "pas cher"
         ],
         "opposite": "cher",
         "note": "invariable, kein Komparativ/Superlativ im A1-Kontext",
@@ -520,6 +538,9 @@
             "L'exercice est facile.",
             "C'est très facile."
         ],
+        "synonyms": [
+            "simple"
+        ],
         "opposite": "difficile",
         "comparative": "plus facile",
         "superlative": "le plus facile",
@@ -546,6 +567,9 @@
         "examples": [
             "La question est difficile.",
             "L'allemand n'est pas difficile."
+        ],
+        "synonyms": [
+            "compliqué"
         ],
         "opposite": "facile",
         "comparative": "plus difficile",
@@ -601,6 +625,9 @@
             "La réponse est correcte.",
             "C'est correct."
         ],
+        "synonyms": [
+            "exact"
+        ],
         "opposite": "faux",
         "audio": {
             "male": "audio/fr/adjectives/fr_audio_correct_m.mp3",
@@ -650,6 +677,9 @@
         "examples": [
             "La fleur est belle.",
             "Le temps est beau."
+        ],
+        "synonyms": [
+            "joli"
         ],
         "opposite": "laid",
         "comparative": "plus beau",
@@ -705,6 +735,9 @@
             "Le livre est intéressant.",
             "Le film est intéressant."
         ],
+        "synonyms": [
+            "passionnant"
+        ],
         "opposite": "ennuyeux",
         "comparative": "plus intéressant",
         "superlative": "le plus intéressant",
@@ -759,6 +792,9 @@
             "La chaise est confortable.",
             "Les chaussures sont confortables."
         ],
+        "synonyms": [
+            "agréable"
+        ],
         "opposite": "inconfortable",
         "comparative": "plus confortable",
         "superlative": "le plus confortable",
@@ -785,6 +821,9 @@
         "examples": [
             "Le sac est pratique.",
             "C'est très pratique."
+        ],
+        "synonyms": [
+            "utile"
         ],
         "opposite": "peu pratique",
         "comparative": "plus pratique",
@@ -918,6 +957,9 @@
         "examples": [
             "La voiture est cassée.",
             "Mon téléphone est cassé."
+        ],
+        "synonyms": [
+            "abîmé"
         ],
         "opposite": "entier",
         "audio": {
@@ -1720,6 +1762,9 @@
             "La femme est aimable.",
             "Le vendeur est aimable."
         ],
+        "synonyms": [
+            "sympa"
+        ],
         "opposite": "désagréable",
         "comparative": "plus aimable",
         "superlative": "le plus aimable",
@@ -1746,6 +1791,9 @@
         "examples": [
             "Le voisin est sympa.",
             "C'est sympa de ta part."
+        ],
+        "synonyms": [
+            "aimable"
         ],
         "opposite": "antipathique",
         "note": "umgangssprachlich; formeller: 'sympathique'",
@@ -1774,6 +1822,9 @@
         "examples": [
             "Le film est amusant.",
             "Il est très amusant."
+        ],
+        "synonyms": [
+            "drôle"
         ],
         "opposite": "triste",
         "comparative": "plus amusant",
@@ -1828,6 +1879,9 @@
         "examples": [
             "Je suis heureux.",
             "Les enfants sont heureux."
+        ],
+        "synonyms": [
+            "content"
         ],
         "opposite": "triste",
         "comparative": "plus heureux",
@@ -1909,6 +1963,9 @@
         "examples": [
             "La nourriture est délicieuse.",
             "Le gâteau est délicieux."
+        ],
+        "synonyms": [
+            "savoureux"
         ],
         "comparative": "plus délicieux",
         "superlative": "le plus délicieux",

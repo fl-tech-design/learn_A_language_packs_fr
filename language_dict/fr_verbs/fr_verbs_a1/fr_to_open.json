@@ -2,6 +2,17 @@
   "infinitive": "ouvrir",
   "ipa": "uvʁiʁ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "ouvrir la porte",
+    "ouvrir la fenêtre"
+  ],
+  "word_family": [
+    "ouvert",
+    "l'ouverture"
+  ],
+  "antonyms": [
+    "fermer"
+  ],
   "past": {
     "translations": [
       "j'ai ouvert",

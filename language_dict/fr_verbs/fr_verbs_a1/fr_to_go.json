@@ -2,6 +2,16 @@
   "infinitive": "aller",
   "ipa": "ale",
   "conjugation_type": "irregular",
+  "collocations": [
+    "aller à la maison",
+    "aller faire les courses"
+  ],
+  "synonyms": [
+    "partir"
+  ],
+  "antonyms": [
+    "venir"
+  ],
   "past": {
     "translations": [
       "je suis allé",

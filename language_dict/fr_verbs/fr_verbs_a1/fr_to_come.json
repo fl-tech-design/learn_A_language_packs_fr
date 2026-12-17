@@ -2,6 +2,16 @@
   "infinitive": "venir",
   "ipa": "vəniʁ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "venir à la maison",
+    "venir en retard"
+  ],
+  "synonyms": [
+    "arriver"
+  ],
+  "antonyms": [
+    "aller"
+  ],
   "past": {
     "translations": [
       "je suis venu",

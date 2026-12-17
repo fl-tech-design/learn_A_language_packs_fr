@@ -2,6 +2,14 @@
   "infinitive": "travailler",
   "ipa": "tʁavaje",
   "conjugation_type": "regular",
+  "collocations": [
+    "travailler dans un bureau",
+    "travailler comme professeur"
+  ],
+  "word_family": [
+    "le travail",
+    "le travailleur"
+  ],
   "past": {
     "translations": [
       "je travaillais",
