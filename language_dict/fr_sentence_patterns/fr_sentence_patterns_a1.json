@@ -1,0 +1,107 @@
+{
+    "pack": "satzmuster_fr_a1",
+    "language": "fr",
+    "level": "A1",
+    "type": "sentence_patterns",
+    "version": "1.0",
+    "groups": [
+        {
+            "id": "wunsch_besitz",
+            "title": "Souhaits et possession",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "want_01",
+                    "pattern": "Je voudrais {X}.",
+                    "example": "Je voudrais un café.",
+                    "variations": [
+                        "Je voudrais de l'eau.",
+                        "Je voudrais un thé.",
+                        "Je voudrais un sandwich."
+                    ],
+                    "note": "'Je voudrais' ist höflicher als 'Je veux'; 'de l'eau' = etwas Wasser."
+                },
+                {
+                    "id": "have_01",
+                    "pattern": "J'ai {X}.",
+                    "example": "J'ai un chien.",
+                    "variations": [
+                        "J'ai une voiture.",
+                        "J'ai une question.",
+                        "J'ai le temps."
+                    ],
+                    "note": "Bei abstrakten Nomen steht der bestimmte Artikel: 'J'ai le temps.'"
+                }
+            ]
+        },
+        {
+            "id": "fragen",
+            "title": "Questions",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "where_01",
+                    "pattern": "Où est {X} ?",
+                    "example": "Où est la gare ?",
+                    "variations": [
+                        "Où sont les toilettes ?",
+                        "Où est l'hôtel ?",
+                        "Où est la pharmacie ?"
+                    ],
+                    "note": "Plural: 'Où sont les toilettes ?'; sonst 'Où est ... ?'"
+                },
+                {
+                    "id": "cost_01",
+                    "pattern": "Combien coûte {X} ?",
+                    "example": "Combien coûte le pain ?",
+                    "variations": [
+                        "Combien coûte un café ?",
+                        "Combien coûte le billet ?",
+                        "Combien coûte une chambre ?"
+                    ],
+                    "note": "Singular 'coûte', Plural 'coûtent'."
+                }
+            ]
+        },
+        {
+            "id": "person",
+            "title": "Origine, logement et métier",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "from_01",
+                    "pattern": "Je viens de {X}.",
+                    "example": "Je viens d'Allemagne.",
+                    "variations": [
+                        "Je viens d'Espagne.",
+                        "Je viens de Turquie.",
+                        "Je viens de Suisse."
+                    ],
+                    "note": "Elision: 'de' wird vor Vokal zu 'd'' – 'Je viens d'Allemagne.'"
+                },
+                {
+                    "id": "live_01",
+                    "pattern": "J'habite à {X}.",
+                    "example": "J'habite à Berlin.",
+                    "variations": [
+                        "J'habite à Hambourg.",
+                        "J'habite dans une petite ville.",
+                        "J'habite dans un village."
+                    ],
+                    "note": "'habiter à' + Stadt, 'habiter dans' + Ort: dans une ville, dans un village."
+                },
+                {
+                    "id": "work_01",
+                    "pattern": "Je travaille comme {X}.",
+                    "example": "Je travaille comme professeur.",
+                    "variations": [
+                        "Je travaille comme médecin.",
+                        "Je travaille comme cuisinier.",
+                        "Je travaille comme vendeur."
+                    ],
+                    "note": "Nach 'comme' steht der Beruf ohne Artikel."
+                }
+            ]
+        }
+    ]
+}
