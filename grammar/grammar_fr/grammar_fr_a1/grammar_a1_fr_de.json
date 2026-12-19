@@ -1,0 +1,2045 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "fr",
+  "l2": "de"
+ },
+ "ui_languages": [
+  "fr"
+ ],
+ "l1_variant": "fr-FR",
+ "l2_variant": "de-CH",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Goethe-Zertifikat A1",
+   "telc Deutsch A1",
+   "ÖSD A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stable, unique, never reuse. Recommendation: L2-prefix, e.g. gr_a1_de_syn_001 (progress key)",
+  "level": "CEFR level, e.g. A1",
+  "category": "ID of a category from categories",
+  "order": "sort order inside the category, steps of 10",
+  "title": "UI title, keyed by ui_languages",
+  "summary": "one-liner for list view, keyed by ui_languages",
+  "explanation": "detailed explanation, keyed by ui_languages",
+  "contrast": "core difference L1 vs L2, keyed by ui_languages",
+  "examples": "list of {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs of blocks that should be read first",
+  "exam_focus": "optional, exam hint, keyed by ui_languages",
+  "tags": "free tags for filter/search"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "fr": "Premiers pas",
+    "de": "Erste Schritte"
+   },
+   "can_do": {
+    "fr": "Comprendre et construire des phrases simples sur soi-même et la vie quotidienne.",
+    "de": "Einfache Sätze über sich und den Alltag bilden und verstehen."
+   },
+   "exams": [
+    "Goethe-Zertifikat A1",
+    "telc Deutsch A1",
+    "ÖSD A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Structure de la phrase et ordre des mots",
+    "de": "Satzbau und Wortstellung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Verbes et temps",
+    "de": "Verben und Zeiten"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "de",
+   "parent": "verbs_tenses",
+   "title": {
+    "fr": "être et avoir",
+    "de": "sein und haben"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "de",
+   "parent": "verbs_tenses",
+   "title": {
+    "fr": "Verbes modaux",
+    "de": "Modalverben"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Questions et négation",
+    "de": "Fragen und Verneinung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Noms et articles",
+    "de": "Nomen und Artikel"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "cases",
+   "order": 7,
+   "scope": "de",
+   "parent": "nouns_articles",
+   "title": {
+    "fr": "Cas grammaticaux",
+    "de": "Kasus (die vier Fälle)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 8,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "fr": "Déterminants et quantifieurs",
+    "de": "Begleiter und Mengenwörter"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Pronoms",
+    "de": "Pronomen"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Adjectifs, adverbes, comparaison",
+    "de": "Adjektive, Adverbien, Steigerung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 11,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Prépositions",
+    "de": "Präpositionen"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 12,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "fr": "Conjonctions",
+    "de": "Konjunktionen"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_de_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "fr": "Le verbe conjugué toujours en 2e position",
+    "de": "Das konjugierte Verb immer an zweiter Stelle"
+   },
+   "summary": {
+    "fr": "En allemand, le verbe conjugué reste fixe en position 2, peu importe ce qui commence la phrase.",
+    "de": "Im Deutschen bleibt das konjugierte Verb fest an Position 2, egal was am Satzanfang steht."
+   },
+   "explanation": {
+    "fr": "En français, l'ordre canonique est Sujet-Verbe-Objet et reste stable. En allemand, la règle absolue pour un énoncé est la 'règle V2' : le verbe conjugué occupe toujours la deuxième position. Ce qui change, c'est ce qui se trouve avant lui. Si tu commences par un complément de temps ou de lieu, le sujet bascule juste après le verbe. 'Aujourd'hui je lis un livre' devient 'Heute lese ich ein Buch'.",
+    "de": "Im Französischen ist die Grundstellung Subjekt-Verb-Objekt und bleibt stabil. Im Deutschen gilt für Aussagesätze die feste 'V2-Regel': Das konjugierte Verb steht immer an zweiter Position. Was sich ändert, ist das Element davor. Beginnst du mit einer Zeit- oder Ortsangabe, rückt das Subjekt direkt hinter das Verb. 'Aujourd'hui je lis un livre' wird zu 'Heute lese ich ein Buch'."
+   },
+   "contrast": {
+    "fr": "Français : Sujet-Verbe-Objet rigide. Allemand : Verbe fixe en 2, le sujet est mobile.",
+    "de": "Französisch: starre Subjekt-Verb-Objekt-Folge. Deutsch: Verb fix an Position 2, Subjekt beweglich."
+   },
+   "examples": [
+    {
+     "l1": "Je lis un livre aujourd'hui.",
+     "l2": "Ich lese heute ein Buch.",
+     "hint": {
+      "fr": "Sujet - Verbe - Temps",
+      "de": "Subjekt - Verb - Zeit"
+     }
+    },
+    {
+     "l1": "Aujourd'hui, je lis un livre.",
+     "l2": "Heute lese ich ein Buch.",
+     "hint": {
+      "fr": "Temps - Verbe - Sujet",
+      "de": "Zeit - Verb - Subjekt"
+     }
+    },
+    {
+     "l1": "À Zurich, j'habite avec ma famille.",
+     "l2": "In Zürich wohne ich mit meiner Familie.",
+     "hint": {
+      "fr": "Lieu - Verbe - Sujet",
+      "de": "Ort - Verb - Subjekt"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Heute ich lese ein Buch.",
+    "correct": "Heute lese ich ein Buch.",
+    "why": {
+     "fr": "Le verbe doit rester en 2e position. Si la phrase commence par 'Heute', le sujet 'ich' passe en 3e position.",
+     "de": "Das Verb muss an zweiter Stelle bleiben. Beginnt der Satz mit 'Heute', rutscht das Subjekt 'ich' auf Position 3."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Demain, nous travaillons.'",
+     "de": "Übersetze: 'Demain, nous travaillons.'"
+    },
+    "solution": "Morgen arbeiten wir.",
+    "accepted": [
+     "Wir arbeiten morgen."
+    ]
+   },
+   "exam_focus": {
+    "fr": "La règle V2 est le pilier absolu de la syntaxe allemande et omniprésent dans les examens A1.",
+    "de": "Die V2-Regel ist das Fundament der deutschen Syntax und in A1-Prüfungen allgegenwärtig."
+   },
+   "tags": [
+    "word_order",
+    "v2_rule",
+    "sentence_structure"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "fr": "'es gibt' au lieu de 'il y a'",
+    "de": "'es gibt' statt 'il y a'"
+   },
+   "summary": {
+    "fr": "L'allemand utilise 'es gibt' avec l'accusatif, jamais 'es hat' ni 'es ist'.",
+    "de": "Deutsch nutzt 'es gibt' mit Akkusativ, nie 'es hat' oder 'es ist'."
+   },
+   "explanation": {
+    "fr": "Pour exprimer l'existence, le français dit 'il y a'. L'allemand utilise 'es gibt' (littéralement 'cela donne'), suivi de l'accusatif. Ne traduis jamais 'il y a' par 'es hat' ou 'es ist'. Le verbe 'gibt' est invariable, mais l'article de l'objet s'adapte à l'accusatif.",
+    "de": "Um Existenz auszudrücken, sagt das Französische 'il y a'. Das Deutsche verwendet 'es gibt', gefolgt vom Akkusativ. Übersetze 'il y a' niemals mit 'es hat' oder 'es ist'. Das Verb 'gibt' bleibt unverändert, aber der Artikel des Objekts passt sich dem Akkusativ an."
+   },
+   "contrast": {
+    "fr": "Français : 'il y a' + chose. Allemand : 'es gibt' + accusatif.",
+    "de": "Französisch: 'il y a' + chose. Deutsch: 'es gibt' + Akkusativ."
+   },
+   "examples": [
+    {
+     "l1": "Il y a un parc ici.",
+     "l2": "Es gibt einen Park hier.",
+     "hint": {
+      "fr": "un parc -> einen Park (accusatif)",
+      "de": "ein Park -> einen Park (Akkusativ)"
+     }
+    },
+    {
+     "l1": "Il y a des problèmes.",
+     "l2": "Es gibt Probleme."
+    },
+    {
+     "l1": "Y a-t-il un café ?",
+     "l2": "Gibt es ein Café?",
+     "hint": {
+      "fr": "question : inversion du verbe",
+      "de": "Frage: Verb vor 'es'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Es hat einen Park.",
+    "correct": "Es gibt einen Park.",
+    "why": {
+     "fr": "'es hat' ne s'utilise pas pour l'existence en allemand standard. Il faut 'es gibt'.",
+     "de": "'es hat' wird im Standarddeutschen nicht für die Existenz verwendet. Man nutzt 'es gibt'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Il y a un musée.'",
+     "de": "Übersetze: 'Il y a un musée.'"
+    },
+    "solution": "Es gibt ein Museum."
+   },
+   "prerequisites": [
+    "gr_a1_de_cas_001"
+   ],
+   "tags": [
+    "existential",
+    "es_gibt",
+    "accusative"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "fr": "L'impératif : verbe en premier, pas de sujet 'du'",
+    "de": "Imperativ: Verb zuerst, kein Subjekt 'du'"
+   },
+   "summary": {
+    "fr": "L'impératif allemand omet le pronom 'du' et 'ihr', mais garde 'Sie'.",
+    "de": "Der deutsche Imperativ lässt 'du' und 'ihr' weg, behält aber 'Sie'."
+   },
+   "explanation": {
+    "fr": "Comme en français, l'impératif allemand n'a pas de sujet exprimé pour 'tu' et 'vous' (pluriel). La forme 'du' se construit sur le radical, souvent avec un -e final optionnel. Pour la forme polie 'Sie', le pronom reste obligatoire. Les verbes à particule séparable placent la particule à la fin.",
+    "de": "Wie im Französischen hat der deutsche Imperativ kein ausgedrücktes Subjekt bei 'du' und 'ihr'. Die 'du'-Form nutzt den Stamm, oft mit optionalem -e am Ende. Bei der Höflichkeitsform 'Sie' bleibt das Pronomen stehen. Trennbare Verben stellen die Partikel ans Ende."
+   },
+   "contrast": {
+    "fr": "Français : pas de sujet. Allemand : pas de sujet pour 'du/ihr', mais 'Sie' reste.",
+    "de": "Französisch: kein Subjekt. Deutsch: kein Subjekt bei 'du/ihr', aber 'Sie' bleibt."
+   },
+   "examples": [
+    {
+     "l1": "Ferme la porte !",
+     "l2": "Mach die Tür zu!",
+     "hint": {
+      "fr": "du -> pas de pronom, particule à la fin",
+      "de": "du -> kein Pronomen, Partikel am Ende"
+     }
+    },
+    {
+     "l1": "Asseyez-vous, s'il vous plaît.",
+     "l2": "Setzen Sie sich, bitte.",
+     "hint": {
+      "fr": "Sie -> pronom reste",
+      "de": "Sie -> Pronomen bleibt"
+     }
+    },
+    {
+     "l1": "Venez ici !",
+     "l2": "Kommt her!",
+     "hint": {
+      "fr": "ihr -> pas de pronom",
+      "de": "ihr -> kein Pronomen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Machst du die Tür zu!",
+    "correct": "Mach die Tür zu!",
+    "why": {
+     "fr": "L'impératif n'utilise pas la terminaison '-st' et n'a pas de sujet 'du'.",
+     "de": "Der Imperativ nutzt nicht die Endung '-st' und hat kein Subjekt 'du'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Viens ici !' (à un ami)",
+     "de": "Übersetze: 'Viens ici !' (zu einem Freund)"
+    },
+    "solution": "Komm her!",
+    "accepted": [
+     "Komme her!"
+    ]
+   },
+   "tags": [
+    "imperative",
+    "word_order",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_de_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "fr": "'und', 'aber', 'oder' : position zéro",
+    "de": "'und', 'aber', 'oder': Position null"
+   },
+   "summary": {
+    "fr": "Ces conjonctions ne comptent pas dans la numérotation : le verbe reste en 2e position.",
+    "de": "Diese Konjunktionen zählen nicht mit: Das Verb bleibt an Position 2."
+   },
+   "explanation": {
+    "fr": "Les conjonctions 'und' (et), 'aber' (mais) et 'oder' (ou) relient deux phrases principales. Elles occupent la 'position zéro', c'est-à-dire qu'elles ne comptent pas pour la règle V2. Après elles, la phrase garde l'ordre normal Sujet-Verbe. C'est un point qui diffère de 'weil' ou 'dass', qui envoient le verbe à la fin.",
+    "de": "Die Konjunktionen 'und', 'aber' und 'oder' verbinden zwei Hauptsätze. Sie stehen auf 'Position null', zählen also nicht für die V2-Regel. Danach behält der Satz die normale Subjekt-Verb-Folge. Das unterscheidet sie von 'weil' oder 'dass', die das Verb ans Ende schicken."
+   },
+   "contrast": {
+    "fr": "Français : 'et/mais/ou' + Sujet + Verbe. Allemand : identique, le verbe reste en 2e position réelle.",
+    "de": "Französisch: 'et/mais/ou' + Sujet + Verbe. Deutsch: identisch, Verb bleibt an realer Position 2."
+   },
+   "examples": [
+    {
+     "l1": "Je suis fatigué mais je travaille.",
+     "l2": "Ich bin müde, aber ich arbeite.",
+     "hint": {
+      "fr": "'aber' position 0, verbe en 2",
+      "de": "'aber' Position 0, Verb auf 2"
+     }
+    },
+    {
+     "l1": "Je bois du thé ou je bois du café.",
+     "l2": "Ich trinke Tee oder ich trinke Kaffee."
+    },
+    {
+     "l1": "Il lit un livre et il écoute de la musique.",
+     "l2": "Er liest ein Buch und er hört Musik."
+    }
+   ],
+   "pitfall": {
+    "wrong": "..., aber arbeite ich.",
+    "correct": "..., aber ich arbeite.",
+    "why": {
+     "fr": "'aber' ne provoque pas d'inversion. Le sujet reste devant le verbe.",
+     "de": "'aber' löst keine Inversion aus. Das Subjekt bleibt vor dem Verb."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Je suis malade mais je viens.'",
+     "de": "Übersetze: 'Je suis malade mais je viens.'"
+    },
+    "solution": "Ich bin krank, aber ich komme."
+   },
+   "tags": [
+    "conjunctions",
+    "und",
+    "aber",
+    "oder",
+    "position_zero"
+   ]
+  },
+  {
+   "id": "gr_a1_de_con_002",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 20,
+   "title": {
+    "fr": "'weil' et 'dass' : le verbe à la toute fin",
+    "de": "'weil' und 'dass': Verb ganz am Ende"
+   },
+   "summary": {
+    "fr": "Ces conjonctions envoient le verbe conjugué en dernière position.",
+    "de": "Diese Konjunktionen schicken das konjugierte Verb an die letzte Stelle."
+   },
+   "explanation": {
+    "fr": "Contrairement au français 'parce que' qui garde l'ordre normal, les conjonctions allemandes 'weil' (parce que) et 'dass' (que) introduisent une subordonnée où le verbe conjugué doit obligatoirement se trouver tout à la fin. Le verbe conjugué est la dernière idée de la phrase.",
+    "de": "Anders als das französische 'parce que', das die normale Wortstellung behält, leiten 'weil' und 'dass' im Deutschen einen Nebensatz ein, in dem das konjugierte Verb zwingend ganz am Ende steht. Das finite Verb ist das letzte Element im Satz."
+   },
+   "contrast": {
+    "fr": "Français : 'parce que' + Sujet + Verbe. Allemand : 'weil' + Sujet + ... + Verbe à la fin.",
+    "de": "Französisch: 'parce que' + Sujet + Verbe. Deutsch: 'weil' + Sujet + ... + Verb am Ende."
+   },
+   "examples": [
+    {
+     "l1": "J'apprends l'allemand parce que j'aime la langue.",
+     "l2": "Ich lerne Deutsch, weil ich die Sprache mag.",
+     "hint": {
+      "fr": "'mag' à la fin",
+      "de": "'mag' am Ende"
+     }
+    },
+    {
+     "l1": "Je sais que tu viens demain.",
+     "l2": "Ich weiss, dass du morgen kommst."
+    },
+    {
+     "l1": "Il reste à la maison parce qu'il est malade.",
+     "l2": "Er bleibt zu Hause, weil er krank ist."
+    }
+   ],
+   "pitfall": {
+    "wrong": "..., weil ich mag die Sprache.",
+    "correct": "..., weil ich die Sprache mag.",
+    "why": {
+     "fr": "Après 'weil' et 'dass', le verbe conjugué doit être la dernière idée de la phrase.",
+     "de": "Nach 'weil' und 'dass' muss das konjugierte Verb an der letzten Stelle stehen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Je mange parce que j'ai faim.'",
+     "de": "Übersetze: 'Je mange parce que j'ai faim.'"
+    },
+    "solution": "Ich esse, weil ich Hunger habe."
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "weil",
+    "dass",
+    "subordinate_clause",
+    "verb_final"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "fr": "Le présent : terminaisons régulières et changements de voyelle",
+    "de": "Präsens: regelmässige Endungen und Vokalwechsel"
+   },
+   "summary": {
+    "fr": "Les terminaisons -e, -st, -t, -en, -t, -en, mais certains verbes changent de voyelle à 'du' et 'er/sie/es'.",
+    "de": "Endungen -e, -st, -t, -en, -t, -en, aber manche Verben wechseln den Vokal bei 'du' und 'er/sie/es'."
+   },
+   "explanation": {
+    "fr": "Le présent allemand a des terminaisons régulières. Cependant, beaucoup de verbes courants changent leur voyelle à la 2e et 3e personne du singulier : 'a' devient 'ä' (fahren -> du fährst), 'e' devient 'i' ou 'ie' (sprechen -> du sprichst, sehen -> er sieht). En français, ces verbes sont aussi irréguliers, mais en allemand le changement est systématique pour une liste précise de verbes.",
+    "de": "Das deutsche Präsens hat regelmässige Endungen. Allerdings wechseln viele häufige Verben bei 'du' und 'er/sie/es' den Vokal: 'a' wird zu 'ä' (fahren -> du fährst), 'e' wird zu 'i' oder 'ie' (sprechen -> du sprichst, sehen -> er sieht). Im Französischen sind diese Verben ebenfalls unregelmässig, im Deutschen ist der Wechsel aber systematisch."
+   },
+   "contrast": {
+    "fr": "Français : radicaux souvent imprévisibles. Allemand : changement de voyelle prévisible (a->ä, e->i) pour 'du' et 'er/sie/es'.",
+    "de": "Französisch: Stämme oft unvorhersehbar. Deutsch: vorhersagbarer Vokalwechsel (a->ä, e->i) bei 'du' und 'er/sie/es'."
+   },
+   "examples": [
+    {
+     "l1": "Tu prends le train.",
+     "l2": "Du nimmst den Zug.",
+     "hint": {
+      "fr": "nehmen -> nimmst",
+      "de": "nehmen -> nimmst"
+     }
+    },
+    {
+     "l1": "Il lit un livre.",
+     "l2": "Er liest ein Buch.",
+     "hint": {
+      "fr": "lesen -> liest",
+      "de": "lesen -> liest"
+     }
+    },
+    {
+     "l1": "Tu dors tard.",
+     "l2": "Du schläfst spät.",
+     "hint": {
+      "fr": "schlafen -> schläfst",
+      "de": "schlafen -> schläfst"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Du fahrst nach Berlin.",
+    "correct": "Du fährst nach Berlin.",
+    "why": {
+     "fr": "'fahren' exige un Umlaut (ä) à la 2e personne du singulier.",
+     "de": "'fahren' verlangt bei 'du' einen Umlaut (ä)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Conjuguez 'sprechen' avec 'er' : 'Il parle allemand.'",
+     "de": "Konjugiere 'sprechen' mit 'er': 'Il parle allemand.'"
+    },
+    "solution": "Er spricht Deutsch."
+   },
+   "exam_focus": {
+    "fr": "Les changements de voyelle (a->ä, e->i) sont très fréquemment testés en A1.",
+    "de": "Vokalwechsel (a->ä, e->i) werden in A1-Prüfungen sehr häufig getestet."
+   },
+   "tags": [
+    "present_tense",
+    "vowel_change",
+    "conjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "fr": "Le Perfekt : 'haben' ou 'sein' + participe à la fin",
+    "de": "Perfekt: 'haben' oder 'sein' + Partizip am Ende"
+   },
+   "summary": {
+    "fr": "Le passé parlé utilise un auxiliaire et le participe passé en toute dernière position.",
+    "de": "Die gesprochene Vergangenheit nutzt ein Hilfsverb und das Partizip an letzter Stelle."
+   },
+   "explanation": {
+    "fr": "Pour parler au passé à l'oral, l'allemand utilise le Perfekt. Tu combines l'auxiliaire 'haben' ou 'sein' avec le Partizip II (souvent en ge-). La plupart des verbes utilisent 'haben'. Les verbes de mouvement (aller, venir) et de changement d'état (se réveiller, mourir, rester) utilisent 'sein'. Le participe se place obligatoirement à la fin de la phrase.",
+    "de": "Für die gesprochene Vergangenheit nutzt das Deutsche das Perfekt. Du kombinierst das Hilfsverb 'haben' oder 'sein' mit dem Partizip II (oft mit ge-). Die meisten Verben nutzen 'haben'. Verben der Bewegung (gehen, kommen) und der Zustandsänderung (aufwachen, sterben, bleiben) nutzen 'sein'. Das Partizip steht zwingend am Satzende."
+   },
+   "contrast": {
+    "fr": "Français : 'avoir/être' + participe juste après. Allemand : auxiliaire en 2e position, participe à la toute fin.",
+    "de": "Französisch: 'avoir/être' + Partizip direkt danach. Deutsch: Hilfsverb auf Position 2, Partizip ganz am Ende."
+   },
+   "examples": [
+    {
+     "l1": "J'ai acheté une voiture.",
+     "l2": "Ich habe ein Auto gekauft.",
+     "hint": {
+      "fr": "haben + ge- à la fin",
+      "de": "haben + ge- am Ende"
+     }
+    },
+    {
+     "l1": "Je suis allé à l'école.",
+     "l2": "Ich bin in die Schule gegangen.",
+     "hint": {
+      "fr": "mouvement -> sein",
+      "de": "Bewegung -> sein"
+     }
+    },
+    {
+     "l1": "Il est resté à la maison.",
+     "l2": "Er ist zu Hause geblieben.",
+     "hint": {
+      "fr": "changement d'état -> sein",
+      "de": "Zustandsänderung -> sein"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe in die Schule gegangen.",
+    "correct": "Ich bin in die Schule gegangen.",
+    "why": {
+     "fr": "'aller' exprime un mouvement, il faut l'auxiliaire 'sein'.",
+     "de": "'gehen' drückt Bewegung aus, deshalb Hilfsverb 'sein'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Nous avons mangé une pizza.'",
+     "de": "Übersetze: 'Nous avons mangé une pizza.'"
+    },
+    "solution": "Wir haben eine Pizza gegessen."
+   },
+   "tags": [
+    "perfect",
+    "past_tense",
+    "haben_sein",
+    "participle"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "fr": "Verbes à particule séparable",
+    "de": "Trennbare Verben"
+   },
+   "summary": {
+    "fr": "La particule se détache et va à la fin de la phrase.",
+    "de": "Die Partikel trennt sich ab und steht am Satzende."
+   },
+   "explanation": {
+    "fr": "Beaucoup de verbes allemands ont une particule accentuée (auf, an, ein, aus, mit, zu...) qui se sépare du verbe et se place à la fin de la phrase au présent et au prétérit. 'Ich rufe meine Mutter an' (J'appelle ma mère). Au participe passé, le -ge- s'insère entre la particule et le radical : 'angerufen'.",
+    "de": "Viele deutsche Verben haben eine betonte Partikel (auf, an, ein, aus, mit, zu...), die sich im Präsens und Präteritum vom Verb löst und ans Satzende wandert. 'Ich rufe meine Mutter an'. Im Partizip II steht das -ge- zwischen Partikel und Stamm: 'angerufen'."
+   },
+   "contrast": {
+    "fr": "Français : un verbe unique (appeler, allumer). Allemand : particule mobile qui va en fin de phrase.",
+    "de": "Französisch: ein einzelnes Verb (appeler, allumer). Deutsch: mobile Partikel am Satzende."
+   },
+   "examples": [
+    {
+     "l1": "J'allume la lumière.",
+     "l2": "Ich mache das Licht an.",
+     "hint": {
+      "fr": "anmachen -> 'an' à la fin",
+      "de": "anmachen -> 'an' am Ende"
+     }
+    },
+    {
+     "l1": "Le film commence à huit heures.",
+     "l2": "Der Film fängt um acht Uhr an.",
+     "hint": {
+      "fr": "anfangen",
+      "de": "anfangen"
+     }
+    },
+    {
+     "l1": "J'ai fait les courses.",
+     "l2": "Ich habe eingekauft.",
+     "hint": {
+      "fr": "einkaufen -> eingekauft",
+      "de": "einkaufen -> eingekauft"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich anrufe meine Mutter.",
+    "correct": "Ich rufe meine Mutter an.",
+    "why": {
+     "fr": "La particule 'an' doit être rejetée à la fin du groupe verbal.",
+     "de": "Die Partikel 'an' muss ans Ende der Satzklammer."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Il arrive à 9 heures.'",
+     "de": "Übersetze: 'Il arrive à 9 heures.'"
+    },
+    "solution": "Er kommt um neun Uhr an."
+   },
+   "tags": [
+    "separable_verbs",
+    "particles",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "fr": "'sein' : conjugaison irrégulière obligatoire",
+    "de": "'sein': unregelmässige, aber unverzichtbare Konjugation"
+   },
+   "summary": {
+    "fr": "'sein' se conjugue : ich bin, du bist, er ist, wir sind, ihr seid, sie sind.",
+    "de": "'sein' wird konjugiert: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+   },
+   "explanation": {
+    "fr": "Le verbe 'sein' (être) est totalement irrégulier et doit être mémorisé par cœur. Contrairement au français où 'être' est également irrégulier, la forme 'ihr seid' (vous pluriel) s'écrit avec 'd' et non 't'. 'Sein' est indispensable pour les états, les professions, l'origine et comme auxiliaire du Perfekt pour les mouvements.",
+    "de": "Das Verb 'sein' ist völlig unregelmässig und muss auswendig gelernt werden. Anders als im Französischen, wo 'être' ebenfalls unregelmässig ist, wird 'ihr seid' mit 'd' und nicht mit 't' geschrieben. 'Sein' ist unverzichtbar für Zustände, Berufe, Herkunft und als Hilfsverb im Perfekt bei Bewegungen."
+   },
+   "contrast": {
+    "fr": "Français : je suis, tu es, il est, nous sommes, vous êtes, ils sont. Allemand : ich bin, du bist, er ist, wir sind, ihr seid, sie sind.",
+    "de": "Französisch: je suis, tu es, il est, nous sommes, vous êtes, ils sont. Deutsch: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+   },
+   "examples": [
+    {
+     "l1": "Je suis de Bâle.",
+     "l2": "Ich bin aus Basel."
+    },
+    {
+     "l1": "Nous sommes fatigués.",
+     "l2": "Wir sind müde."
+    },
+    {
+     "l1": "Vous êtes (pluriel) étudiants.",
+     "l2": "Ihr seid Studenten.",
+     "hint": {
+      "fr": "ihr seid avec 'd'",
+      "de": "ihr seid mit 'd'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ihr seit müde.",
+    "correct": "Ihr seid müde.",
+    "why": {
+     "fr": "'seid' (verbe) s'écrit avec 'd'. 'seit' (préposition : depuis) s'écrit avec 't'.",
+     "de": "'seid' (Verb) schreibt man mit 'd'. 'seit' (Präposition) mit 't'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Complétez : 'Er ___ mein Bruder.'",
+     "de": "Ergänze: 'Er ___ mein Bruder.'"
+    },
+    "solution": "ist"
+   },
+   "exam_focus": {
+    "fr": "'sein' est testé dans toutes les sections de l'examen A1.",
+    "de": "'sein' wird in allen A1-Prüfungsteilen getestet."
+   },
+   "tags": [
+    "sein",
+    "be",
+    "conjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "fr": "'haben' et les sensations physiques",
+    "de": "'haben' und körperliche Zustände"
+   },
+   "summary": {
+    "fr": "L'allemand dit 'J'ai faim' (Hunger haben) comme le français.",
+    "de": "Deutsch sagt wie Französisch 'Ich habe Hunger'."
+   },
+   "explanation": {
+    "fr": "Pour exprimer les sensations physiques, l'allemand utilise 'haben' comme le français : 'Ich habe Hunger' (J'ai faim), 'Ich habe Durst' (J'ai soif), 'Ich habe Angst' (J'ai peur), 'Ich habe Zeit' (J'ai le temps). Attention : 'chaud' et 'froid' se disent différemment selon que c'est une personne ('Mir ist warm') ou un objet.",
+    "de": "Für körperliche Zustände nutzt das Deutsche wie das Französische 'haben': 'Ich habe Hunger', 'Ich habe Durst', 'Ich habe Angst', 'Ich habe Zeit'. Achtung: 'chaud' et 'froid' se disent autrement selon qu'il s'agit d'une personne ('Mir ist warm') ou d'un objet."
+   },
+   "contrast": {
+    "fr": "Français : avoir faim/soif/peur. Allemand : Hunger/Durst/Angst haben - identique.",
+    "de": "Französisch: avoir faim/soif/peur. Deutsch: Hunger/Durst/Angst haben - identisch."
+   },
+   "examples": [
+    {
+     "l1": "J'ai faim.",
+     "l2": "Ich habe Hunger."
+    },
+    {
+     "l1": "Elle a peur des chiens.",
+     "l2": "Sie hat Angst vor Hunden."
+    },
+    {
+     "l1": "Tu as raison.",
+     "l2": "Du hast recht.",
+     "hint": {
+      "fr": "avoir raison -> recht haben",
+      "de": "avoir raison -> recht haben"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin Hunger.",
+    "correct": "Ich habe Hunger.",
+    "why": {
+     "fr": "La faim est un nom en allemand, donc on utilise 'haben', pas 'sein'.",
+     "de": "'Hunger' ist ein Substantiv, deshalb nutzt man 'haben', nicht 'sein'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Il a soif.'",
+     "de": "Übersetze: 'Il a soif.'"
+    },
+    "solution": "Er hat Durst."
+   },
+   "prerequisites": [
+    "gr_a1_de_bhv_001"
+   ],
+   "tags": [
+    "haben",
+    "states",
+    "sensations"
+   ]
+  },
+  {
+   "id": "gr_a1_de_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "fr": "Les modaux : verbe à la fin, infinitif sans 'zu'",
+    "de": "Modalverben: Verb am Ende, Infinitiv ohne 'zu'"
+   },
+   "summary": {
+    "fr": "Le modal est en 2e position, l'infinitif à la fin, sans 'zu'.",
+    "de": "Das Modalverb steht an Position 2, der Infinitiv am Ende, ohne 'zu'."
+   },
+   "explanation": {
+    "fr": "Les verbes modaux (können, müssen, wollen, sollen, dürfen, mögen) encadrent la phrase. Le modal conjugué occupe la 2e position, et l'infinitif du verbe principal se place à la toute fin, sans 'zu'. Contrairement au français où les deux verbes se suivent ('Je peux nager'), l'allemand construit une 'phrase cadre'.",
+    "de": "Die Modalverben (können, müssen, wollen, sollen, dürfen, mögen) umklammern den Satz. Das konjugierte Modalverb steht an Position 2, der Infinitiv des Hauptverbs ganz am Ende, ohne 'zu'. Anders als im Französischen, wo beide Verben aufeinanderfolgen ('Je peux nager'), baut das Deutsche einen 'Satzrahmen'."
+   },
+   "contrast": {
+    "fr": "Français : modal + infinitif collés. Allemand : modal en 2, infinitif à la fin, 'zu' absent.",
+    "de": "Französisch: Modalverb + Infinitiv zusammen. Deutsch: Modalverb auf 2, Infinitiv am Ende, kein 'zu'."
+   },
+   "examples": [
+    {
+     "l1": "Je peux nager.",
+     "l2": "Ich kann schwimmen."
+    },
+    {
+     "l1": "Tu dois faire tes devoirs.",
+     "l2": "Du musst deine Hausaufgaben machen.",
+     "hint": {
+      "fr": "'machen' à la fin",
+      "de": "'machen' am Ende"
+     }
+    },
+    {
+     "l1": "Nous voulons aller au cinéma.",
+     "l2": "Wir wollen ins Kino gehen."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich kann zu schwimmen.",
+    "correct": "Ich kann schwimmen.",
+    "why": {
+     "fr": "Après un modal, l'infinitif est toujours sans 'zu'.",
+     "de": "Nach einem Modalverb steht der Infinitiv immer ohne 'zu'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Il doit travailler aujourd'hui.'",
+     "de": "Übersetze: 'Il doit travailler aujourd'hui.'"
+    },
+    "solution": "Er muss heute arbeiten."
+   },
+   "tags": [
+    "modal_verbs",
+    "können",
+    "müssen",
+    "wollen",
+    "infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_de_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "fr": "'möchte' vs 'wollen' : politesse",
+    "de": "'möchte' vs 'wollen': Höflichkeit"
+   },
+   "summary": {
+    "fr": "'möchte' (je voudrais) est plus poli que 'wollen' (je veux).",
+    "de": "'möchte' (je voudrais) ist höflicher als 'wollen' (je veux)."
+   },
+   "explanation": {
+    "fr": "'möchte' (forme du Konjunktiv II de 'mögen') est utilisé pour les souhaits polis et les commandes au restaurant : 'Ich möchte einen Kaffee, bitte'. 'wollen' exprime une intention ferme ou une volonté : 'Ich will Arzt werden' (Je veux devenir médecin). Dans les situations formelles, privilégie toujours 'möchte'.",
+    "de": "'möchte' (Konjunktiv II von 'mögen') wird für höfliche Wünsche und Bestellungen genutzt: 'Ich möchte einen Kaffee, bitte'. 'wollen' drückt eine feste Absicht aus: 'Ich will Arzt werden'. In formellen Situationen solltest du immer 'möchte' bevorzugen."
+   },
+   "contrast": {
+    "fr": "Français : vouloir / je voudrais. Allemand : wollen (ferme) / möchte (doux, poli).",
+    "de": "Französisch: vouloir / je voudrais. Deutsch: wollen (fest) / möchte (weich, höflich)."
+   },
+   "examples": [
+    {
+     "l1": "Je voudrais un thé, s'il vous plaît.",
+     "l2": "Ich möchte einen Tee, bitte.",
+     "hint": {
+      "fr": "commande polie",
+      "de": "höfliche Bestellung"
+     }
+    },
+    {
+     "l1": "Je veux apprendre l'allemand.",
+     "l2": "Ich will Deutsch lernen.",
+     "hint": {
+      "fr": "intention ferme",
+      "de": "feste Absicht"
+     }
+    },
+    {
+     "l1": "Il veut devenir médecin.",
+     "l2": "Er will Arzt werden."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich will einen Kaffee.",
+    "correct": "Ich möchte einen Kaffee, bitte.",
+    "why": {
+     "fr": "'Ich will' au restaurant sonne exigeant et impoli. Utilise 'möchte'.",
+     "de": "'Ich will' klingt im Restaurant fordernd und unhöflich. Nimm 'möchte'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Commandez poliment : 'Je voudrais l'addition.'",
+     "de": "Bestelle höflich: 'Je voudrais l'addition.'"
+    },
+    "solution": "Ich möchte die Rechnung, bitte.",
+    "accepted": [
+     "Ich möchte bitte die Rechnung."
+    ]
+   },
+   "tags": [
+    "modal_verbs",
+    "möchte",
+    "wollen",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "fr": "Questions oui/non : inversion sujet-verbe",
+    "de": "Ja/Nein-Fragen: Inversion von Subjekt und Verb"
+   },
+   "summary": {
+    "fr": "Le verbe conjugué passe en première position.",
+    "de": "Das konjugierte Verb rutscht an die erste Position."
+   },
+   "explanation": {
+    "fr": "Pour former une question oui/non, l'allemand inverse simplement le sujet et le verbe conjugué, exactement comme en français. 'Tu viens' devient 'Viens-tu ?' ou 'Kommst du ?'. Aucune particule de question n'est nécessaire, contrairement à l'anglais qui utilise 'do'.",
+    "de": "Für eine Ja/Nein-Frage vertauscht das Deutsche einfach Subjekt und konjugiertes Verb, genau wie im Französischen. 'Du kommst' wird zu 'Kommst du?'. Anders als im Englischen mit 'do' braucht das Deutsche keine Fragepartikel."
+   },
+   "contrast": {
+    "fr": "Français : inversion ou est-ce que. Allemand : inversion simple, pas de mot supplémentaire.",
+    "de": "Französisch: Inversion oder est-ce que. Deutsch: einfache Inversion, kein zusätzliches Wort."
+   },
+   "examples": [
+    {
+     "l1": "Tu viens ?",
+     "l2": "Kommst du?"
+    },
+    {
+     "l1": "Vous habitez à Berlin ?",
+     "l2": "Wohnen Sie in Berlin?",
+     "hint": {
+      "fr": "Sie en majuscule = forme polie",
+      "de": "Sie gross = Höflichkeitsform"
+     }
+    },
+    {
+     "l1": "As-tu un frère ?",
+     "l2": "Hast du einen Bruder?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Du kommst?",
+    "correct": "Kommst du?",
+    "why": {
+     "fr": "En allemand standard, une question oui/non exige l'inversion, pas seulement l'intonation.",
+     "de": "Im Standarddeutschen verlangt eine Ja/Nein-Frage die Inversion, nicht nur die Intonation."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Transformez en question : 'Sie spricht Französisch.'",
+     "de": "Bilde eine Frage: 'Sie spricht Französisch.'"
+    },
+    "solution": "Spricht sie Französisch?"
+   },
+   "tags": [
+    "questions",
+    "yes_no",
+    "inversion"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "fr": "Questions en W : W-Wort en tête, puis verbe, puis sujet",
+    "de": "W-Fragen: W-Wort zuerst, dann Verb, dann Subjekt"
+   },
+   "summary": {
+    "fr": "Les mots interrogatifs (was, wer, wo, wann, warum, wie) occupent la première position.",
+    "de": "Fragewörter (was, wer, wo, wann, warum, wie) stehen an erster Position."
+   },
+   "explanation": {
+    "fr": "Les questions ouvertes commencent par un mot en W. Ce mot occupe la position 1, le verbe conjugué la position 2, puis vient le sujet. C'est la même structure qu'en français ('Où habites-tu ?'). Note les équivalents : 'was' (quoi/que), 'wer' (qui sujet), 'wo' (où), 'wann' (quand), 'warum' (pourquoi), 'wie' (comment), 'wohin' (où direction), 'woher' (d'où).",
+    "de": "Offene Fragen beginnen mit einem W-Wort. Es steht auf Position 1, das konjugierte Verb auf Position 2, dann das Subjekt. Die Struktur ist wie im Französischen ('Où habites-tu ?'). Merke: 'was' (quoi/que), 'wer' (qui sujet), 'wo' (où), 'wann' (quand), 'warum' (pourquoi), 'wie' (comment), 'wohin' (où direction), 'woher' (d'où)."
+   },
+   "contrast": {
+    "fr": "W-Wort + Verbe + Sujet : même ordre qu'en français.",
+    "de": "W-Wort + Verb + Subjekt: gleiche Ordnung wie im Französischen."
+   },
+   "examples": [
+    {
+     "l1": "Où habites-tu ?",
+     "l2": "Wo wohnst du?"
+    },
+    {
+     "l1": "Comment t'appelles-tu ?",
+     "l2": "Wie heisst du?",
+     "hint": {
+      "fr": "wie = comment",
+      "de": "wie = comment"
+     }
+    },
+    {
+     "l1": "D'où viens-tu ?",
+     "l2": "Woher kommst du?",
+     "hint": {
+      "fr": "woher = d'où",
+      "de": "woher = d'où"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Wo du wohnst?",
+    "correct": "Wo wohnst du?",
+    "why": {
+     "fr": "Même avec un W-Wort, le verbe doit rester en position 2, donc avant le sujet.",
+     "de": "Auch mit W-Wort muss das Verb auf Position 2 bleiben, also vor dem Subjekt."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Quand commences-tu ?'",
+     "de": "Übersetze: 'Quand commences-tu ?'"
+    },
+    "solution": "Wann fängst du an?",
+    "accepted": [
+     "Wann beginnst du?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "w_questions",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "fr": "La négation : 'nicht' vs 'kein'",
+    "de": "Verneinung: 'nicht' vs 'kein'"
+   },
+   "summary": {
+    "fr": "'kein' nie les noms avec article indéfini ; 'nicht' nie tout le reste.",
+    "de": "'kein' verneint Nomen mit unbestimmtem Artikel; 'nicht' den ganzen Rest."
+   },
+   "explanation": {
+    "fr": "L'allemand a deux formes de négation. 'kein' (comme 'aucun/pas de') s'utilise devant un nom qui aurait 'ein' ou aucun article : 'Ich habe keine Zeit'. 'nicht' nie le verbe, un adjectif, un nom propre ou un nom avec article défini : 'Ich arbeite nicht', 'Das Auto ist nicht rot'. 'nicht' se place généralement avant l'élément nié ou en fin de phrase.",
+    "de": "Deutsch hat zwei Verneinungsformen. 'kein' steht vor Nomen, die 'ein' oder keinen Artikel hätten: 'Ich habe keine Zeit'. 'nicht' verneint das Verb, ein Adjektiv, einen Eigennamen oder ein Nomen mit bestimmtem Artikel: 'Ich arbeite nicht', 'Das Auto ist nicht rot'. 'nicht' steht meist vor dem verneinten Element oder am Satzende."
+   },
+   "contrast": {
+    "fr": "Français : 'pas de' / 'ne...pas'. Allemand : 'kein' pour les noms indéfinis, 'nicht' pour le reste.",
+    "de": "Französisch: 'pas de' / 'ne...pas'. Deutsch: 'kein' für unbestimmte Nomen, 'nicht' für den Rest."
+   },
+   "examples": [
+    {
+     "l1": "Je n'ai pas de voiture.",
+     "l2": "Ich habe kein Auto.",
+     "hint": {
+      "fr": "unbestimmtes Nomen -> kein",
+      "de": "unbestimmtes Nomen -> kein"
+     }
+    },
+    {
+     "l1": "Je ne travaille pas.",
+     "l2": "Ich arbeite nicht."
+    },
+    {
+     "l1": "Ce n'est pas mon livre.",
+     "l2": "Das ist nicht mein Buch.",
+     "hint": {
+      "fr": "article possessif -> nicht",
+      "de": "Possessivartikel -> nicht"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe nicht Auto.",
+    "correct": "Ich habe kein Auto.",
+    "why": {
+     "fr": "Devant un nom sans article défini ni possessif, il faut 'kein'.",
+     "de": "Vor einem Nomen ohne bestimmten Artikel oder Possessiv braucht man 'kein'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Je n'ai pas de frère.'",
+     "de": "Übersetze: 'Je n'ai pas de frère.'"
+    },
+    "solution": "Ich habe keinen Bruder."
+   },
+   "tags": [
+    "negation",
+    "nicht",
+    "kein"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "fr": "Le genre : der, die, das à apprendre par cœur",
+    "de": "Das Genus: der, die, das auswendig lernen"
+   },
+   "summary": {
+    "fr": "Chaque nom a un genre grammatical qui ne correspond pas toujours au sexe réel.",
+    "de": "Jedes Nomen hat ein Genus, das nicht immer dem biologischen Geschlecht entspricht."
+   },
+   "explanation": {
+    "fr": "L'allemand distingue trois genres : masculin (der), féminin (die) et neutre (das). Contrairement au français qui n'a que deux genres, le neutre est une nouveauté. Le genre est souvent arbitraire : 'das Mädchen' (la fille) est neutre, 'der Tisch' (la table) est masculin. Tu dois apprendre chaque nom avec son article.",
+    "de": "Deutsch kennt drei Genera: maskulin (der), feminin (die) und neutral (das). Anders als im Französischen mit nur zwei Genera ist das Neutrum neu. Das Genus ist oft willkürlich: 'das Mädchen' ist neutral, 'der Tisch' ist maskulin. Du musst jedes Nomen mit seinem Artikel lernen."
+   },
+   "contrast": {
+    "fr": "Français : le / la. Allemand : der / die / das.",
+    "de": "Französisch: le / la. Deutsch: der / die / das."
+   },
+   "examples": [
+    {
+     "l1": "la table",
+     "l2": "der Tisch",
+     "hint": {
+      "fr": "masculin en allemand",
+      "de": "maskulin auf Deutsch"
+     }
+    },
+    {
+     "l1": "la fille",
+     "l2": "das Mädchen",
+     "hint": {
+      "fr": "neutre en allemand",
+      "de": "neutral auf Deutsch"
+     }
+    },
+    {
+     "l1": "la lampe",
+     "l2": "die Lampe",
+     "hint": {
+      "fr": "féminin (comme en français)",
+      "de": "feminin (wie im Französischen)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "die Tisch",
+    "correct": "der Tisch",
+    "why": {
+     "fr": "'Tisch' est masculin en allemand. Il ne faut pas se fier au genre français.",
+     "de": "'Tisch' ist maskulin. Man darf sich nicht auf das französische Genus verlassen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Quel est l'article de 'Auto' (voiture) ?",
+     "de": "Welchen Artikel hat 'Auto'?"
+    },
+    "solution": "das"
+   },
+   "tags": [
+    "gender",
+    "articles",
+    "der_die_das"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "fr": "Le pluriel : plusieurs terminaisons possibles",
+    "de": "Plural: verschiedene Endungen möglich"
+   },
+   "summary": {
+    "fr": "L'article 'die' marque tous les pluriels ; la terminaison varie.",
+    "de": "Der Artikel 'die' markiert alle Plurale; die Endung variiert."
+   },
+   "explanation": {
+    "fr": "Au pluriel, tous les noms allemands prennent l'article 'die', peu importe leur genre au singulier. Mais la formation du pluriel est irrégulière : certains prennent -e, -n, -er, -s ou un Umlaut. Il faut apprendre le pluriel avec chaque nom. 'das Auto - die Autos', 'der Mann - die Männer', 'die Frau - die Frauen'.",
+    "de": "Im Plural bekommen alle Nomen den Artikel 'die', egal welches Genus sie im Singular haben. Aber die Pluralbildung ist unregelmässig: Manche nehmen -e, -n, -er, -s oder einen Umlaut. Man muss den Plural mit jedem Nomen lernen. 'das Auto - die Autos', 'der Mann - die Männer', 'die Frau - die Frauen'."
+   },
+   "contrast": {
+    "fr": "Français : surtout -s. Allemand : cinq types de pluriels différents.",
+    "de": "Französisch: meist -s. Deutsch: fünf verschiedene Pluraltypen."
+   },
+   "examples": [
+    {
+     "l1": "les livres",
+     "l2": "die Bücher",
+     "hint": {
+      "fr": "Umlaut + -er",
+      "de": "Umlaut + -er"
+     }
+    },
+    {
+     "l1": "les enfants",
+     "l2": "die Kinder",
+     "hint": {
+      "fr": "-er sans Umlaut",
+      "de": "-er ohne Umlaut"
+     }
+    },
+    {
+     "l1": "les voitures",
+     "l2": "die Autos",
+     "hint": {
+      "fr": "-s comme en français",
+      "de": "-s wie im Französischen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "die Buchs",
+    "correct": "die Bücher",
+    "why": {
+     "fr": "'das Buch' fait son pluriel avec Umlaut et -er : 'die Bücher'.",
+     "de": "'das Buch' bildet den Plural mit Umlaut und -er: 'die Bücher'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Donnez le pluriel de 'der Apfel'.",
+     "de": "Bilde den Plural von 'der Apfel'."
+    },
+    "solution": "die Äpfel"
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "plurals",
+    "articles",
+    "die"
+   ]
+  },
+  {
+   "id": "gr_a1_de_cas_001",
+   "level": "A1",
+   "category": "cases",
+   "order": 10,
+   "title": {
+    "fr": "Nominatif et Accusatif : sujet vs objet direct",
+    "de": "Nominativ und Akkusativ: Subjekt vs direktes Objekt"
+   },
+   "summary": {
+    "fr": "Le nominatif marque le sujet, l'accusatif marque l'objet direct.",
+    "de": "Nominativ markiert das Subjekt, Akkusativ das direkte Objekt."
+   },
+   "explanation": {
+    "fr": "L'allemand a quatre cas. Les deux plus importants en A1 sont le Nominatif (sujet, après 'sein') et l'Akkusativ (objet direct). Seul l'article masculin change : 'der' devient 'den'. Tous les autres articles restent identiques au nominatif. 'Ich sehe den Mann' (Je vois l'homme) mais 'Ich sehe die Frau' (inchangé).",
+    "de": "Deutsch hat vier Kasus. Die beiden wichtigsten auf A1 sind Nominativ (Subjekt, nach 'sein') und Akkusativ (direktes Objekt). Nur der maskuline Artikel ändert sich: 'der' wird zu 'den'. Alle anderen bleiben wie im Nominativ. 'Ich sehe den Mann', aber 'Ich sehe die Frau' (unverändert)."
+   },
+   "contrast": {
+    "fr": "Français : l'ordre des mots montre qui fait quoi. Allemand : les cas marquent la fonction.",
+    "de": "Französisch: Wortstellung zeigt die Funktion. Deutsch: Kasus markieren die Funktion."
+   },
+   "examples": [
+    {
+     "l1": "L'homme voit le chien.",
+     "l2": "Der Mann sieht den Hund.",
+     "hint": {
+      "fr": "der (sujet) - den (objet masculin)",
+      "de": "der (Subjekt) - den (mask. Objekt)"
+     }
+    },
+    {
+     "l1": "Je mange une pomme.",
+     "l2": "Ich esse einen Apfel.",
+     "hint": {
+      "fr": "ein -> einen (masculin)",
+      "de": "ein -> einen (maskulin)"
+     }
+    },
+    {
+     "l1": "Le chien voit l'homme.",
+     "l2": "Der Hund sieht den Mann.",
+     "hint": {
+      "fr": "l'ordre peut changer, les cas restent clairs",
+      "de": "Reihenfolge flexibel, Kasus bleiben klar"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe der Mann.",
+    "correct": "Ich sehe den Mann.",
+    "why": {
+     "fr": "'Mann' est l'objet direct masculin, il faut donc 'den'.",
+     "de": "'Mann' ist maskulines Akkusativobjekt, deshalb 'den'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Complétez : 'Ich kaufe ___ Tisch.' (der)",
+     "de": "Ergänze: 'Ich kaufe ___ Tisch.' (der)"
+    },
+    "solution": "den"
+   },
+   "tags": [
+    "cases",
+    "nominative",
+    "accusative",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_de_cas_002",
+   "level": "A1",
+   "category": "cases",
+   "order": 20,
+   "title": {
+    "fr": "Le Datif : destinataire et certaines prépositions",
+    "de": "Dativ: Empfänger und bestimmte Präpositionen"
+   },
+   "summary": {
+    "fr": "Le datif marque l'objet indirect (à qui) et suit certaines prépositions.",
+    "de": "Dativ markiert das indirekte Objekt (wem) und folgt bestimmten Präpositionen."
+   },
+   "explanation": {
+    "fr": "Le datif répond à la question 'à qui ?' (wem). Les articles changent : der -> dem, die -> der, das -> dem, die (pl) -> den + n au nom. Certaines prépositions exigent toujours le datif : aus, bei, mit, nach, seit, von, zu. 'Ich gehe mit dem Mann' (Je vais avec l'homme).",
+    "de": "Der Dativ antwortet auf die Frage 'wem?'. Die Artikel ändern sich: der -> dem, die -> der, das -> dem, die (Pl) -> den + n am Nomen. Manche Präpositionen verlangen immer Dativ: aus, bei, mit, nach, seit, von, zu. 'Ich gehe mit dem Mann'."
+   },
+   "contrast": {
+    "fr": "Français : 'à + nom' ou pronom COI. Allemand : désinences spécifiques au datif.",
+    "de": "Französisch: 'à + nom' oder Pronomen. Deutsch: eigene Dativ-Endungen."
+   },
+   "examples": [
+    {
+     "l1": "Je donne le livre à l'homme.",
+     "l2": "Ich gebe dem Mann das Buch.",
+     "hint": {
+      "fr": "der -> dem",
+      "de": "der -> dem"
+     }
+    },
+    {
+     "l1": "Je viens avec ma sœur.",
+     "l2": "Ich komme mit meiner Schwester.",
+     "hint": {
+      "fr": "mit + datif, die -> meiner",
+      "de": "mit + Dativ, die -> meiner"
+     }
+    },
+    {
+     "l1": "J'habite chez mes parents.",
+     "l2": "Ich wohne bei meinen Eltern.",
+     "hint": {
+      "fr": "bei + datif pluriel + n",
+      "de": "bei + Dativ Plural + n"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich gehe mit den Freund.",
+    "correct": "Ich gehe mit dem Freund.",
+    "why": {
+     "fr": "'mit' exige toujours le datif. 'der Freund' devient 'dem Freund'.",
+     "de": "'mit' verlangt immer Dativ. 'der Freund' wird zu 'dem Freund'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Complétez : 'Ich helfe ___ Frau.' (die)",
+     "de": "Ergänze: 'Ich helfe ___ Frau.' (die)"
+    },
+    "solution": "der"
+   },
+   "prerequisites": [
+    "gr_a1_de_cas_001"
+   ],
+   "tags": [
+    "cases",
+    "dative",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "gr_a1_de_cas_003",
+   "level": "A1",
+   "category": "cases",
+   "order": 30,
+   "title": {
+    "fr": "Verbes avec accusatif ou datif",
+    "de": "Verben mit Akkusativ oder Dativ"
+   },
+   "summary": {
+    "fr": "La plupart des verbes prennent l'accusatif, quelques-uns le datif.",
+    "de": "Die meisten Verben stehen mit Akkusativ, einige mit Dativ."
+   },
+   "explanation": {
+    "fr": "La grande majorité des verbes allemands régissent l'accusatif (haben, sehen, kaufen, lieben). Quelques verbes courants exigent le datif : helfen (aider), danken (remercier), gefallen (plaire), gehören (appartenir), schmecken (avoir bon goût). Il faut les apprendre par cœur.",
+    "de": "Die grosse Mehrheit der deutschen Verben regiert den Akkusativ (haben, sehen, kaufen, lieben). Einige häufige Verben verlangen den Dativ: helfen, danken, gefallen, gehören, schmecken. Man muss sie auswendig lernen."
+   },
+   "contrast": {
+    "fr": "Français : 'aider qqn' (objet direct). Allemand : 'helfen + Dativ' (indirect).",
+    "de": "Französisch: 'aider qqn' (direkt). Deutsch: 'helfen + Dativ' (indirekt)."
+   },
+   "examples": [
+    {
+     "l1": "J'aide mon père.",
+     "l2": "Ich helfe meinem Vater.",
+     "hint": {
+      "fr": "helfen + Dativ",
+      "de": "helfen + Dativ"
+     }
+    },
+    {
+     "l1": "Le livre me plaît.",
+     "l2": "Das Buch gefällt mir.",
+     "hint": {
+      "fr": "gefallen + Dativ",
+      "de": "gefallen + Dativ"
+     }
+    },
+    {
+     "l1": "Ce sac appartient à la femme.",
+     "l2": "Die Tasche gehört der Frau."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich helfe meinen Bruder.",
+    "correct": "Ich helfe meinem Bruder.",
+    "why": {
+     "fr": "'helfen' exige toujours le datif, pas l'accusatif.",
+     "de": "'helfen' verlangt immer Dativ, nicht Akkusativ."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Il remercie le professeur.' (der Lehrer)",
+     "de": "Übersetze: 'Il remercie le professeur.' (der Lehrer)"
+    },
+    "solution": "Er dankt dem Lehrer."
+   },
+   "prerequisites": [
+    "gr_a1_de_cas_001",
+    "gr_a1_de_cas_002"
+   ],
+   "tags": [
+    "cases",
+    "verbs_with_dative",
+    "accusative"
+   ]
+  },
+  {
+   "id": "gr_a1_de_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "fr": "Articles indéfinis et leur négation",
+    "de": "Unbestimmte Artikel und ihre Verneinung"
+   },
+   "summary": {
+    "fr": "ein/eine/ein se décline comme kein/keine/kein.",
+    "de": "ein/eine/ein wird wie kein/keine/kein dekliniert."
+   },
+   "explanation": {
+    "fr": "L'article indéfini 'ein' se décline selon le genre et le cas. Sa négation 'kein' suit exactement les mêmes terminaisons. Au nominatif : ein (masc.), eine (fém.), ein (neutre). À l'accusatif, seul le masculin change : einen. 'kein' signifie 'pas de' ou 'aucun'.",
+    "de": "Der unbestimmte Artikel 'ein' wird nach Genus und Kasus dekliniert. Seine Verneinung 'kein' folgt exakt denselben Endungen. Im Nominativ: ein (mask.), eine (fem.), ein (neutral). Im Akkusativ ändert sich nur das Maskulinum: einen. 'kein' bedeutet 'pas de' oder 'aucun'."
+   },
+   "contrast": {
+    "fr": "Français : un/une/une + pas de. Allemand : ein/eine/ein + kein/keine/kein, avec déclinaison.",
+    "de": "Französisch: un/une + pas de. Deutsch: ein/eine/ein + kein/keine/kein, mit Deklination."
+   },
+   "examples": [
+    {
+     "l1": "J'ai un frère.",
+     "l2": "Ich habe einen Bruder.",
+     "hint": {
+      "fr": "ein -> einen (accusatif masc.)",
+      "de": "ein -> einen (Akk. mask.)"
+     }
+    },
+    {
+     "l1": "Je n'ai pas de frère.",
+     "l2": "Ich habe keinen Bruder.",
+     "hint": {
+      "fr": "kein -> keinen",
+      "de": "kein -> keinen"
+     }
+    },
+    {
+     "l1": "Elle a une sœur.",
+     "l2": "Sie hat eine Schwester."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe kein Bruder.",
+    "correct": "Ich habe keinen Bruder.",
+    "why": {
+     "fr": "'Bruder' est masculin à l'accusatif, il faut 'keinen'.",
+     "de": "'Bruder' ist maskulin im Akkusativ, deshalb 'keinen'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Je n'ai pas de voiture.' (das Auto)",
+     "de": "Übersetze: 'Je n'ai pas de voiture.' (das Auto)"
+    },
+    "solution": "Ich habe kein Auto."
+   },
+   "tags": [
+    "articles",
+    "ein",
+    "kein",
+    "declension"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "fr": "Pronoms personnels et la forme polie 'Sie'",
+    "de": "Personalpronomen und die Höflichkeitsform 'Sie'"
+   },
+   "summary": {
+    "fr": "L'allemand distingue du/ihr/Sie, avec des formes pour chaque cas.",
+    "de": "Deutsch unterscheidet du/ihr/Sie, mit Formen für jeden Kasus."
+   },
+   "explanation": {
+    "fr": "L'allemand a trois façons de s'adresser aux gens : 'du' (une personne familière), 'ihr' (plusieurs personnes familières) et 'Sie' (forme polie, singulier et pluriel, toujours en majuscule). Les pronoms changent selon le cas : ich/mich/mir, du/dich/dir, er/ihn/ihm, etc. Le français a tu/vous mais pas de 'ihr' distinct.",
+    "de": "Deutsch hat drei Anredeformen: 'du' (eine vertraute Person), 'ihr' (mehrere vertraute Personen) und 'Sie' (Höflichkeitsform, Singular und Plural, immer grossgeschrieben). Die Pronomen ändern sich je nach Kasus: ich/mich/mir, du/dich/dir, er/ihn/ihm, etc. Französisch hat tu/vous, aber kein separates 'ihr'."
+   },
+   "contrast": {
+    "fr": "Français : tu / vous (singulier et pluriel confondus). Allemand : du / ihr / Sie.",
+    "de": "Französisch: tu / vous (Singular und Plural gleich). Deutsch: du / ihr / Sie."
+   },
+   "examples": [
+    {
+     "l1": "Je te vois. / Je vous vois (plusieurs amis). / Je vous vois (poli).",
+     "l2": "Ich sehe dich. / Ich sehe euch. / Ich sehe Sie.",
+     "hint": {
+      "fr": "dich / euch / Sie",
+      "de": "dich / euch / Sie"
+     }
+    },
+    {
+     "l1": "Il me donne le livre.",
+     "l2": "Er gibt mir das Buch.",
+     "hint": {
+      "fr": "à moi -> mir (datif)",
+      "de": "à moi -> mir (Dativ)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe sie (poli).",
+    "correct": "Ich sehe Sie.",
+    "why": {
+     "fr": "La forme polie 'Sie' s'écrit toujours avec une majuscule pour éviter la confusion avec 'sie' (elle/ils).",
+     "de": "Die Höflichkeitsform 'Sie' wird immer grossgeschrieben, um Verwechslung mit 'sie' (elle/ils) zu vermeiden."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez en vouvoiement : 'Je vous aide.'",
+     "de": "Übersetze mit Sie-Form: 'Je vous aide.'"
+    },
+    "solution": "Ich helfe Ihnen."
+   },
+   "tags": [
+    "pronouns",
+    "sie_form",
+    "politeness",
+    "cases"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "fr": "Possessifs : mein, dein, sein, ihr, unser, euer, ihr",
+    "de": "Possessivartikel: mein, dein, sein, ihr, unser, euer, ihr"
+   },
+   "summary": {
+    "fr": "Les possessifs s'accordent en genre, nombre et cas avec le nom possédé.",
+    "de": "Possessivartikel richten sich nach Genus, Numerus und Kasus des besessenen Nomens."
+   },
+   "explanation": {
+    "fr": "Contrairement au français où 'mon/ma/mes' s'accorde avec l'objet possédé, l'allemand fait de même mais avec des déclinaisons plus complexes. Le radical dépend du possesseur (mein = mon, dein = ton, sein = son à lui, ihr = son à elle, unser = notre, euer = votre, ihr = leur). La terminaison suit celle de l'article indéfini.",
+    "de": "Anders als im Französischen mit 'mon/ma/mes' richtet sich das deutsche Possessiv nach dem besessenen Nomen, mit komplexerer Deklination. Der Stamm hängt vom Besitzer ab (mein, dein, sein, ihr, unser, euer, ihr). Die Endung folgt der Deklination des unbestimmten Artikels."
+   },
+   "contrast": {
+    "fr": "Français : mon/ma/mes, ton/ta/tes. Allemand : mein/meine/meinen... avec déclinaison complète.",
+    "de": "Französisch: mon/ma/mes, ton/ta/tes. Deutsch: mein/meine/meinen... mit voller Deklination."
+   },
+   "examples": [
+    {
+     "l1": "Mon père, ma mère, mes parents.",
+     "l2": "Mein Vater, meine Mutter, meine Eltern."
+    },
+    {
+     "l1": "Je vois son frère (à elle).",
+     "l2": "Ich sehe ihren Bruder.",
+     "hint": {
+      "fr": "ihr (à elle) + en (acc. masc.)",
+      "de": "ihr (ihr) + en (Akk. mask.)"
+     }
+    },
+    {
+     "l1": "Notre maison est grande.",
+     "l2": "Unser Haus ist gross.",
+     "hint": {
+      "fr": "das Haus -> unser",
+      "de": "das Haus -> unser"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe sein Bruder (frère à elle).",
+    "correct": "Ich sehe ihren Bruder.",
+    "why": {
+     "fr": "'sein' = à lui (masc./neutre). Pour 'à elle', il faut 'ihr'.",
+     "de": "'sein' = ihm (mask./neutral). Für 'ihr' (zu ihr) nimmt man 'ihr'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Votre (pluriel, familier) chien est petit.'",
+     "de": "Übersetze: 'Votre (pluriel, familier) chien est petit.'"
+    },
+    "solution": "Euer Hund ist klein."
+   },
+   "prerequisites": [
+    "gr_a1_de_pro_001",
+    "gr_a1_de_cas_001"
+   ],
+   "tags": [
+    "possessives",
+    "declension",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "fr": "Déclinaison de l'adjectif après article défini et indéfini",
+    "de": "Adjektivdeklination nach bestimmtem und unbestimmtem Artikel"
+   },
+   "summary": {
+    "fr": "L'adjectif prend une terminaison qui dépend de l'article et du cas.",
+    "de": "Das Adjektiv bekommt eine Endung je nach Artikel und Kasus."
+   },
+   "explanation": {
+    "fr": "L'adjectif épithète en allemand se décline. Après un article défini (der/die/das), la terminaison est faible (-e ou -en). Après un article indéfini (ein/eine), la terminaison est mixte et reprend l'information de genre manquante. Exemple : 'der gute Mann' mais 'ein guter Mann'. C'est une différence majeure avec le français où l'adjectif s'accorde mais ne se décline pas.",
+    "de": "Das attributive Adjektiv wird im Deutschen dekliniert. Nach bestimmtem Artikel (der/die/das) ist die Endung schwach (-e oder -en). Nach unbestimmtem Artikel (ein/eine) ist die Endung gemischt und übernimmt die fehlende Genusinformation. Beispiel: 'der gute Mann', aber 'ein guter Mann'. Das ist ein grosser Unterschied zum Französischen, wo das Adjektiv zwar akkordiert, aber nicht dekliniert wird."
+   },
+   "contrast": {
+    "fr": "Français : le bon homme (pas de terminaison casuelle). Allemand : der gute Mann / einen guten Mann.",
+    "de": "Französisch: le bon homme (keine Kasusendung). Deutsch: der gute Mann / einen guten Mann."
+   },
+   "examples": [
+    {
+     "l1": "Le nouvel étudiant.",
+     "l2": "Der neue Student.",
+     "hint": {
+      "fr": "der -> -e",
+      "de": "der -> -e"
+     }
+    },
+    {
+     "l1": "Un bon vin.",
+     "l2": "Ein guter Wein.",
+     "hint": {
+      "fr": "ein (masc.) -> -er",
+      "de": "ein (mask.) -> -er"
+     }
+    },
+    {
+     "l1": "Je vois le grand chien.",
+     "l2": "Ich sehe den grossen Hund.",
+     "hint": {
+      "fr": "den (acc. masc.) -> -en",
+      "de": "den (Akk. mask.) -> -en"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ein gut Wein.",
+    "correct": "Ein guter Wein.",
+    "why": {
+     "fr": "Après 'ein' au nominatif masculin, l'adjectif prend -er pour marquer le genre.",
+     "de": "Nach 'ein' im Nominativ Maskulin bekommt das Adjektiv die Endung -er."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Complétez : 'Ich trinke ___ Kaffee.' (der, heiss)",
+     "de": "Ergänze: 'Ich trinke ___ Kaffee.' (der, heiss)"
+    },
+    "solution": "den heissen"
+   },
+   "tags": [
+    "adjectives",
+    "declension",
+    "endings"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "fr": "Comparaison : -er, 'als' et le superlatif avec 'am'",
+    "de": "Steigerung: -er, 'als' und der Superlativ mit 'am'"
+   },
+   "summary": {
+    "fr": "grösser als = plus grand que ; am grössten = le plus grand.",
+    "de": "grösser als = plus grand que; am grössten = le plus grand."
+   },
+   "explanation": {
+    "fr": "Pour le comparatif, on ajoute -er à l'adjectif et on utilise 'als' (que) : 'Berlin ist grösser als Bern'. Certains adjectifs courts prennent un Umlaut : alt -> älter, gross -> grösser. Le superlatif se forme avec 'am ...-sten' (ou '-esten') : 'am grössten', 'am schönsten'. En fonction attributive, on utilise 'der/die/das ...-ste'.",
+    "de": "Für den Komparativ hängt man -er an und nutzt 'als': 'Berlin ist grösser als Bern'. Manche kurzen Adjektive bekommen einen Umlaut: alt -> älter, gross -> grösser. Der Superlativ wird mit 'am ...-sten' (oder '-esten') gebildet: 'am grössten', 'am schönsten'. Attributiv nutzt man 'der/die/das ...-ste'."
+   },
+   "contrast": {
+    "fr": "Français : plus grand que / le plus grand. Allemand : grösser als / am grössten.",
+    "de": "Französisch: plus grand que / le plus grand. Deutsch: grösser als / am grössten."
+   },
+   "examples": [
+    {
+     "l1": "Marie est plus grande que Paul.",
+     "l2": "Marie ist grösser als Paul.",
+     "hint": {
+      "fr": "-er + als",
+      "de": "-er + als"
+     }
+    },
+    {
+     "l1": "Il est le plus jeune.",
+     "l2": "Er ist am jüngsten.",
+     "hint": {
+      "fr": "am + -sten",
+      "de": "am + -sten"
+     }
+    },
+    {
+     "l1": "Cette voiture est plus chère.",
+     "l2": "Dieses Auto ist teurer.",
+     "hint": {
+      "fr": "teuer -> teurer (le 'e' disparaît)",
+      "de": "teuer -> teurer (das 'e' fällt weg)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "grösser wie Paul",
+    "correct": "grösser als Paul",
+    "why": {
+     "fr": "En allemand standard, le comparatif utilise 'als', pas 'wie'.",
+     "de": "Im Standarddeutschen nutzt der Komparativ 'als', nicht 'wie'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Il est plus âgé que moi.'",
+     "de": "Übersetze: 'Il est plus âgé que moi.'"
+    },
+    "solution": "Er ist älter als ich.",
+    "accepted": [
+     "Er ist älter als mir."
+    ]
+   },
+   "tags": [
+    "comparison",
+    "comparative",
+    "superlative",
+    "als"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "fr": "Prépositions de lieu avec Wechselpräpositionen",
+    "de": "Wechselpräpositionen: Ort und Richtung"
+   },
+   "summary": {
+    "fr": "9 prépositions : datif pour la position, accusatif pour la direction.",
+    "de": "9 Präpositionen: Dativ für Ort, Akkusativ für Richtung."
+   },
+   "explanation": {
+    "fr": "Neuf prépositions (an, auf, hinter, in, neben, über, unter, vor, zwischen) peuvent régir le datif ou l'accusatif. La règle : datif pour une position (où ? = wo?), accusatif pour une direction (où va-t-on ? = wohin?). 'Das Buch liegt auf dem Tisch' (position, datif) vs 'Ich lege das Buch auf den Tisch' (direction, accusatif).",
+    "de": "Neun Präpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen) können Dativ oder Akkusativ regieren. Die Regel: Dativ für Ort (wo?), Akkusativ für Richtung (wohin?). 'Das Buch liegt auf dem Tisch' (Ort, Dativ) vs 'Ich lege das Buch auf den Tisch' (Richtung, Akkusativ)."
+   },
+   "contrast": {
+    "fr": "Français : 'sur la table' pour les deux. Allemand : auf dem Tisch (statique) / auf den Tisch (mouvement).",
+    "de": "Französisch: 'sur la table' pour les deux. Deutsch: auf dem Tisch (statisch) / auf den Tisch (Bewegung)."
+   },
+   "examples": [
+    {
+     "l1": "Je suis dans le parc.",
+     "l2": "Ich bin im Park.",
+     "hint": {
+      "fr": "wo? -> im = in dem (datif)",
+      "de": "wo? -> im = in dem (Dativ)"
+     }
+    },
+    {
+     "l1": "Je vais dans le parc.",
+     "l2": "Ich gehe in den Park.",
+     "hint": {
+      "fr": "wohin? -> in den (accusatif)",
+      "de": "wohin? -> in den (Akkusativ)"
+     }
+    },
+    {
+     "l1": "Le tableau est accroché au mur.",
+     "l2": "Das Bild hängt an der Wand.",
+     "hint": {
+      "fr": "statique -> Dativ",
+      "de": "statisch -> Dativ"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich gehe in dem Park.",
+    "correct": "Ich gehe in den Park.",
+    "why": {
+     "fr": "'gehen' exprime un mouvement vers un lieu, il faut l'accusatif.",
+     "de": "'gehen' drückt eine Richtung aus, deshalb Akkusativ."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'Le chat est sous la table.' (der Tisch)",
+     "de": "Übersetze: 'Le chat est sous la table.' (der Tisch)"
+    },
+    "solution": "Die Katze ist unter dem Tisch."
+   },
+   "tags": [
+    "prepositions",
+    "two_way",
+    "dative",
+    "accusative",
+    "location"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "fr": "Prépositions de temps : am, um, im",
+    "de": "Zeitpräpositionen: am, um, im"
+   },
+   "summary": {
+    "fr": "am pour les jours, um pour les heures, im pour les mois/saisons/années.",
+    "de": "am für Tage, um für Uhrzeiten, im für Monate/Jahreszeiten/Jahre."
+   },
+   "explanation": {
+    "fr": "Pour exprimer le moment, l'allemand utilise des prépositions précises. 'am' (an dem) pour les jours de la semaine et les parties du jour : 'am Montag', 'am Morgen'. 'um' pour les heures précises : 'um 8 Uhr'. 'im' (in dem) pour les mois, les saisons et les années : 'im Mai', 'im Sommer', 'im Jahr 2026'.",
+    "de": "Für Zeitangaben nutzt das Deutsche spezifische Präpositionen. 'am' (an dem) für Wochentage und Tageszeiten: 'am Montag', 'am Morgen'. 'um' für genaue Uhrzeiten: 'um 8 Uhr'. 'im' (in dem) für Monate, Jahreszeiten und Jahre: 'im Mai', 'im Sommer', 'im Jahr 2026'."
+   },
+   "contrast": {
+    "fr": "Français : 'lundi', 'à 8h', 'en mai'. Allemand : am Montag, um 8 Uhr, im Mai.",
+    "de": "Französisch: 'lundi', 'à 8h', 'en mai'. Deutsch: am Montag, um 8 Uhr, im Mai."
+   },
+   "examples": [
+    {
+     "l1": "Je travaille lundi.",
+     "l2": "Ich arbeite am Montag.",
+     "hint": {
+      "fr": "jour -> am",
+      "de": "Tag -> am"
+     }
+    },
+    {
+     "l1": "Le cours commence à 9 heures.",
+     "l2": "Der Kurs beginnt um 9 Uhr.",
+     "hint": {
+      "fr": "heure -> um",
+      "de": "Uhrzeit -> um"
+     }
+    },
+    {
+     "l1": "Mon anniversaire est en juillet.",
+     "l2": "Mein Geburtstag ist im Juli.",
+     "hint": {
+      "fr": "mois -> im",
+      "de": "Monat -> im"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "am 8 Uhr",
+    "correct": "um 8 Uhr",
+    "why": {
+     "fr": "Pour les heures, c'est toujours 'um', pas 'am'.",
+     "de": "Für Uhrzeiten nimmt man immer 'um', nicht 'am'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduisez : 'En hiver, je fais du ski.'",
+     "de": "Übersetze: 'En hiver, je fais du ski.'"
+    },
+    "solution": "Im Winter fahre ich Ski."
+   },
+   "tags": [
+    "prepositions",
+    "time",
+    "am",
+    "um",
+    "im"
+   ]
+  }
+ ]
+}

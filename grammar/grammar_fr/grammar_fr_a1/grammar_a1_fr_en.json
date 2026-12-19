@@ -1,0 +1,1922 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "fr",
+  "l2": "en"
+ },
+ "ui_languages": [
+  "fr"
+ ],
+ "l1_variant": "fr-FR",
+ "l2_variant": "en-GB",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Cambridge English A2 Key (KET)",
+   "LanguageCert A1",
+   "Trinity GESE Grade 1-2"
+  ]
+ },
+ "field_docs": {
+  "id": "stable, unique, never reuse. Recommendation: L2-prefix, e.g. gr_a1_en_syn_001 (progress key)",
+  "level": "CEFR level, e.g. A1",
+  "category": "ID of a category from categories",
+  "order": "Sorting within the category, in steps of 10",
+  "title": "UI title, keyed by ui_languages",
+  "summary": "One sentence for the list view, keyed by ui_languages",
+  "explanation": "Detailed explanation, keyed by ui_languages",
+  "contrast": "Core difference L1 - L2, keyed by ui_languages",
+  "examples": "List of {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs of blocks that should be read first",
+  "exam_focus": "optional, exam hint, keyed by ui_languages",
+  "tags": "free tags for filter/search"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "fr": "Premiers pas",
+    "en": "Beginner"
+   },
+   "can_do": {
+    "fr": "Comprendre et former des phrases simples sur soi-même et la vie quotidienne.",
+    "en": "Understand and build simple sentences about yourself and everyday life."
+   },
+   "exams": [
+    "Cambridge English A2 Key (KET)",
+    "LanguageCert A1",
+    "Trinity GESE Grade 1-2"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Structure de la phrase et ordre des mots",
+    "en": "Sentence structure and word order"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Verbes et temps",
+    "en": "Verbs and tenses"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "fr": "be et have",
+    "en": "be and have"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "fr": "Verbes modaux",
+    "en": "Modal verbs"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Questions et négation",
+    "en": "Questions and negation"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Noms et articles",
+    "en": "Nouns and articles"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "fr": "Déterminants et quantifieurs",
+    "en": "Determiners and quantifiers"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Pronoms",
+    "en": "Pronouns"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Adjectifs, adverbes et comparaison",
+    "en": "Adjectives, adverbs, comparison"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Prépositions",
+    "en": "Prepositions"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "fr": "Conjonctions",
+    "en": "Conjunctions"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "fr": "L'ordre des mots : Sujet - Verbe - Objet",
+    "en": "Fixed word order: subject - verb - object"
+   },
+   "summary": {
+    "fr": "L'anglais suit un ordre strict, surtout avec les adverbes.",
+    "en": "English follows a strict order, especially with adverbs."
+   },
+   "explanation": {
+    "fr": "En français, l'adverbe se place souvent après le verbe : 'Je mange souvent'. En anglais, l'ordre Sujet-Verbe-Objet est très rigide et l'adverbe de fréquence se place avant le verbe principal : 'I often eat'. De plus, on ne sépare pas le verbe de son objet : 'I read a book every day', jamais 'I read every day a book'.",
+    "en": "In French, the adverb often comes after the verb: 'Je mange souvent'. In English, the subject-verb-object order is very rigid and frequency adverbs go before the main verb: 'I often eat'. Also, you never separate the verb from its object: 'I read a book every day', never 'I read every day a book'."
+   },
+   "contrast": {
+    "fr": "Français : adverbe souvent après le verbe. Anglais : adverbe entre le sujet et le verbe, objet toujours collé au verbe.",
+    "en": "French: adverb often after the verb. English: adverb between subject and verb, object always glued to the verb."
+   },
+   "examples": [
+    {
+     "l1": "Je mange souvent des pommes.",
+     "l2": "I often eat apples.",
+     "hint": {
+      "fr": "adverbe avant le verbe",
+      "en": "adverb before the verb"
+     }
+    },
+    {
+     "l1": "Je lis un livre tous les jours.",
+     "l2": "I read a book every day.",
+     "hint": {
+      "fr": "le temps à la fin",
+      "en": "time expression at the end"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I read every day a book.",
+    "correct": "I read a book every day.",
+    "why": {
+     "fr": "En anglais, on ne sépare jamais le verbe de son objet direct par une indication de temps.",
+     "en": "In English, you never separate the verb from its direct object with a time expression."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Je bois toujours du café.'",
+     "en": "Translate: 'Je bois toujours du café.'"
+    },
+    "solution": "I always drink coffee.",
+    "accepted": []
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "adverbs"
+   ]
+  },
+  {
+   "id": "gr_a1_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "fr": "there is / there are au lieu de 'il y a'",
+    "en": "there is / there are instead of 'il y a'"
+   },
+   "summary": {
+    "fr": "L'anglais dit 'there is', le vrai sujet vient après.",
+    "en": "English says 'there is', the real subject comes after."
+   },
+   "explanation": {
+    "fr": "Le français utilise 'il y a' pour tout : 'Il y a un parc', 'Il y a des voitures'. L'anglais utilise 'there is' pour le singulier et 'there are' pour le pluriel. Le verbe s'accorde avec ce qui suit : 'There is a car', 'There are two cars'. À la forme négative, on utilise 'isn't' ou 'aren't'.",
+    "en": "French uses 'il y a' for everything: 'Il y a un parc', 'Il y a des voitures'. English uses 'there is' for singular and 'there are' for plural. The verb agrees with what follows: 'There is a car', 'There are two cars'. In the negative, use 'isn't' or 'aren't'."
+   },
+   "contrast": {
+    "fr": "Français : 'il y a' ne change jamais. Anglais : 'there is' ou 'there are' selon la quantité.",
+    "en": "French: 'il y a' never changes. English: 'there is' or 'there are' depending on quantity."
+   },
+   "examples": [
+    {
+     "l1": "Il y a un supermarché près d'ici.",
+     "l2": "There is a supermarket nearby.",
+     "hint": {
+      "fr": "singulier : there is",
+      "en": "singular: there is"
+     }
+    },
+    {
+     "l1": "Il y a deux salles de bain.",
+     "l2": "There are two bathrooms.",
+     "hint": {
+      "fr": "pluriel : there are",
+      "en": "plural: there are"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "It has a supermarket nearby.",
+    "correct": "There is a supermarket nearby.",
+    "why": {
+     "fr": "On ne traduit pas 'il y a' par 'it has' ou 'it gives'. Pour l'existence, on utilise 'there is/are'.",
+     "en": "Do not translate 'il y a' as 'it has' or 'it gives'. For existence, use 'there is/are'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Il y a trois chats.'",
+     "en": "Translate: 'Il y a trois chats.'"
+    },
+    "solution": "There are three cats.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_syn_001"
+   ],
+   "tags": [
+    "there_is",
+    "existential",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "fr": "L'impératif : verbe en premier, pas de sujet",
+    "en": "Imperative: verb first, no subject"
+   },
+   "summary": {
+    "fr": "L'anglais dit 'Open the door!', sans sujet ni 'do'.",
+    "en": "English says 'Open the door!' – no subject and no 'do' in affirmative imperatives."
+   },
+   "explanation": {
+    "fr": "L'impératif s'adresse à quelqu'un. En français, on utilise le verbe conjugué sans sujet : 'Mange !', 'Ne mange pas !'. En anglais, on utilise la base verbale (l'infinitif sans 'to') sans sujet : 'Eat!'. Pour la politesse, on ajoute 'please'. La négation se forme toujours avec 'Don't' : 'Don't eat!'.",
+    "en": "The imperative addresses someone. French uses the conjugated verb without a subject: 'Mange !', 'Ne mange pas !'. English uses the base form (infinitive without 'to') without a subject: 'Eat!'. For politeness, add 'please'. The negative is always formed with 'Don't': 'Don't eat!'."
+   },
+   "contrast": {
+    "fr": "Français : verbe conjugué, 'ne...pas' pour la négation. Anglais : base verbale, 'Don't' pour la négation.",
+    "en": "French: conjugated verb, 'ne...pas' for negation. English: base form, 'Don't' for negation."
+   },
+   "examples": [
+    {
+     "l1": "Ouvre la porte !",
+     "l2": "Open the door!",
+     "hint": {
+      "fr": "base verbale, pas de sujet",
+      "en": "base form, no subject"
+     }
+    },
+    {
+     "l1": "Ne fume pas ici !",
+     "l2": "Don't smoke here!",
+     "hint": {
+      "fr": "négation avec Don't",
+      "en": "negative with Don't"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "You open the door!",
+    "correct": "Open the door!",
+    "why": {
+     "fr": "À l'impératif affirmatif, on n'utilise jamais le pronom sujet 'you'.",
+     "en": "In the affirmative imperative, you never use the subject pronoun 'you'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Ferme la fenêtre, s'il te plaît.'",
+     "en": "Translate: 'Ferme la fenêtre, s'il te plaît.'"
+    },
+    "solution": "Close the window, please.",
+    "accepted": [
+     "Please close the window."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "word_order",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "fr": "and, but, or, because : relier sans changer l'ordre",
+    "en": "and, but, or, because: linking without changing word order"
+   },
+   "summary": {
+    "fr": "Les conjonctions anglaises ne changent pas l'ordre des mots.",
+    "en": "English conjunctions do not change the word order."
+   },
+   "explanation": {
+    "fr": "Les mots de liaison les plus courants sont 'and' (et), 'but' (mais), 'or' (ou) et 'because' (parce que). Ils relient des mots ou des phrases complètes sans modifier l'ordre Sujet-Verbe-Objet. 'Because' fonctionne comme 'car' en français : la phrase qui suit reste une phrase normale, le verbe ne part pas à la fin.",
+    "en": "The most common linking words are 'and', 'but', 'or' and 'because'. They link words or full clauses without changing the subject-verb-object order. 'Because' works like French 'car': the clause that follows remains a normal sentence, the verb does not move to the end."
+   },
+   "contrast": {
+    "fr": "Français : 'parce que' + phrase normale. Anglais : 'because' + phrase normale (Sujet-Verbe-Objet).",
+    "en": "French: 'parce que' + normal clause. English: 'because' + normal clause (subject-verb-object)."
+   },
+   "examples": [
+    {
+     "l1": "J'aime le thé et le café.",
+     "l2": "I like tea and coffee."
+    },
+    {
+     "l1": "Je suis fatigué mais heureux.",
+     "l2": "I am tired but happy."
+    },
+    {
+     "l1": "J'apprends l'anglais parce que j'en ai besoin.",
+     "l2": "I learn English because I need it.",
+     "hint": {
+      "fr": "pas de changement d'ordre",
+      "en": "no word order change"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I stay at home because is it raining.",
+    "correct": "I stay at home because it is raining.",
+    "why": {
+     "fr": "Après 'because', l'ordre Sujet-Verbe reste intact, on ne fait pas d'inversion comme dans certaines questions.",
+     "en": "After 'because', the subject-verb order stays intact, no inversion like in some questions."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Je reste à la maison parce qu'il pleut.'",
+     "en": "Translate: 'Je reste à la maison parce qu'il pleut.'"
+    },
+    "solution": "I stay at home because it is raining.",
+    "accepted": [
+     "I stay at home because it rains."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "because",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "fr": "Present simple : habitudes et faits",
+    "en": "Present simple: habits and facts"
+   },
+   "summary": {
+    "fr": "Le présent français couvre tout ; l'anglais sépare les habitudes du moment présent.",
+    "en": "French present covers everything; English splits habits from right now."
+   },
+   "explanation": {
+    "fr": "Le français n'a qu'un seul présent : 'Je travaille' (en général) et 'Je travaille' (maintenant). L'anglais utilise le 'present simple' pour les habitudes, les faits et les horaires : 'I work every day'. Attention à la troisième personne du singulier (he/she/it) qui prend un '-s' : 'She works'. Pour les verbes en -s, -sh, -ch, -x, on ajoute '-es' (watch -> watches).",
+    "en": "French has only one present tense: 'Je travaille' covers both general and right now. English uses the 'present simple' for habits, facts and timetables: 'I work every day'. Remember the third-person singular (he/she/it) takes an '-s': 'She works'. Verbs ending in -s, -sh, -ch, -x add '-es' (watch -> watches)."
+   },
+   "contrast": {
+    "fr": "Français : je travaille / il travaille. Anglais : I work / he works (avec -s).",
+    "en": "French: je travaille / il travaille. English: I work / he works (with -s)."
+   },
+   "examples": [
+    {
+     "l1": "Je bois du café tous les matins.",
+     "l2": "I drink coffee every morning."
+    },
+    {
+     "l1": "Elle boit du thé tous les matins.",
+     "l2": "She drinks tea every morning.",
+     "hint": {
+      "fr": "-s à la 3e personne",
+      "en": "-s for 3rd person"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She drink tea.",
+    "correct": "She drinks tea.",
+    "why": {
+     "fr": "Oublier le '-s' à la troisième personne est l'erreur la plus fréquente et très pénalisée aux examens.",
+     "en": "Forgetting the '-s' in the third person is the most common error and heavily penalised in exams."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Conjugue : 'My brother ___ (play) football on Sundays.'",
+     "en": "Fill in: 'My brother ___ (play) football on Sundays.'"
+    },
+    "solution": "plays",
+    "accepted": []
+   },
+   "exam_focus": {
+    "fr": "Le '-s' à la 3e personne est un point central des examens A1.",
+    "en": "The third-person '-s' is a core A1 exam item."
+   },
+   "tags": [
+    "present_simple",
+    "third_person_s",
+    "habits"
+   ]
+  },
+  {
+   "id": "gr_a1_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "fr": "Present continuous : ce qui se passe maintenant",
+    "en": "Present progressive: what is happening right now"
+   },
+   "summary": {
+    "fr": "Pour 'en train de', il faut be + -ing.",
+    "en": "For 'en train de', you need be + -ing."
+   },
+   "explanation": {
+    "fr": "Quand le français utilise 'être en train de' ou le contexte du moment présent ('Je lis en ce moment'), l'anglais exige le 'present continuous' : be (am/is/are) + verbe avec '-ing'. 'I am reading now'. Certains verbes d'état (like, want, know) ne prennent presque jamais la forme en '-ing' : on dit 'I want coffee', pas 'I am wanting coffee'.",
+    "en": "When French uses 'être en train de' or the context of right now ('Je lis en ce moment'), English requires the 'present continuous': be (am/is/are) + verb with '-ing'. 'I am reading now'. Some state verbs (like, want, know) rarely take the '-ing' form: say 'I want coffee', not 'I am wanting coffee'."
+   },
+   "contrast": {
+    "fr": "Français : 'Je lis' (contexte = maintenant). Anglais : 'I am reading' (be + -ing obligatoire).",
+    "en": "French: 'Je lis' (context = now). English: 'I am reading' (be + -ing compulsory)."
+   },
+   "examples": [
+    {
+     "l1": "Je suis en train de travailler.",
+     "l2": "I am working now.",
+     "hint": {
+      "fr": "am + -ing pour 'maintenant'",
+      "en": "am + -ing for 'now'"
+     }
+    },
+    {
+     "l1": "Que fais-tu en ce moment ?",
+     "l2": "What are you doing?",
+     "hint": {
+      "fr": "inversion de be",
+      "en": "inversion of be"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I read now.",
+    "correct": "I am reading now.",
+    "why": {
+     "fr": "Le 'present simple' seul ne suffit pas pour exprimer une action en cours de déroulement.",
+     "en": "The plain 'present simple' is not enough to express an action unfolding right now."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Elle dort en ce moment.'",
+     "en": "Translate: 'Elle dort en ce moment.'"
+    },
+    "solution": "She is sleeping now.",
+    "accepted": [
+     "She is sleeping."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_vrb_001",
+    "gr_a1_bhv_001"
+   ],
+   "tags": [
+    "present_progressive",
+    "ing",
+    "now"
+   ]
+  },
+  {
+   "id": "gr_a1_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "fr": "Past simple : le passé composé anglais",
+    "en": "Past simple: completed actions in the past"
+   },
+   "summary": {
+    "fr": "Le passé composé se traduit par le past simple pour les actions terminées.",
+    "en": "The passé composé translates to past simple for completed actions."
+   },
+   "explanation": {
+    "fr": "Le passé composé français ('J'ai mangé', 'Je suis allé') se traduit par le 'past simple' pour les actions ponctuelles et terminées. On ajoute '-ed' aux verbes réguliers : 'I played'. Les verbes irréguliers changent complètement : 'go' devient 'went'. Contrairement au français, il n'y a pas d'auxiliaire ('avoir' ou 'être') dans les phrases affirmatives au past simple.",
+    "en": "The French passé composé ('J'ai mangé', 'Je suis allé') translates to the 'past simple' for one-off, completed actions. Regular verbs take '-ed': 'I played'. Irregular verbs change completely: 'go' becomes 'went'. Unlike French, there is no auxiliary ('avoir' or 'être') in affirmative past simple sentences."
+   },
+   "contrast": {
+    "fr": "Français : auxiliaire + participe passé (J'ai mangé). Anglais : un seul mot, terminaison -ed ou forme irrégulière (I ate).",
+    "en": "French: auxiliary + past participle (J'ai mangé). English: single word, -ed ending or irregular form (I ate)."
+   },
+   "examples": [
+    {
+     "l1": "J'ai regardé la télé hier.",
+     "l2": "I watched TV yesterday.",
+     "hint": {
+      "fr": "verbe régulier : -ed",
+      "en": "regular verb: -ed"
+     }
+    },
+    {
+     "l1": "Je suis allé à Paris l'année dernière.",
+     "l2": "I went to Paris last year.",
+     "hint": {
+      "fr": "verbe irrégulier : go -> went",
+      "en": "irregular verb: go -> went"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have watched TV yesterday.",
+    "correct": "I watched TV yesterday.",
+    "why": {
+     "fr": "Avec un marqueur de temps passé précis ('yesterday'), on utilise le past simple, pas le present perfect.",
+     "en": "With a specific past time marker ('yesterday'), use the past simple, not the present perfect."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Mets au passé : 'I play tennis on Sunday.' (dimanche dernier)",
+     "en": "Put in the past: 'I play tennis on Sunday.' (last Sunday)"
+    },
+    "solution": "I played tennis on Sunday.",
+    "accepted": [
+     "I played tennis last Sunday."
+    ]
+   },
+   "tags": [
+    "past_simple",
+    "irregular_verbs",
+    "completed_actions"
+   ]
+  },
+  {
+   "id": "gr_a1_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "fr": "will et going to : le futur",
+    "en": "will and going to: the future"
+   },
+   "summary": {
+    "fr": "Deux façons de parler du futur, selon l'intention.",
+    "en": "Two ways to talk about the future, depending on intention."
+   },
+   "explanation": {
+    "fr": "Le français utilise souvent le futur proche ('Je vais manger') ou le futur simple ('Je mangerai'). L'anglais distingue : 'going to' pour les plans et intentions déjà décidés ('I am going to visit my friend'), et 'will' pour les décisions spontanées, les promesses ou les prédictions ('I will help you'). 'Will' se contracte souvent en 'll' : 'I'll help you'.",
+    "en": "French often uses the futur proche ('Je vais manger') or futur simple ('Je mangerai'). English distinguishes: 'going to' for plans and intentions already decided ('I am going to visit my friend'), and 'will' for spontaneous decisions, promises or predictions ('I will help you'). 'Will' often contracts to 'll': 'I'll help you'."
+   },
+   "contrast": {
+    "fr": "Français : futur proche / futur simple. Anglais : 'going to' (planifié) / 'will' (spontané).",
+    "en": "French: futur proche / futur simple. English: 'going to' (planned) / 'will' (spontaneous)."
+   },
+   "examples": [
+    {
+     "l1": "Je vais acheter une voiture l'année prochaine.",
+     "l2": "I am going to buy a car next year.",
+     "hint": {
+      "fr": "intention planifiée",
+      "en": "planned intention"
+     }
+    },
+    {
+     "l1": "Il fait froid, je vais fermer la fenêtre.",
+     "l2": "It's cold, I will close the window.",
+     "hint": {
+      "fr": "décision spontanée",
+      "en": "spontaneous decision"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I will to buy a car.",
+    "correct": "I will buy a car.",
+    "why": {
+     "fr": "Après 'will' et 'going to', le verbe est à la base verbale (sans 'to' pour will, avec 'to' inclus dans 'going to').",
+     "en": "After 'will' and 'going to', the verb is in the base form (no 'to' for will, 'to' is included in 'going to')."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis (décision spontanée) : 'Je vais t'aider.'",
+     "en": "Translate (spontaneous): 'Je vais t'aider.'"
+    },
+    "solution": "I will help you.",
+    "accepted": [
+     "I'll help you."
+    ]
+   },
+   "tags": [
+    "future",
+    "will",
+    "going_to"
+   ]
+  },
+  {
+   "id": "gr_a1_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "fr": "avoir vs be : l'âge, la faim et le froid",
+    "en": "avoir vs be: age, hunger and cold"
+   },
+   "summary": {
+    "fr": "Les états physiques utilisent 'be' en anglais, pas 'have'.",
+    "en": "Physical states use 'be' in English, not 'have'."
+   },
+   "explanation": {
+    "fr": "En français, on utilise 'avoir' pour l'âge et les sensations : 'J'ai 20 ans', 'J'ai faim', 'J'ai froid', 'J'ai peur'. L'anglais utilise toujours le verbe 'be' (être) avec un adjectif : 'I am 20', 'I am hungry', 'I am cold', 'I am scared'. Le verbe 'have' en anglais est réservé à la possession réelle ou aux relations.",
+    "en": "In French, you use 'avoir' for age and sensations: 'J'ai 20 ans', 'J'ai faim', 'J'ai froid', 'J'ai peur'. English always uses the verb 'be' with an adjective: 'I am 20', 'I am hungry', 'I am cold', 'I am scared'. The verb 'have' in English is reserved for real possession or relationships."
+   },
+   "contrast": {
+    "fr": "Français : avoir + nom (avoir faim). Anglais : be + adjectif (be hungry).",
+    "en": "French: avoir + noun (avoir faim). English: be + adjective (be hungry)."
+   },
+   "examples": [
+    {
+     "l1": "J'ai 25 ans.",
+     "l2": "I am 25.",
+     "hint": {
+      "fr": "âge avec be",
+      "en": "age with be"
+     }
+    },
+    {
+     "l1": "J'ai très froid aujourd'hui.",
+     "l2": "I am very cold today.",
+     "hint": {
+      "fr": "sensation avec be",
+      "en": "sensation with be"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have 20 years.",
+    "correct": "I am 20.",
+    "why": {
+     "fr": "L'âge se compte en 'étant' (be) en anglais, jamais en 'ayant' (have).",
+     "en": "Age is counted by 'being' (be) in English, never by 'having' (have)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'As-tu soif ?'",
+     "en": "Translate: 'As-tu soif ?'"
+    },
+    "solution": "Are you thirsty?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_vrb_001"
+   ],
+   "tags": [
+    "be",
+    "have",
+    "states",
+    "age"
+   ]
+  },
+  {
+   "id": "gr_a1_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "fr": "have et have got : la possession",
+    "en": "have and have got: possession"
+   },
+   "summary": {
+    "fr": "'I've got' est très courant à l'oral britannique.",
+    "en": "'I've got' is very common in spoken British English."
+   },
+   "explanation": {
+    "fr": "Pour exprimer la possession, l'anglais utilise 'have' ou 'have got'. 'I have a car' est standard et international. 'I've got a car' est extrêmement courant à l'oral, surtout au Royaume-Uni. Avec 'have got', les questions et les négations se font sans l'auxiliaire 'do' : 'Have you got a car ?', 'I haven't got a car'.",
+    "en": "To express possession, English uses 'have' or 'have got'. 'I have a car' is standard and international. 'I've got a car' is extremely common in speech, especially in the UK. With 'have got', questions and negatives are formed without the auxiliary 'do': 'Have you got a car?', 'I haven't got a car'."
+   },
+   "contrast": {
+    "fr": "Français : 'J'ai'. Anglais : 'I have' (neutre) ou 'I've got' (oral, pas de 'do' aux questions).",
+    "en": "French: 'J'ai'. English: 'I have' (neutral) or 'I've got' (spoken, no 'do' in questions)."
+   },
+   "examples": [
+    {
+     "l1": "J'ai un frère.",
+     "l2": "I have a brother.",
+     "hint": {
+      "fr": "forme standard",
+      "en": "standard form"
+     }
+    },
+    {
+     "l1": "As-tu des animaux ?",
+     "l2": "Have you got any pets?",
+     "hint": {
+      "fr": "question avec have got",
+      "en": "question with have got"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Do you have got a car?",
+    "correct": "Have you got a car?",
+    "why": {
+     "fr": "Avec 'have got', on n'utilise jamais 'do' pour former les questions ou les négations.",
+     "en": "With 'have got', you never use 'do' to form questions or negatives."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis (négation) : 'Je n'ai pas le temps.'",
+     "en": "Translate (negative): 'Je n'ai pas le temps.'"
+    },
+    "solution": "I haven't got time.",
+    "accepted": [
+     "I don't have time.",
+     "I have not got time."
+    ]
+   },
+   "exam_focus": {
+    "fr": "Les examens britanniques acceptent 'have' et 'have got', mais testent la question sans 'do'.",
+    "en": "British exams accept 'have' and 'have got', but test the question without 'do'."
+   },
+   "tags": [
+    "have_got",
+    "possession",
+    "en_gb"
+   ]
+  },
+  {
+   "id": "gr_a1_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "fr": "can et must : pas de 'to', pas de conjugaison",
+    "en": "can and must: no 'to', no conjugation"
+   },
+   "summary": {
+    "fr": "Les modaux anglais sont invariables et suivis de la base verbale.",
+    "en": "English modals never change and are followed by the base form."
+   },
+   "explanation": {
+    "fr": "Les verbes modaux comme 'can' (pouvoir) et 'must' (devoir) ne se conjuguent pas : ils ne prennent jamais de '-s' à la 3e personne ('She can', pas 'She cans'). Ils sont toujours suivis de la base verbale sans 'to' : 'I can swim', 'You must go'. À la forme négative, on ajoute simplement 'not' : 'cannot/can't', 'must not/mustn't'.",
+    "en": "Modal verbs like 'can' (pouvoir) and 'must' (devoir) do not conjugate: they never take an '-s' in the third person ('She can', not 'She cans'). They are always followed by the base form without 'to': 'I can swim', 'You must go'. In the negative, simply add 'not': 'cannot/can't', 'must not/mustn't'."
+   },
+   "contrast": {
+    "fr": "Français : je peux / elle peut. Anglais : I can / she can (invariable + base verbale).",
+    "en": "French: je peux / elle peut. English: I can / she can (invariable + base form)."
+   },
+   "examples": [
+    {
+     "l1": "Je peux nager très vite.",
+     "l2": "I can swim very fast.",
+     "hint": {
+      "fr": "pas de 'to' après can",
+      "en": "no 'to' after can"
+     }
+    },
+    {
+     "l1": "Elle doit partir maintenant.",
+     "l2": "She must leave now.",
+     "hint": {
+      "fr": "pas de '-s' à must",
+      "en": "no '-s' on must"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She can to swim.",
+    "correct": "She can swim.",
+    "why": {
+     "fr": "Les modaux sont directement suivis de la base verbale, le 'to' est une erreur fréquente chez les francophones.",
+     "en": "Modals are directly followed by the base form, adding 'to' is a common error for French speakers."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Il peut parler anglais.'",
+     "en": "Translate: 'Il peut parler anglais.'"
+    },
+    "solution": "He can speak English.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "can",
+    "must",
+    "bare_infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "fr": "Questions avec do / does",
+    "en": "Questions with do / does"
+   },
+   "summary": {
+    "fr": "L'anglais a besoin d'un auxiliaire pour poser la plupart des questions.",
+    "en": "English needs an auxiliary to ask most questions."
+   },
+   "explanation": {
+    "fr": "En français, on forme les questions avec l'intonation, 'Est-ce que' ou l'inversion : 'Tu parles ?', 'Parles-tu ?'. L'anglais a besoin de l'auxiliaire 'do' ou 'does' (pour he/she/it) pour la plupart des verbes : 'Do you speak ?', 'Does she speak ?'. Le verbe principal perd son '-s' et reste à la base verbale. Avec le verbe 'be', on n'utilise pas 'do' : 'Are you ready ?'.",
+    "en": "In French, you form questions with intonation, 'Est-ce que' or inversion: 'Tu parles ?', 'Parles-tu ?'. English needs the auxiliary 'do' or 'does' (for he/she/it) for most verbs: 'Do you speak?', 'Does she speak?'. The main verb loses its '-s' and stays in the base form. With the verb 'be', you do not use 'do': 'Are you ready?'."
+   },
+   "contrast": {
+    "fr": "Français : inversion ou 'Est-ce que'. Anglais : Do/Does + Sujet + Base verbale.",
+    "en": "French: inversion or 'Est-ce que'. English: Do/Does + Subject + Base form."
+   },
+   "examples": [
+    {
+     "l1": "Tu aimes le chocolat ?",
+     "l2": "Do you like chocolate?"
+    },
+    {
+     "l1": "Elle habite à Paris ?",
+     "l2": "Does she live in Paris?",
+     "hint": {
+      "fr": "does remplace le -s",
+      "en": "does takes the -s"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Does she lives in Paris?",
+    "correct": "Does she live in Paris?",
+    "why": {
+     "fr": "L'auxiliaire 'does' porte déjà la marque de la 3e personne, le verbe principal reste à la base.",
+     "en": "The auxiliary 'does' already carries the 3rd person marker, the main verb stays in the base form."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Mets à la forme interrogative : 'He plays tennis.'",
+     "en": "Make it a question: 'He plays tennis.'"
+    },
+    "solution": "Does he play tennis?",
+    "accepted": []
+   },
+   "exam_focus": {
+    "fr": "L'auxiliaire do/does est le pilier des questions en A1.",
+    "en": "The do/does auxiliary is the pillar of A1 questions."
+   },
+   "tags": [
+    "do_support",
+    "questions",
+    "auxiliaries"
+   ]
+  },
+  {
+   "id": "gr_a1_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "fr": "Questions avec Where, When, What",
+    "en": "Wh-questions: Where, When, What"
+   },
+   "summary": {
+    "fr": "Le mot interrogatif est suivi de do/does et du sujet.",
+    "en": "The question word is followed by do/does and the subject."
+   },
+   "explanation": {
+    "fr": "Les questions ouvertes commencent par un mot en 'Wh-' : 'Where' (où), 'When' (quand), 'What' (quoi/quel), 'Why' (pourquoi), 'Who' (qui). La structure est : Mot Wh- + do/does + sujet + base verbale. 'Where do you live ?'. Attention : si 'Who' est le sujet de la phrase, on n'utilise pas 'do/does' : 'Who lives here ?'.",
+    "en": "Open questions start with a 'Wh-' word: 'Where', 'When', 'What', 'Why', 'Who'. The structure is: Wh-word + do/does + subject + base form. 'Where do you live?'. Careful: if 'Who' is the subject of the sentence, do not use 'do/does': 'Who lives here?'."
+   },
+   "contrast": {
+    "fr": "Français : Où habites-tu ? Anglais : Where + do + you + live ?",
+    "en": "French: Où habites-tu ? English: Where + do + you + live?"
+   },
+   "examples": [
+    {
+     "l1": "Où travailles-tu ?",
+     "l2": "Where do you work?"
+    },
+    {
+     "l1": "Quand commence le film ?",
+     "l2": "When does the film start?",
+     "hint": {
+      "fr": "does + base verbale",
+      "en": "does + base form"
+     }
+    },
+    {
+     "l1": "Qui habite ici ?",
+     "l2": "Who lives here?",
+     "hint": {
+      "fr": "Who est le sujet : pas de do",
+      "en": "Who is the subject: no do"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Where you live?",
+    "correct": "Where do you live?",
+    "why": {
+     "fr": "Oublier l'auxiliaire 'do' après le mot interrogatif rend la phrase agrammaticale en anglais.",
+     "en": "Forgetting the auxiliary 'do' after the question word makes the sentence ungrammatical in English."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Pourquoi pleures-tu ?'",
+     "en": "Translate: 'Pourquoi pleures-tu ?'"
+    },
+    "solution": "Why do you cry?",
+    "accepted": [
+     "Why are you crying?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "do_support",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "fr": "La négation : don't et doesn't",
+    "en": "Negation: don't and doesn't"
+   },
+   "summary": {
+    "fr": "Le 'ne...pas' français devient don't/doesn't + base verbale.",
+    "en": "French 'ne...pas' becomes don't/doesn't + base form."
+   },
+   "explanation": {
+    "fr": "En français, la négation entoure le verbe : 'Je ne mange pas'. En anglais, on utilise l'auxiliaire 'do' + 'not' (contracté en 'don't') avant le verbe : 'I don't eat'. À la 3e personne, 'does not' ('doesn't') remplace 'do' et le verbe perd son '-s' : 'She doesn't eat'. Le verbe 'be' et les modaux prennent juste 'not' : 'I am not', 'I can't'.",
+    "en": "In French, negation surrounds the verb: 'Je ne mange pas'. In English, use the auxiliary 'do' + 'not' (contracted to 'don't') before the verb: 'I don't eat'. In the 3rd person, 'does not' ('doesn't') replaces 'do' and the verb loses its '-s': 'She doesn't eat'. The verb 'be' and modals just take 'not': 'I am not', 'I can't'."
+   },
+   "contrast": {
+    "fr": "Français : ne + verbe + pas. Anglais : Sujet + don't/doesn't + base verbale.",
+    "en": "French: ne + verb + pas. English: Subject + don't/doesn't + base form."
+   },
+   "examples": [
+    {
+     "l1": "Je ne comprends pas.",
+     "l2": "I don't understand."
+    },
+    {
+     "l1": "Il n'aime pas le café.",
+     "l2": "He doesn't like coffee.",
+     "hint": {
+      "fr": "doesn't + base verbale",
+      "en": "doesn't + base form"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "He doesn't likes coffee.",
+    "correct": "He doesn't like coffee.",
+    "why": {
+     "fr": "Le '-s' est absorbé par 'doesn't', le verbe principal doit rester à la base verbale.",
+     "en": "The '-s' is absorbed by 'doesn't', the main verb must stay in the base form."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Mets à la forme négative : 'She plays the piano.'",
+     "en": "Make it negative: 'She plays the piano.'"
+    },
+    "solution": "She doesn't play the piano.",
+    "accepted": [
+     "She does not play the piano."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_qst_001"
+   ],
+   "tags": [
+    "negation",
+    "do_support",
+    "dont_doesnt"
+   ]
+  },
+  {
+   "id": "gr_a1_qst_004",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 40,
+   "title": {
+    "fr": "Réponses courtes : Yes, I do",
+    "en": "Short answers: Yes, I do"
+   },
+   "summary": {
+    "fr": "L'anglais répète l'auxiliaire, le français dit juste oui ou non.",
+    "en": "English echoes the auxiliary, French just says yes or no."
+   },
+   "explanation": {
+    "fr": "À une question fermée, le français répond souvent par un simple 'Oui' ou 'Non'. L'anglais trouve cela trop sec et préfère les réponses courtes qui répètent l'auxiliaire de la question : 'Do you like coffee ?' -> 'Yes, I do.' / 'No, I don't.'. Avec 'be', on répète 'be' : 'Are you tired ?' -> 'Yes, I am.' / 'No, I'm not.'.",
+    "en": "To a yes/no question, French often replies with a simple 'Oui' or 'Non'. English finds this too abrupt and prefers short answers echoing the auxiliary from the question: 'Do you like coffee?' -> 'Yes, I do.' / 'No, I don't.'. With 'be', echo 'be': 'Are you tired?' -> 'Yes, I am.' / 'No, I'm not.'."
+   },
+   "contrast": {
+    "fr": "Français : 'Oui' / 'Non'. Anglais : 'Yes, I do' / 'No, I don't' (répétition de l'auxiliaire).",
+    "en": "French: 'Oui' / 'Non'. English: 'Yes, I do' / 'No, I don't' (echoing the auxiliary)."
+   },
+   "examples": [
+    {
+     "l1": "Tu parles anglais ? - Oui.",
+     "l2": "Do you speak English? - Yes, I do.",
+     "hint": {
+      "fr": "répétition de do",
+      "en": "echoing do"
+     }
+    },
+    {
+     "l1": "Es-tu prêt ? - Non.",
+     "l2": "Are you ready? - No, I'm not.",
+     "hint": {
+      "fr": "répétition de be",
+      "en": "echoing be"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Yes, I like.",
+    "correct": "Yes, I do.",
+    "why": {
+     "fr": "On ne répète jamais le verbe principal dans une réponse courte, seulement l'auxiliaire.",
+     "en": "You never echo the main verb in a short answer, only the auxiliary."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Réponds (négatif) : 'Do you live in London?'",
+     "en": "Answer (negative): 'Do you live in London?'"
+    },
+    "solution": "No, I don't.",
+    "accepted": [
+     "No, I do not."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_qst_001"
+   ],
+   "tags": [
+    "short_answers",
+    "auxiliaries",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "fr": "Les articles et les généralités",
+    "en": "Articles and generalizations"
+   },
+   "summary": {
+    "fr": "L'anglais omet l'article pour les généralités.",
+    "en": "English drops the article for generalizations."
+   },
+   "explanation": {
+    "fr": "Le français utilise l'article défini pour les généralités : 'J'aime le café', 'Les chiens sont fidèles'. L'anglais n'utilise aucun article (article zéro) pour les généralités et les noms indénombrables : 'I like coffee', 'Dogs are loyal'. L'article 'the' sert uniquement pour désigner quelque chose de précis et connu de tous les interlocuteurs.",
+    "en": "French uses the definite article for generalizations: 'J'aime le café', 'Les chiens sont fidèles'. English uses no article (zero article) for generalizations and uncountable nouns: 'I like coffee', 'Dogs are loyal'. The article 'the' is only used to point to something specific and known to all speakers."
+   },
+   "contrast": {
+    "fr": "Français : J'aime le chocolat. Anglais : I like chocolate (pas de 'the').",
+    "en": "French: J'aime le chocolat. English: I like chocolate (no 'the')."
+   },
+   "examples": [
+    {
+     "l1": "J'adore la musique.",
+     "l2": "I love music.",
+     "hint": {
+      "fr": "généralité sans article",
+      "en": "generalization without article"
+     }
+    },
+    {
+     "l1": "Les chats sont indépendants.",
+     "l2": "Cats are independent.",
+     "hint": {
+      "fr": "pluriel général sans article",
+      "en": "general plural without article"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I love the music.",
+    "correct": "I love music.",
+    "why": {
+     "fr": "Utiliser 'the' pour une généralité est une erreur classique de transfert depuis le français.",
+     "en": "Using 'the' for a generalization is a classic transfer error from French."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Je déteste les embouteillages.'",
+     "en": "Translate: 'Je déteste les embouteillages.'"
+    },
+    "solution": "I hate traffic jams.",
+    "accepted": [
+     "I hate traffic."
+    ]
+   },
+   "tags": [
+    "articles",
+    "zero_article",
+    "generalizations"
+   ]
+  },
+  {
+   "id": "gr_a1_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "fr": "Le pluriel : -s et exceptions",
+    "en": "Plurals: -s and exceptions"
+   },
+   "summary": {
+    "fr": "Le '-s' anglais se prononce et suit des règles orthographiques.",
+    "en": "The English '-s' is pronounced and follows spelling rules."
+   },
+   "explanation": {
+    "fr": "En français, le '-s' du pluriel est muet et ne change pas la prononciation. En anglais, le '-s' se prononce (comme un 's' ou un 'z'). La règle générale est d'ajouter '-s' (car -> cars). Après -s, -sh, -ch, -x, on ajoute '-es' (bus -> buses). Après une consonne + y, le 'y' devient '-ies' (city -> cities). Quelques irréguliers : man -> men, child -> children.",
+    "en": "In French, the plural '-s' is silent and does not change pronunciation. In English, the '-s' is pronounced (as an 's' or 'z' sound). The general rule is to add '-s' (car -> cars). After -s, -sh, -ch, -x, add '-es' (bus -> buses). After consonant + y, the 'y' becomes '-ies' (city -> cities). A few irregulars: man -> men, child -> children."
+   },
+   "contrast": {
+    "fr": "Français : '-s' muet. Anglais : '-s' prononcé, règles orthographiques strictes (-es, -ies).",
+    "en": "French: silent '-s'. English: pronounced '-s', strict spelling rules (-es, -ies)."
+   },
+   "examples": [
+    {
+     "l1": "un bus - trois bus",
+     "l2": "a bus - three buses",
+     "hint": {
+      "fr": "ajout de -es",
+      "en": "add -es"
+     }
+    },
+    {
+     "l1": "un pays - deux pays",
+     "l2": "a country - two countries",
+     "hint": {
+      "fr": "y devient -ies",
+      "en": "y becomes -ies"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Two childrens.",
+    "correct": "Two children.",
+    "why": {
+     "fr": "'Children' est déjà le pluriel de 'child', on n'ajoute jamais de '-s' en plus.",
+     "en": "'Children' is already the plural of 'child', you never add an extra '-s'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Mets au pluriel : 'one watch'",
+     "en": "Make it plural: 'one watch'"
+    },
+    "solution": "two watches",
+    "accepted": [
+     "watches"
+    ]
+   },
+   "tags": [
+    "plurals",
+    "spelling",
+    "irregular_plurals"
+   ]
+  },
+  {
+   "id": "gr_a1_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "fr": "some et any : les articles partitifs",
+    "en": "some and any: partitive articles"
+   },
+   "summary": {
+    "fr": "du, de la, des se traduisent par some ou any.",
+    "en": "du, de la, des translate to some or any."
+   },
+   "explanation": {
+    "fr": "Le français utilise les articles partitifs 'du', 'de la', 'des' pour les quantités indéfinies : 'Je mange du pain', 'J'ai des amis'. L'anglais utilise 'some' dans les phrases affirmatives : 'I eat some bread', 'I have some friends'. Dans les questions et les phrases négatives, 'some' devient 'any' : 'Do you have any friends ?', 'I don't eat any bread'.",
+    "en": "French uses partitive articles 'du', 'de la', 'des' for indefinite quantities: 'Je mange du pain', 'J'ai des amis'. English uses 'some' in positive statements: 'I eat some bread', 'I have some friends'. In questions and negative sentences, 'some' becomes 'any': 'Do you have any friends?', 'I don't eat any bread'."
+   },
+   "contrast": {
+    "fr": "Français : du / de la (toujours). Anglais : some (affirmatif) / any (négatif et question).",
+    "en": "French: du / de la (always). English: some (affirmative) / any (negative and question)."
+   },
+   "examples": [
+    {
+     "l1": "Je veux de l'eau.",
+     "l2": "I want some water.",
+     "hint": {
+      "fr": "affirmatif : some",
+      "en": "affirmative: some"
+     }
+    },
+    {
+     "l1": "Tu as de l'argent ?",
+     "l2": "Do you have any money?",
+     "hint": {
+      "fr": "question : any",
+      "en": "question: any"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I don't have some time.",
+    "correct": "I don't have any time.",
+    "why": {
+     "fr": "À la forme négative, l'article partitif devient toujours 'any', jamais 'some'.",
+     "en": "In the negative form, the partitive article always becomes 'any', never 'some'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Complète : 'Do you have ___ brothers?'",
+     "en": "Fill in: 'Do you have ___ brothers?'"
+    },
+    "solution": "any",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_nou_001"
+   ],
+   "tags": [
+    "some_any",
+    "quantifiers",
+    "partitives"
+   ]
+  },
+  {
+   "id": "gr_a1_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "fr": "Tu, vous, vous tous : juste 'you'",
+    "en": "Tu, vous, vous tous: just 'you'"
+   },
+   "summary": {
+    "fr": "L'anglais n'a qu'un seul pronom pour s'adresser aux autres.",
+    "en": "English has only one pronoun to address others."
+   },
+   "explanation": {
+    "fr": "Le français fait la distinction entre 'tu' (familier) et 'vous' (poli ou pluriel). L'anglais utilise 'you' pour toutes ces situations : une personne, plusieurs personnes, un ami ou un patron. En revanche, l'anglais distingue strictement les pronoms sujets (I, he, she, we, they) et les pronoms objets (me, him, her, us, them). Après une préposition, on utilise toujours la forme objet : 'with me', 'for him'.",
+    "en": "French distinguishes between 'tu' (informal) and 'vous' (polite or plural). English uses 'you' for all these situations: one person, several people, a friend or a boss. However, English strictly separates subject pronouns (I, he, she, we, they) and object pronouns (me, him, her, us, them). After a preposition, always use the object form: 'with me', 'for him'."
+   },
+   "contrast": {
+    "fr": "Français : tu / vous. Anglais : you pour tous. Français : moi (sujet/objet). Anglais : I (sujet) / me (objet).",
+    "en": "French: tu / vous. English: you for all. French: moi. English: I (subject) / me (object)."
+   },
+   "examples": [
+    {
+     "l1": "Tu es mon ami. / Vous êtes mon patron.",
+     "l2": "You are my friend. / You are my boss.",
+     "hint": {
+      "fr": "you pour les deux",
+      "en": "you for both"
+     }
+    },
+    {
+     "l1": "Il parle avec moi.",
+     "l2": "He talks with me.",
+     "hint": {
+      "fr": "forme objet après with",
+      "en": "object form after with"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She gave it to I.",
+    "correct": "She gave it to me.",
+    "why": {
+     "fr": "Après une préposition (to, for, with), on doit utiliser la forme objet (me, him, her).",
+     "en": "After a preposition (to, for, with), you must use the object form (me, him, her)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Viens avec nous !'",
+     "en": "Translate: 'Viens avec nous !'"
+    },
+    "solution": "Come with us!",
+    "accepted": []
+   },
+   "tags": [
+    "personal_pronouns",
+    "object_forms",
+    "you"
+   ]
+  },
+  {
+   "id": "gr_a1_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "fr": "mon, ma, mes : my sans accord",
+    "en": "mon, ma, mes: my without agreement"
+   },
+   "summary": {
+    "fr": "Le possessif anglais s'accorde avec le propriétaire, pas l'objet.",
+    "en": "English possessives agree with the owner, not the object."
+   },
+   "explanation": {
+    "fr": "En français, l'adjectif possessif s'accorde avec le nom qu'il accompagne : 'mon frère', 'ma soeur', 'mes amis'. En anglais, le possessif dépend uniquement du propriétaire et reste invariable : 'my brother', 'my sister', 'my friends'. Le genre de l'objet n'a aucune importance. Devant un nom, on utilise 'my', 'your', 'his', 'her'. Sans nom, on utilise 'mine', 'yours'.",
+    "en": "In French, the possessive adjective agrees with the noun it accompanies: 'mon frère', 'ma soeur', 'mes amis'. In English, the possessive depends only on the owner and never changes: 'my brother', 'my sister', 'my friends'. The object's gender does not matter. Before a noun, use 'my', 'your', 'his', 'her'. Without a noun, use 'mine', 'yours'."
+   },
+   "contrast": {
+    "fr": "Français : mon/ma/mes. Anglais : my (toujours) / mine (sans nom).",
+    "en": "French: mon/ma/mes. English: my (always) / mine (without noun)."
+   },
+   "examples": [
+    {
+     "l1": "C'est ma voiture.",
+     "l2": "This is my car.",
+     "hint": {
+      "fr": "my invariable",
+      "en": "my invariable"
+     }
+    },
+    {
+     "l1": "C'est la sienne (à elle).",
+     "l2": "It's hers.",
+     "hint": {
+      "fr": "forme longue sans nom",
+      "en": "long form without noun"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "This is mine car.",
+    "correct": "This is my car.",
+    "why": {
+     "fr": "'Mine' s'utilise uniquement quand le nom n'est pas exprimé. Devant un nom, c'est 'my'.",
+     "en": "'Mine' is only used when the noun is not expressed. Before a noun, use 'my'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'J'aime ta nouvelle maison.'",
+     "en": "Translate: 'J'aime ta nouvelle maison.'"
+    },
+    "solution": "I like your new house.",
+    "accepted": []
+   },
+   "tags": [
+    "possessives",
+    "my_mine",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "fr": "ce, cette, ces : this, that, these, those",
+    "en": "ce, cette, ces: this, that, these, those"
+   },
+   "summary": {
+    "fr": "L'anglais marque la distance et le nombre, pas le genre.",
+    "en": "English marks distance and number, not gender."
+   },
+   "explanation": {
+    "fr": "Le français utilise 'ce', 'cette', 'ces' selon le genre et le nombre du nom. L'anglais n'a pas de genre, mais distingue la proximité et le nombre : 'this' (proche, singulier), 'that' (loin, singulier), 'these' (proche, pluriel), 'those' (loin, pluriel). Ces mots peuvent être suivis d'un nom ou utilisés seuls : 'This is my bag.'.",
+    "en": "French uses 'ce', 'cette', 'ces' according to the noun's gender and number. English has no gender, but distinguishes proximity and number: 'this' (near, singular), 'that' (far, singular), 'these' (near, plural), 'those' (far, plural). These words can be followed by a noun or stand alone: 'This is my bag.'."
+   },
+   "contrast": {
+    "fr": "Français : ce/cette (genre). Anglais : this/that (distance) et these/those (pluriel).",
+    "en": "French: ce/cette (gender). English: this/that (distance) and these/those (plural)."
+   },
+   "examples": [
+    {
+     "l1": "Ce livre est bon. / Cette pomme est bonne.",
+     "l2": "This book is good. / This apple is good.",
+     "hint": {
+      "fr": "this pour tous les genres",
+      "en": "this for all genders"
+     }
+    },
+    {
+     "l1": "Ces chaussures sont chères.",
+     "l2": "These shoes are expensive.",
+     "hint": {
+      "fr": "pluriel proche : these",
+      "en": "near plural: these"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "These book is good.",
+    "correct": "This book is good.",
+    "why": {
+     "fr": "'These' est strictement pluriel. Pour un seul objet proche, on utilise 'this'.",
+     "en": "'These' is strictly plural. For a single near object, use 'this'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Ces voitures sont rapides.'",
+     "en": "Translate: 'Ces voitures sont rapides.'"
+    },
+    "solution": "These cars are fast.",
+    "accepted": [
+     "Those cars are fast."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_nou_001"
+   ],
+   "tags": [
+    "demonstratives",
+    "this_that",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "fr": "L'adjectif : avant le nom, sans accord",
+    "en": "Adjectives: before the noun, no agreement"
+   },
+   "summary": {
+    "fr": "L'adjectif anglais est invariable et précède le nom.",
+    "en": "English adjectives never change and precede the noun."
+   },
+   "explanation": {
+    "fr": "En français, l'adjectif s'accorde en genre et en nombre et se place souvent après le nom : 'une voiture rouge', 'des fleurs blanches'. En anglais, l'adjectif est totalement invariable (pas de 'e' ou de 's') et se place presque toujours avant le nom : 'a red car', 'white flowers'. Il ne s'accorde jamais avec le nom qu'il qualifie.",
+    "en": "In French, the adjective agrees in gender and number and often goes after the noun: 'une voiture rouge', 'des fleurs blanches'. In English, the adjective never changes (no 'e' or 's') and almost always goes before the noun: 'a red car', 'white flowers'. It never agrees with the noun it describes."
+   },
+   "contrast": {
+    "fr": "Français : nom + adjectif accordé (des voitures rouges). Anglais : adjectif invariable + nom (red cars).",
+    "en": "French: noun + agreed adjective (des voitures rouges). English: invariable adjective + noun (red cars)."
+   },
+   "examples": [
+    {
+     "l1": "un grand jardin",
+     "l2": "a big garden",
+     "hint": {
+      "fr": "adjectif avant le nom",
+      "en": "adjective before noun"
+     }
+    },
+    {
+     "l1": "deux belles filles",
+     "l2": "two beautiful girls",
+     "hint": {
+      "fr": "pas de 's' à beautiful",
+      "en": "no 's' on beautiful"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have two blacks cats.",
+    "correct": "I have two black cats.",
+    "why": {
+     "fr": "L'adjectif 'black' ne prend jamais de marque de pluriel, seul le nom prend le '-s'.",
+     "en": "The adjective 'black' never takes a plural marker, only the noun takes the '-s'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'J'aime les petites maisons.'",
+     "en": "Translate: 'J'aime les petites maisons.'"
+    },
+    "solution": "I like small houses.",
+    "accepted": [
+     "I like little houses."
+    ]
+   },
+   "tags": [
+    "adjective_endings",
+    "word_order",
+    "adjectives"
+   ]
+  },
+  {
+   "id": "gr_a1_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "fr": "Le comparatif : -er et more",
+    "en": "Comparatives: -er and more"
+   },
+   "summary": {
+    "fr": "plus... que devient -er/more ... than.",
+    "en": "plus... que becomes -er/more ... than."
+   },
+   "explanation": {
+    "fr": "Pour comparer, les adjectifs courts ajoutent '-er' : 'taller than me'. Les adjectifs longs utilisent 'more' : 'more expensive than'. Le mot de comparaison est toujours 'than' (jamais 'as' ou 'that' dans ce contexte). Le superlatif prend 'the' : 'the tallest', 'the most expensive'. Attention à ne jamais doubler la marque : 'more taller' n'existe pas.",
+    "en": "For comparison, short adjectives add '-er': 'taller than me'. Long adjectives use 'more': 'more expensive than'. The comparison word is always 'than'. The superlative takes 'the': 'the tallest', 'the most expensive'. Never double up the marker: 'more taller' does not exist."
+   },
+   "contrast": {
+    "fr": "Français : plus grand que. Anglais : taller than (court) / more expensive than (long).",
+    "en": "French: plus grand que. English: taller than (short) / more expensive than (long)."
+   },
+   "examples": [
+    {
+     "l1": "Paris est plus grand que Lyon.",
+     "l2": "Paris is bigger than Lyon.",
+     "hint": {
+      "fr": "adjectif court : -er",
+      "en": "short adjective: -er"
+     }
+    },
+    {
+     "l1": "Ce livre est plus intéressant.",
+     "l2": "This book is more interesting.",
+     "hint": {
+      "fr": "adjectif long : more",
+      "en": "long adjective: more"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She is more taller than me.",
+    "correct": "She is taller than me.",
+    "why": {
+     "fr": "On utilise soit '-er', soit 'more', mais jamais les deux en même temps.",
+     "en": "Use either '-er' or 'more', never both at the same time."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Il est le plus jeune de la classe.'",
+     "en": "Translate: 'Il est le plus jeune de la classe.'"
+    },
+    "solution": "He is the youngest in the class.",
+    "accepted": []
+   },
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "than"
+   ]
+  },
+  {
+   "id": "gr_a1_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "fr": "always, often, never : la place de l'adverbe",
+    "en": "always, often, never: adverb placement"
+   },
+   "summary": {
+    "fr": "Les adverbes de fréquence se placent avant le verbe principal.",
+    "en": "Adverbs of frequency go before the main verb."
+   },
+   "explanation": {
+    "fr": "Les adverbes comme 'always' (toujours), 'often' (souvent), 'sometimes' (parfois) et 'never' (jamais) ont une place fixe. Ils se placent avant le verbe principal : 'I always drink coffee'. Mais ils se placent après le verbe 'be' : 'I am always tired'. En français, 'toujours' ou 'souvent' se trouvent souvent après le verbe, ce qui crée un piège pour les francophones.",
+    "en": "Adverbs like 'always', 'often', 'sometimes' and 'never' have a fixed position. They go before the main verb: 'I always drink coffee'. But they go after the verb 'be': 'I am always tired'. In French, 'toujours' or 'souvent' often come after the verb, which creates a trap for French speakers."
+   },
+   "contrast": {
+    "fr": "Français : Je bois toujours. Anglais : I always drink (avant le verbe).",
+    "en": "French: Je bois toujours. English: I always drink (before the verb)."
+   },
+   "examples": [
+    {
+     "l1": "Je voyage souvent.",
+     "l2": "I often travel.",
+     "hint": {
+      "fr": "avant le verbe d'action",
+      "en": "before the action verb"
+     }
+    },
+    {
+     "l1": "Il est toujours en retard.",
+     "l2": "He is always late.",
+     "hint": {
+      "fr": "après le verbe be",
+      "en": "after the verb be"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I drink always coffee.",
+    "correct": "I always drink coffee.",
+    "why": {
+     "fr": "L'adverbe de fréquence doit se trouver entre le sujet et le verbe principal, pas après.",
+     "en": "The frequency adverb must sit between the subject and the main verb, not after it."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Place 'never' : 'She eats meat.'",
+     "en": "Insert 'never': 'She eats meat.'"
+    },
+    "solution": "She never eats meat.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_syn_001"
+   ],
+   "tags": [
+    "adverbs_frequency",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "fr": "in, on, at : le temps et le lieu",
+    "en": "in, on, at: time and place"
+   },
+   "summary": {
+    "fr": "L'anglais sépare les prépositions de temps et de lieu en trois systèmes.",
+    "en": "English splits time and place prepositions into three systems."
+   },
+   "explanation": {
+    "fr": "Le français utilise 'à', 'en', 'dans' de façon très large. L'anglais est précis : 'in' pour les espaces fermés et les longues périodes (in the kitchen, in May, in 2026), 'on' pour les surfaces et les jours précis (on the table, on Monday), 'at' pour les points précis et les heures (at the bus stop, at 8 o'clock). 'À l'école' se dit 'at school', pas 'in school'.",
+    "en": "French uses 'à', 'en', 'dans' very broadly. English is precise: 'in' for enclosed spaces and long periods (in the kitchen, in May, in 2026), 'on' for surfaces and specific days (on the table, on Monday), 'at' for precise points and clock times (at the bus stop, at 8 o'clock). 'À l'école' is 'at school', not 'in school'."
+   },
+   "contrast": {
+    "fr": "Français : à / en / dans. Anglais : in (volume/mois) / on (surface/jour) / at (point/heure).",
+    "en": "French: à / en / dans. English: in (volume/month) / on (surface/day) / at (point/time)."
+   },
+   "examples": [
+    {
+     "l1": "Je suis dans la cuisine.",
+     "l2": "I am in the kitchen.",
+     "hint": {
+      "fr": "espace fermé : in",
+      "en": "enclosed space: in"
+     }
+    },
+    {
+     "l1": "On se voit lundi à 8 heures.",
+     "l2": "See you on Monday at 8 o'clock.",
+     "hint": {
+      "fr": "jour = on, heure = at",
+      "en": "day = on, time = at"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I get up on 7 o'clock.",
+    "correct": "I get up at 7 o'clock.",
+    "why": {
+     "fr": "Les heures précises demandent toujours la préposition 'at', jamais 'on' ou 'in'.",
+     "en": "Precise clock times always take the preposition 'at', never 'on' or 'in'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Complète : 'My birthday is ___ March.'",
+     "en": "Fill in: 'My birthday is ___ March.'"
+    },
+    "solution": "in",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "place",
+    "time"
+   ]
+  },
+  {
+   "id": "gr_a1_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "fr": "La direction : to et home",
+    "en": "Direction: to and home"
+   },
+   "summary": {
+    "fr": "La plupart des destinations prennent 'to', sauf 'home'.",
+    "en": "Most destinations take 'to', except 'home'."
+   },
+   "explanation": {
+    "fr": "Pour exprimer la direction, le français utilise 'à', 'chez', 'en'. L'anglais utilise presque toujours 'to' : 'to Paris', 'to the doctor', 'to school'. La grande exception est le mot 'home' (la maison / chez soi). 'Home' agit comme un adverbe de direction et n'a besoin d'aucune préposition : 'I go home', 'She comes home at five'. On ne dit jamais 'to home'.",
+    "en": "To express direction, French uses 'à', 'chez', 'en'. English almost always uses 'to': 'to Paris', 'to the doctor', 'to school'. The big exception is the word 'home'. 'Home' acts as a direction adverb and needs no preposition: 'I go home', 'She comes home at five'. You never say 'to home'."
+   },
+   "contrast": {
+    "fr": "Français : aller à Paris / rentrer à la maison. Anglais : go to Paris / go home (pas de 'to').",
+    "en": "French: aller à Paris / rentrer à la maison. English: go to Paris / go home (no 'to')."
+   },
+   "examples": [
+    {
+     "l1": "Je vais au marché.",
+     "l2": "I go to the market."
+    },
+    {
+     "l1": "Je rentre à la maison maintenant.",
+     "l2": "I am going home now.",
+     "hint": {
+      "fr": "aucune préposition avant home",
+      "en": "no preposition before home"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I go to home.",
+    "correct": "I go home.",
+    "why": {
+     "fr": "'Home' est une direction en soi, ajouter 'to' est une erreur très fréquente.",
+     "en": "'Home' is a direction in itself, adding 'to' is a very common error."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Elle rentre chez elle à cinq heures.'",
+     "en": "Translate: 'Elle rentre chez elle à cinq heures.'"
+    },
+    "solution": "She comes home at five.",
+    "accepted": [
+     "She goes home at five."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "home"
+   ]
+  },
+  {
+   "id": "gr_a1_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "fr": "since et for vs depuis",
+    "en": "since and for vs depuis"
+   },
+   "summary": {
+    "fr": "L'anglais sépare le point de départ et la durée.",
+    "en": "English separates the starting point and the duration."
+   },
+   "explanation": {
+    "fr": "Le français utilise 'depuis' pour une action qui continue dans le présent : 'J'habite ici depuis 2020' ou 'depuis trois ans'. L'anglais sépare ces deux concepts. On utilise 'since' pour un point précis dans le temps (une date, une année, un jour) : 'since 2020'. On utilise 'for' pour une durée ou une période de temps : 'for three years', 'for two hours'.",
+    "en": "French uses 'depuis' for an ongoing action: 'J'habite ici depuis 2020' or 'depuis trois ans'. English separates these two concepts. Use 'since' for a specific point in time (a date, a year, a day): 'since 2020'. Use 'for' for a duration or period of time: 'for three years', 'for two hours'."
+   },
+   "contrast": {
+    "fr": "Français : depuis (point ou durée). Anglais : since (point précis) / for (durée).",
+    "en": "French: depuis (point or duration). English: since (specific point) / for (duration)."
+   },
+   "examples": [
+    {
+     "l1": "Je travaille ici depuis 2022.",
+     "l2": "I have worked here since 2022.",
+     "hint": {
+      "fr": "point précis : since",
+      "en": "specific point: since"
+     }
+    },
+    {
+     "l1": "J'étudie l'anglais depuis deux ans.",
+     "l2": "I have studied English for two years.",
+     "hint": {
+      "fr": "durée : for",
+      "en": "duration: for"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I live here since three years.",
+    "correct": "I have lived here for three years.",
+    "why": {
+     "fr": "Pour une durée ('trois ans'), on utilise 'for'. 'Since' est réservé aux dates précises.",
+     "en": "For a duration ('three years'), use 'for'. 'Since' is reserved for specific dates."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Complète : 'I have been awake ___ 7 o'clock.'",
+     "en": "Fill in: 'I have been awake ___ 7 o'clock.'"
+    },
+    "solution": "since",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "since_for",
+    "time"
+   ]
+  }
+ ]
+}

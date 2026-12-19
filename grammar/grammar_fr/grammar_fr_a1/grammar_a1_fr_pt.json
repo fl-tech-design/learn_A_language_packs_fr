@@ -1,0 +1,2243 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "fr",
+  "l2": "pt"
+ },
+ "ui_languages": [
+  "fr"
+ ],
+ "l1_variant": "fr-FR",
+ "l2_variant": "pt-PT",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "CIPLE",
+   "DEPLE"
+  ]
+ },
+ "field_docs": {
+  "id": "stable, unique, ne jamais réutiliser. Recommandation : préfixe L2, ex. gr_a1_pt_syn_001",
+  "level": "Niveau CECR, ex. A1",
+  "category": "ID d'une catégorie de categories",
+  "order": "Tri au sein de la catégorie, par pas de 10",
+  "title": "Titre UI, indexé par ui_languages",
+  "summary": "Une phrase pour la vue liste, indexé par ui_languages",
+  "explanation": "Explication détaillée, indexée par ui_languages",
+  "contrast": "Différence clé L1 - L2, indexée par ui_languages",
+  "examples": "Liste de {l1, l2, hint?}; hint indexé par ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct en L2, why indexé par ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optionnel)}",
+  "prerequisites": "optionnel, IDs de blocs à lire avant",
+  "exam_focus": "optionnel, conseil d'examen, indexé par ui_languages",
+  "tags": "mots-clés libres pour filtre/recherche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "fr": "Premiers pas",
+    "pt": "Primeiros passos"
+   },
+   "can_do": {
+    "fr": "Comprendre et former des phrases simples sur soi-même et la vie quotidienne.",
+    "pt": "Compreender e formar frases simples sobre si próprio e o dia a dia."
+   },
+   "exams": [
+    "CIPLE",
+    "DEPLE"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Structure de la phrase et ordre des mots",
+    "pt": "Estrutura da frase e ordem das palavras"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Verbes et temps",
+    "pt": "Verbos e tempos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "ser_and_estar",
+   "order": 3,
+   "scope": "pt",
+   "parent": "verbs_tenses",
+   "title": {
+    "fr": "ser et estar (deux verbes pour 'être')",
+    "pt": "ser e estar (dois verbos para 'être')"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 4,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "fr": "ter et les états",
+    "pt": "ter e os estados"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 5,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "fr": "Verbes modaux",
+    "pt": "Verbos modais"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Questions et négation",
+    "pt": "Perguntas e negação"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 7,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Noms et articles",
+    "pt": "Substantivos e artigos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 8,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "fr": "Déterminants et quantifieurs",
+    "pt": "Determinantes e quantificadores"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Pronoms",
+    "pt": "Pronomes"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Adjectifs, adverbes, comparaison",
+    "pt": "Adjetivos, advérbios, comparação"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 11,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "fr": "Prépositions",
+    "pt": "Preposições"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 12,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "fr": "Conjonctions",
+    "pt": "Conjunções"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_pt_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "fr": "Sujet obligatoire vs sujet optionnel",
+    "pt": "Sujeito obrigatório vs opcional"
+   },
+   "summary": {
+    "fr": "Le français exige toujours un sujet, le portugais l'omet souvent.",
+    "pt": "O francês exige sempre um sujeito, o português muitas vezes omite-o."
+   },
+   "explanation": {
+    "fr": "En français, chaque phrase a besoin d'un sujet explicite : 'Je mange', 'Il pleut'. En portugais, la terminaison du verbe indique souvent déjà la personne, ce qui rend le sujet pronominal optionnel. 'Como uma maçã' est tout à fait correct et naturel pour 'Je mange une pomme'. On utilise 'Eu' seulement pour insister ou éviter une ambiguïté.",
+    "pt": "Em francês, cada frase precisa de um sujeito explícito: 'Je mange', 'Il pleut'. Em português, a terminação do verbo muitas vezes já indica a pessoa, o que torna o pronome pessoal opcional. 'Como uma maçã' é perfeitamente correto e natural para 'Je mange une pomme'. Usa-se 'Eu' apenas para enfatizar ou evitar ambiguidades."
+   },
+   "contrast": {
+    "fr": "Français : sujet toujours présent (je, tu, il). Portugais : sujet souvent omis, sauf pour insister.",
+    "pt": "Francês: sujeito sempre presente (je, tu, il). Português: sujeito frequentemente omitido, exceto para ênfase."
+   },
+   "examples": [
+    {
+     "l1": "Je lis un livre.",
+     "l2": "Leio um livro.",
+     "hint": {
+      "fr": "sujet omis",
+      "pt": "sujeito omitido"
+     }
+    },
+    {
+     "l1": "Nous habitons à Lisbonne.",
+     "l2": "Moramos em Lisboa.",
+     "hint": {
+      "fr": "terminaison -amos suffit",
+      "pt": "terminação -amos basta"
+     }
+    },
+    {
+     "l1": "Moi, je reste ici.",
+     "l2": "Eu fico aqui.",
+     "hint": {
+      "fr": "insistance : Eu",
+      "pt": "ênfase: Eu"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu leio um livro tous les jours.",
+    "correct": "Leio um livro todos os dias.",
+    "why": {
+     "fr": "Utiliser 'Eu' dans chaque phrase semble lourd et peu naturel en portugais.",
+     "pt": "Usar 'Eu' em todas as frases soa pesado e pouco natural em português."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Nous parlons portugais.'",
+     "pt": "Traduz: 'Nous parlons portugais.'"
+    },
+    "solution": "Falamos português.",
+    "accepted": [
+     "Nós falamos português."
+    ]
+   },
+   "tags": [
+    "word_order",
+    "subject_omission",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "fr": "il y a vs há : l'existence",
+    "pt": "il y a vs há: a existência"
+   },
+   "summary": {
+    "fr": "Le français utilise 'il y a', le portugais utilise 'há' (verbe haver).",
+    "pt": "O francês usa 'il y a', o português usa 'há' (verbo haver)."
+   },
+   "explanation": {
+    "fr": "Pour exprimer l'existence ou la présence de quelque chose, le français dit 'il y a'. Le portugais utilise la forme impersonnelle du verbe 'haver' : 'há'. Attention, 'há' s'écrit avec un accent et reste invariable, peu importe ce qui suit. À l'oral familier, les Brésiliens utilisent souvent 'tem', mais au Portugal et à l'écrit, 'há' est la norme absolue.",
+    "pt": "Para expressar a existência ou presença de algo, o francês diz 'il y a'. O português usa a forma impessoal do verbo 'haver': 'há'. Atenção, 'há' escreve-se com acento e mantém-se invariável, independentemente do que se segue. Na oralidade informal, os brasileiros usam frequentemente 'tem', mas em Portugal e na escrita, 'há' é a norma absoluta."
+   },
+   "contrast": {
+    "fr": "Français : 'il y a' + nom. Portugais : 'há' + nom (invariable).",
+    "pt": "Francês: 'il y a' + nome. Português: 'há' + nome (invariável)."
+   },
+   "examples": [
+    {
+     "l1": "Il y a un parc ici.",
+     "l2": "Há um parque aqui."
+    },
+    {
+     "l1": "Il y a beaucoup de gens.",
+     "l2": "Há muitas pessoas.",
+     "hint": {
+      "fr": "há reste invariable",
+      "pt": "há mantém-se invariável"
+     }
+    },
+    {
+     "l1": "Y a-t-il un problème ?",
+     "l2": "Há algum problema?",
+     "hint": {
+      "fr": "question avec há",
+      "pt": "pergunta com há"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "São dois carros.",
+    "correct": "Há dois carros.",
+    "why": {
+     "fr": "Ne confonds pas le verbe 'être' (são) avec l'existence (há).",
+     "pt": "Não confundas o verbo 'ser' (são) com a existência (há)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Il y a un chat.'",
+     "pt": "Traduz: 'Il y a un chat.'"
+    },
+    "solution": "Há um gato.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_pt_syn_001"
+   ],
+   "tags": [
+    "existential",
+    "haver",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "fr": "Impératif : formes et négation",
+    "pt": "Imperativo: formas e negação"
+   },
+   "summary": {
+    "fr": "L'impératif portugais change selon 'tu' ou 'você'.",
+    "pt": "O imperativo português muda conforme 'tu' ou 'você'."
+   },
+   "explanation": {
+    "fr": "En français, l'impératif est simple : 'Mange !' ou 'Ne mange pas !'. En portugais, il faut choisir entre le tutoiement ('tu') et le vouvoiement ('você'). Pour 'tu', on prend la 3e personne du présent : 'Come !' (Mange). La négation utilise le subjonctif : 'Não comas !'. Pour 'você', c'est 'Coma !' et 'Não coma !'.",
+    "pt": "Em francês, o imperativo é simples: 'Mange !' ou 'Ne mange pas !'. Em português, é preciso escolher entre o tratamento por 'tu' e por 'você'. Para 'tu', usa-se a 3.ª pessoa do presente: 'Come !' (Mange). A negação usa o conjuntivo: 'Não comas !'. Para 'você', é 'Coma !' e 'Não coma !'."
+   },
+   "contrast": {
+    "fr": "Français : une forme pour 'tu' (mange / ne mange pas). Portugais : 'tu' (come / não comas) vs 'você' (coma / não coma).",
+    "pt": "Francês: uma forma para 'tu' (mange / ne mange pas). Português: 'tu' (come / não comas) vs 'você' (coma / não coma)."
+   },
+   "examples": [
+    {
+     "l1": "Parle !",
+     "l2": "Fala !",
+     "hint": {
+      "fr": "tu",
+      "pt": "tu"
+     }
+    },
+    {
+     "l1": "Ne parle pas !",
+     "l2": "Não fales !",
+     "hint": {
+      "fr": "négation avec tu",
+      "pt": "negação com tu"
+     }
+    },
+    {
+     "l1": "Entrez, monsieur.",
+     "l2": "Entre, senhor.",
+     "hint": {
+      "fr": "você",
+      "pt": "você"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Não fala !",
+    "correct": "Não fales !",
+    "why": {
+     "fr": "La négation avec 'tu' exige le subjonctif (-es), pas l'indicatif.",
+     "pt": "A negação com 'tu' exige o conjuntivo (-es), não o indicativo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis (tu) : 'Ne mange pas !'",
+     "pt": "Traduz (tu): 'Ne mange pas !'"
+    },
+    "solution": "Não comas !",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_pt_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "tu_vs_voce",
+    "subjunctive"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "fr": "e, mas, ou, porque : lier les phrases",
+    "pt": "e, mas, ou, porque: ligar frases"
+   },
+   "summary": {
+    "fr": "Les conjonctions de base gardent l'ordre normal des mots.",
+    "pt": "As conjunções básicas mantêm a ordem normal das palavras."
+   },
+   "explanation": {
+    "fr": "Les mots de liaison 'e' (et), 'mas' (mais), 'ou' (ou) et 'porque' (parce que) fonctionnent comme en français. Ils relient des mots ou des phrases sans changer l'ordre sujet-verbe-objet. Attention à l'accent sur 'porque' dans les réponses ('C'est parce que...' -> 'É porque...').",
+    "pt": "As palavras de ligação 'e' (et), 'mas' (mais), 'ou' (ou) e 'porque' (parce que) funcionam como em francês. Ligam palavras ou frases sem alterar a ordem sujeito-verbo-objeto. Atenção ao acento em 'porque' nas respostas ('É porque...')."
+   },
+   "contrast": {
+    "fr": "Français : et, mais, ou, parce que. Portugais : e, mas, ou, porque (même ordre).",
+    "pt": "Francês: et, mais, ou, parce que. Português: e, mas, ou, porque (mesma ordem)."
+   },
+   "examples": [
+    {
+     "l1": "Je suis fatigué mais heureux.",
+     "l2": "Estou cansado mas feliz."
+    },
+    {
+     "l1": "Je reste parce qu'il pleut.",
+     "l2": "Fico porque está a chover.",
+     "hint": {
+      "fr": "pas de virgule obligatoire",
+      "pt": "sem vírgula obrigatória"
+     }
+    },
+    {
+     "l1": "Tu veux du thé ou du café ?",
+     "l2": "Queres chá ou café?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu fico, por que chove.",
+    "correct": "Fico porque chove.",
+    "why": {
+     "fr": "Pour la cause, on écrit 'porque' en un seul mot, sans espace.",
+     "pt": "Para a causa, escreve-se 'porque' numa só palavra, sem espaço."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Je lis parce que j'aime.'",
+     "pt": "Traduz: 'Je lis parce que j'aime.'"
+    },
+    "solution": "Leio porque gosto.",
+    "accepted": [
+     "Eu leio porque gosto."
+    ]
+   },
+   "tags": [
+    "conjunctions",
+    "porque",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_con_002",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 20,
+   "title": {
+    "fr": "quand et si : les subordonnées",
+    "pt": "quando e se: as subordinadas"
+   },
+   "summary": {
+    "fr": "quand = quando, si = se. L'ordre des mots ne change pas.",
+    "pt": "quand = quando, si = se. A ordem das palavras não muda."
+   },
+   "explanation": {
+    "fr": "Pour 'quand', le portugais utilise 'quando'. Pour 'si' (condition), il utilise 'se'. Contrairement à certaines langues, ces conjonctions ne rejettent pas le verbe à la fin de la phrase. L'ordre reste sujet + verbe. Note que 'si' en portugais ne prend jamais d'accent, contrairement au 'sí' affirmatif.",
+    "pt": "Para 'quand', o português usa 'quando'. Para 'si' (condição), usa 'se'. Ao contrário de algumas línguas, estas conjunções não atiram o verbo para o fim da frase. A ordem mantém-se sujeito + verbo. Note-se que 'se' em português nunca leva acento, ao contrário do 'sim' afirmativo."
+   },
+   "contrast": {
+    "fr": "Français : quand / si. Portugais : quando / se (ordre SVO maintenu).",
+    "pt": "Francês: quand / si. Português: quando / se (ordem SVO mantida)."
+   },
+   "examples": [
+    {
+     "l1": "Quand je suis à la maison...",
+     "l2": "Quando estou em casa..."
+    },
+    {
+     "l1": "Si tu veux, je viens.",
+     "l2": "Se quiseres, eu venho.",
+     "hint": {
+      "fr": "subjonctif souvent utilisé",
+      "pt": "conjuntivo frequentemente usado"
+     }
+    },
+    {
+     "l1": "Je ne sais pas si c'est vrai.",
+     "l2": "Não sei se é verdade."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Se tu viendras, je suis content.",
+    "correct": "Se vieres, fico contente.",
+    "why": {
+     "fr": "Après 'se' conditionnel, le portugais utilise le futur du subjonctif, pas le futur simple.",
+     "pt": "Depois de 'se' condicional, o português usa o futuro do conjuntivo, não o futuro simples."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Quand il fait beau, je sors.'",
+     "pt": "Traduz: 'Quand il fait beau, je sors.'"
+    },
+    "solution": "Quando está bom tempo, saio.",
+    "accepted": [
+     "Quando faz bom tempo, eu saio."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_con_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "quando",
+    "se",
+    "subordinate"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "fr": "Présent : -ar, -er, -ir",
+    "pt": "Presente: -ar, -er, -ir"
+   },
+   "summary": {
+    "fr": "Trois groupes de verbes avec des terminaisons régulières.",
+    "pt": "Três grupos de verbos com terminações regulares."
+   },
+   "explanation": {
+    "fr": "Le présent portugais se divise en trois conjugaisons : -ar (falar), -er (comer), -ir (partir). Les terminaisons sont régulières pour 'eu', 'tu', 'nós' et 'eles/elas'. La 3e personne du singulier (ele/ela) finit souvent par -a, -e ou -e. Le français utilise beaucoup de formes irrégulières, le portugais est très prévisible au présent.",
+    "pt": "O presente português divide-se em três conjugações: -ar (falar), -er (comer), -ir (partir). As terminações são regulares para 'eu', 'tu', 'nós' e 'eles/elas'. A 3.ª pessoa do singular (ele/ela) termina frequentemente em -a, -e ou -e. O francês usa muitas formas irregulares, o português é muito previsível no presente."
+   },
+   "contrast": {
+    "fr": "Français : beaucoup d'irréguliers. Portugais : trois modèles clairs (-ar, -er, -ir).",
+    "pt": "Francês: muitos irregulares. Português: três modelos claros (-ar, -er, -ir)."
+   },
+   "examples": [
+    {
+     "l1": "Je parle portugais.",
+     "l2": "Falo português.",
+     "hint": {
+      "fr": "falar (eu)",
+      "pt": "falar (eu)"
+     }
+    },
+    {
+     "l1": "Nous mangeons du poisson.",
+     "l2": "Comemos peixe.",
+     "hint": {
+      "fr": "comer (nós)",
+      "pt": "comer (nós)"
+     }
+    },
+    {
+     "l1": "Ils partent demain.",
+     "l2": "Partem amanhã.",
+     "hint": {
+      "fr": "partir (eles)",
+      "pt": "partir (eles)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu falo, tu falles.",
+    "correct": "Eu falo, tu falas.",
+    "why": {
+     "fr": "La terminaison 'tu' pour -ar est '-as', pas '-es' comme en français.",
+     "pt": "A terminação 'tu' para -ar é '-as', não '-es' como em francês."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Conjugue 'beber' (boire) avec 'tu'.",
+     "pt": "Conjuga 'beber' (boire) com 'tu'."
+    },
+    "solution": "Bebes",
+    "accepted": [
+     "Tu bebes"
+    ]
+   },
+   "tags": [
+    "present",
+    "regular_verbs",
+    "conjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "fr": "Passé simple (Pretérito Perfeito)",
+    "pt": "Passado simples (Pretérito Perfeito)"
+   },
+   "summary": {
+    "fr": "Une seule forme pour les actions terminées, contrairement au passé composé.",
+    "pt": "Uma só forma para ações terminadas, ao contrário do passé composé."
+   },
+   "explanation": {
+    "fr": "Pour parler d'une action terminée dans le passé, le français utilise le passé composé ('J'ai mangé'). Le portugais utilise le 'Pretérito Perfeito', qui est une forme simple en un seul mot : 'Comi' (Je mangeai/j'ai mangé). Il n'y a pas d'auxiliaire 'avoir' ou 'être' à conjuguer. Les terminaisons sont -ei/-aste/-ou/-ámos/-aram pour -ar.",
+    "pt": "Para falar de uma ação terminada no passado, o francês usa o passé composé ('J'ai mangé'). O português usa o 'Pretérito Perfeito', que é uma forma simples numa só palavra: 'Comi' (Je mangeai/j'ai mangé). Não há auxiliar 'avoir' ou 'être' para conjugar. As terminações são -ei/-aste/-ou/-ámos/-aram para -ar."
+   },
+   "contrast": {
+    "fr": "Français : passé composé (ai mangé). Portugais : pretérito perfeito (comi).",
+    "pt": "Francês: passé composé (ai mangé). Português: pretérito perfeito (comi)."
+   },
+   "examples": [
+    {
+     "l1": "J'ai parlé avec lui.",
+     "l2": "Falei com ele."
+    },
+    {
+     "l1": "Nous avons acheté une maison.",
+     "l2": "Comprámos uma casa.",
+     "hint": {
+      "fr": "accent sur l'avant-dernière syllabe",
+      "pt": "acento na penúltima sílaba"
+     }
+    },
+    {
+     "l1": "Ils sont partis.",
+     "l2": "Partiram."
+    }
+   ],
+   "pitfall": {
+    "wrong": "J'ai acheté -> Eu ai comprado.",
+    "correct": "Eu comprei.",
+    "why": {
+     "fr": "N'utilise pas l'auxiliaire 'avoir'. Le passé est un seul mot.",
+     "pt": "Não uses o auxiliar 'avoir'. O passado é uma só palavra."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'J'ai mangé une pomme.'",
+     "pt": "Traduz: 'J'ai mangé une pomme.'"
+    },
+    "solution": "Comi uma maçã.",
+    "accepted": [
+     "Eu comi uma maçã."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_vrb_001"
+   ],
+   "tags": [
+    "past",
+    "preterite",
+    "completed_action"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "fr": "Futur proche : ir + infinitif",
+    "pt": "Futuro próximo: ir + infinitivo"
+   },
+   "summary": {
+    "fr": "Le futur immédiat se forme avec le verbe 'ir' + l'infinitif.",
+    "pt": "O futuro imediato forma-se com o verbo 'ir' + o infinitivo."
+   },
+   "explanation": {
+    "fr": "Comme en français ('je vais manger'), le portugais utilise le verbe 'ir' (aller) au présent suivi de l'infinitif pour exprimer le futur proche. 'Eu vou comer'. C'est la forme la plus courante à l'oral pour parler de l'avenir. Le futur simple ('comerei') existe mais s'utilise surtout à l'écrit.",
+    "pt": "Como em francês ('je vais manger'), o português usa o verbo 'ir' (aller) no presente seguido do infinitivo para exprimir o futuro próximo. 'Eu vou comer'. É a forma mais corrente na oralidade para falar do futuro. O futuro simples ('comerei') existe, mas usa-se sobretudo na escrita."
+   },
+   "contrast": {
+    "fr": "Français : aller + infinitif. Portugais : ir + infinitif.",
+    "pt": "Francês: aller + infinitif. Português: ir + infinitivo."
+   },
+   "examples": [
+    {
+     "l1": "Je vais voyager demain.",
+     "l2": "Vou viajar amanhã."
+    },
+    {
+     "l1": "Nous allons étudier.",
+     "l2": "Vamos estudar.",
+     "hint": {
+      "fr": "nous allons = vamos",
+      "pt": "nous allons = vamos"
+     }
+    },
+    {
+     "l1": "Tu vas comprendre.",
+     "l2": "Vais compreender."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Vou a comer.",
+    "correct": "Vou comer.",
+    "why": {
+     "fr": "Il n'y a pas de préposition 'a' entre 'ir' et l'infinitif en portugais.",
+     "pt": "Não há preposição 'a' entre 'ir' e o infinitivo em português."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Elle va dormir.'",
+     "pt": "Traduz: 'Elle va dormir.'"
+    },
+    "solution": "Vai dormir.",
+    "accepted": [
+     "Ela vai dormir."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_vrb_001"
+   ],
+   "tags": [
+    "future",
+    "ir",
+    "infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "fr": "Action en cours : estar a + infinitif",
+    "pt": "Ação em curso: estar a + infinitivo"
+   },
+   "summary": {
+    "fr": "Pour 'être en train de', le Portugal utilise 'estar a' + infinitif.",
+    "pt": "Para 'être en train de', Portugal usa 'estar a' + infinitivo."
+   },
+   "explanation": {
+    "fr": "Le français dit 'être en train de + verbe'. Au Portugal, on utilise 'estar a + infinitif' : 'Estou a ler' (Je suis en train de lire). Au Brésil, on utilise le gérondif : 'Estou lendo'. Les deux sont corrects, mais 'estar a' est la norme en pt-PT. Le verbe 'estar' se conjugue normalement.",
+    "pt": "O francês diz 'être en train de + verbe'. Em Portugal, usa-se 'estar a + infinitivo': 'Estou a ler' (Je suis en train de lire). No Brasil, usa-se o gerúndio: 'Estou lendo'. Ambos estão corretos, mas 'estar a' é a norma no pt-PT. O verbo 'estar' conjuga-se normalmente."
+   },
+   "contrast": {
+    "fr": "Français : en train de + inf. Portugais (pt-PT) : estar a + inf.",
+    "pt": "Francês: en train de + inf. Português (pt-PT): estar a + inf."
+   },
+   "examples": [
+    {
+     "l1": "Je suis en train de manger.",
+     "l2": "Estou a comer."
+    },
+    {
+     "l1": "Que fais-tu ?",
+     "l2": "Que estás a fazer?",
+     "hint": {
+      "fr": "question au présent",
+      "pt": "pergunta no presente"
+     }
+    },
+    {
+     "l1": "Ils sont en train de dormir.",
+     "l2": "Estão a dormir."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Estou de comer.",
+    "correct": "Estou a comer.",
+    "why": {
+     "fr": "La préposition est 'a', jamais 'de' comme dans 'en train de'.",
+     "pt": "A preposição é 'a', nunca 'de' como em 'en train de'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Nous sommes en train de parler.'",
+     "pt": "Traduz: 'Nous sommes en train de parler.'"
+    },
+    "solution": "Estamos a falar.",
+    "accepted": [
+     "Nós estamos a falar."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_vrb_001"
+   ],
+   "tags": [
+    "progressive",
+    "estar_a",
+    "gerund"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_ser_estar_001",
+   "level": "A1",
+   "category": "ser_and_estar",
+   "order": 10,
+   "title": {
+    "fr": "Ser : identité, origine, permanent",
+    "pt": "Ser: identidade, origem, permanente"
+   },
+   "summary": {
+    "fr": "'Ser' décrit ce qui est fondamental et ne change pas.",
+    "pt": "'Ser' descreve o que é fundamental e não muda."
+   },
+   "explanation": {
+    "fr": "Le portugais a deux verbes pour 'être'. 'Ser' s'utilise pour les caractéristiques permanentes : la nationalité, la profession, l'heure, l'identité et la matière. 'Je suis suisse' se dit 'Eu sou suíço', car c'est une partie de ton identité qui ne change pas facilement.",
+    "pt": "O português tem dois verbos para 'être'. 'Ser' usa-se para características permanentes: nacionalidade, profissão, horas, identidade e material. 'Je suis suisse' diz-se 'Eu sou suíço', pois é uma parte da tua identidade que não muda facilmente."
+   },
+   "contrast": {
+    "fr": "Français : être (tout usage). Portugais : ser (permanent, identité).",
+    "pt": "Francês: être (tout usage). Português: ser (permanente, identidade)."
+   },
+   "examples": [
+    {
+     "l1": "Je suis français.",
+     "l2": "Sou francês.",
+     "hint": {
+      "fr": "nationalité",
+      "pt": "nacionalidade"
+     }
+    },
+    {
+     "l1": "C'est une table.",
+     "l2": "É uma mesa.",
+     "hint": {
+      "fr": "nature de l'objet",
+      "pt": "natureza do objeto"
+     }
+    },
+    {
+     "l1": "Il est professeur.",
+     "l2": "Ele é professor."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Estou suíço.",
+    "correct": "Sou suíço.",
+    "why": {
+     "fr": "La nationalité est une caractéristique permanente, il faut utiliser 'ser'.",
+     "pt": "A nacionalidade é uma característica permanente, é preciso usar 'ser'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Je suis étudiant.'",
+     "pt": "Traduz: 'Je suis étudiant.'"
+    },
+    "solution": "Sou estudante.",
+    "accepted": [
+     "Eu sou estudante."
+    ]
+   },
+   "tags": [
+    "ser",
+    "permanent",
+    "identity"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_ser_estar_002",
+   "level": "A1",
+   "category": "ser_and_estar",
+   "order": 20,
+   "title": {
+    "fr": "Estar : état, lieu, temporaire",
+    "pt": "Estar: estado, lugar, temporário"
+   },
+   "summary": {
+    "fr": "'Estar' décrit les états passagers et la localisation.",
+    "pt": "'Estar' descreve estados passageiros e a localização."
+   },
+   "explanation": {
+    "fr": "'Estar' s'utilise pour les états temporaires (émotions, santé, météo) et pour la localisation géographique. 'Je suis fatigué' est 'Estou cansado', car la fatigue passera. 'Je suis à la maison' est 'Estou em casa', car c'est ta position actuelle, pas ton essence.",
+    "pt": "'Estar' usa-se para estados temporários (emoções, saúde, meteorologia) e para a localização geográfica. 'Je suis fatigué' é 'Estou cansado', pois o cansaço vai passar. 'Je suis à la maison' é 'Estou em casa', pois é a tua posição atual, não a tua essência."
+   },
+   "contrast": {
+    "fr": "Français : être (tout usage). Portugais : estar (tempora ire, localisation).",
+    "pt": "Francês: être (tout usage). Português: estar (tempora ire, localização)."
+   },
+   "examples": [
+    {
+     "l1": "Je suis malade.",
+     "l2": "Estou doente.",
+     "hint": {
+      "fr": "état de santé",
+      "pt": "estado de saúde"
+     }
+    },
+    {
+     "l1": "Le livre est sur la table.",
+     "l2": "O livro está na mesa.",
+     "hint": {
+      "fr": "localisation",
+      "pt": "localização"
+     }
+    },
+    {
+     "l1": "Il fait froid.",
+     "l2": "Está frio.",
+     "hint": {
+      "fr": "météo",
+      "pt": "meteorologia"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "O livro é na mesa.",
+    "correct": "O livro está na mesa.",
+    "why": {
+     "fr": "La position d'un objet est temporaire, on utilise toujours 'estar'.",
+     "pt": "A posição de um objeto é temporária, usa-se sempre 'estar'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Elle est contente.'",
+     "pt": "Traduz: 'Elle est contente.'"
+    },
+    "solution": "Ela está contente.",
+    "accepted": [
+     "Está contente."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_ser_estar_001"
+   ],
+   "tags": [
+    "estar",
+    "temporary",
+    "location"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "fr": "Ter : la possession",
+    "pt": "Ter: a posse"
+   },
+   "summary": {
+    "fr": "Le verbe 'ter' remplace 'avoir' pour la possession.",
+    "pt": "O verbo 'ter' substitui 'avoir' para a posse."
+   },
+   "explanation": {
+    "fr": "Pour exprimer la possession, le portugais utilise le verbe 'ter' (avoir). Il se conjugue : tenho, tens, tem, temos, têm. Contrairement au français, le 'h' est muet et la prononciation change selon la personne. 'Ter' s'utilise aussi pour l'âge : 'J'ai 20 ans' se dit 'Tenho 20 ans'.",
+    "pt": "Para exprimir a posse, o português usa o verbo 'ter' (avoir). Conjuga-se: tenho, tens, tem, temos, têm. Ao contrário do francês, o 'h' é mudo e a pronúncia muda conforme a pessoa. 'Ter' também se usa para a idade: 'J'ai 20 ans' diz-se 'Tenho 20 ans'."
+   },
+   "contrast": {
+    "fr": "Français : avoir. Portugais : ter.",
+    "pt": "Francês: avoir. Português: ter."
+   },
+   "examples": [
+    {
+     "l1": "J'ai une voiture.",
+     "l2": "Tenho um carro."
+    },
+    {
+     "l1": "Nous avons deux chiens.",
+     "l2": "Temos dois cães.",
+     "hint": {
+      "fr": "pluriel irrégulier",
+      "pt": "plural irregular"
+     }
+    },
+    {
+     "l1": "Quel âge as-tu ?",
+     "l2": "Que idade tens?",
+     "hint": {
+      "fr": "l'âge utilise ter",
+      "pt": "a idade usa ter"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu ai un chien.",
+    "correct": "Tenho um cão.",
+    "why": {
+     "fr": "Ne mélange pas le français 'ai' avec le portugais. Le verbe est 'ter'.",
+     "pt": "Não mistures o francês 'ai' com o português. O verbo é 'ter'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Ils ont une grande maison.'",
+     "pt": "Traduz: 'Ils ont une grande maison.'"
+    },
+    "solution": "Têm uma casa grande.",
+    "accepted": [
+     "Eles têm uma casa grande."
+    ]
+   },
+   "tags": [
+    "ter",
+    "possession",
+    "age"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "fr": "États physiques : estar com",
+    "pt": "Estados físicos: estar com"
+   },
+   "summary": {
+    "fr": "La faim, la soif, le froid s'expriment avec 'estar com'.",
+    "pt": "A fome, a sede, o frio exprimem-se com 'estar com'."
+   },
+   "explanation": {
+    "fr": "En français, on dit 'J'ai faim' (avoir). En portugais, on utilise souvent 'estar com' + le nom de la sensation : 'Estou com fome' (Je suis avec faim), 'Estou com frio' (J'ai froid), 'Estou com sono' (J'ai sommeil). C'est la façon la plus naturelle d'exprimer un état physique passager au Portugal.",
+    "pt": "Em francês, diz-se 'J'ai faim' (avoir). Em português, usa-se frequentemente 'estar com' + o nome da sensação: 'Estou com fome' (Je suis avec faim), 'Estou com frio' (J'ai froid), 'Estou com sono' (J'ai sommeil). É a forma mais natural de exprimir um estado físico passageiro em Portugal."
+   },
+   "contrast": {
+    "fr": "Français : avoir faim. Portugais : estar com fome.",
+    "pt": "Francês: avoir faim. Português: estar com fome."
+   },
+   "examples": [
+    {
+     "l1": "J'ai très soif.",
+     "l2": "Estou com muita sede."
+    },
+    {
+     "l1": "Tu as sommeil ?",
+     "l2": "Estás com sono?",
+     "hint": {
+      "fr": "question",
+      "pt": "pergunta"
+     }
+    },
+    {
+     "l1": "Il a peur.",
+     "l2": "Ele está com medo."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tenho fome.",
+    "correct": "Estou com fome.",
+    "why": {
+     "fr": "'Ter fome' se comprend, mais 'estar com fome' est l'expression standard pour l'état actuel.",
+     "pt": "'Ter fome' compreende-se, mas 'estar com fome' é a expressão padrão para o estado atual."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'J'ai froid.'",
+     "pt": "Traduz: 'J'ai froid.'"
+    },
+    "solution": "Estou com frio.",
+    "accepted": [
+     "Eu estou com frio."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_ser_estar_002",
+    "gr_a1_pt_bhv_001"
+   ],
+   "tags": [
+    "estar_com",
+    "states",
+    "sensations"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "fr": "Poder et Querer : pouvoir et vouloir",
+    "pt": "Poder e Querer: pouvoir e vouloir"
+   },
+   "summary": {
+    "fr": "Les modaux de base suivis directement de l'infinitif.",
+    "pt": "Os modais básicos seguidos diretamente do infinitivo."
+   },
+   "explanation": {
+    "fr": "Pour exprimer la capacité ou la permission, on utilise 'poder' (pouvoir). Pour le désir, on utilise 'querer' (vouloir). Comme en français, ces verbes modaux sont suivis directement de l'infinitif, sans préposition : 'Posso entrar' (Je peux entrer), 'Quero comer' (Je veux manger).",
+    "pt": "Para exprimir a capacidade ou a permissão, usa-se 'poder' (pouvoir). Para o desejo, usa-se 'querer' (vouloir). Como em francês, estes verbos modais são seguidos diretamente do infinitivo, sem preposição: 'Posso entrar' (Je peux entrer), 'Quero comer' (Je veux manger)."
+   },
+   "contrast": {
+    "fr": "Français : pouvoir / vouloir + inf. Portugais : poder / querer + inf.",
+    "pt": "Francês: pouvoir / vouloir + inf. Português: poder / querer + inf."
+   },
+   "examples": [
+    {
+     "l1": "Je peux t'aider ?",
+     "l2": "Posso ajudar-te?"
+    },
+    {
+     "l1": "Je veux un café.",
+     "l2": "Quero um café."
+    },
+    {
+     "l1": "Ils ne peuvent pas venir.",
+     "l2": "Não podem vir.",
+     "hint": {
+      "fr": "négation avant le modal",
+      "pt": "negação antes do modal"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Quero de ir.",
+    "correct": "Quero ir.",
+    "why": {
+     "fr": "Pas de préposition 'de' ou 'à' après 'querer' ou 'poder'.",
+     "pt": "Sem preposição 'de' ou 'à' depois de 'querer' ou 'poder'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Nous voulons dormir.'",
+     "pt": "Traduz: 'Nous voulons dormir.'"
+    },
+    "solution": "Queremos dormir.",
+    "accepted": [
+     "Nós queremos dormir."
+    ]
+   },
+   "tags": [
+    "modals",
+    "poder",
+    "querer"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "fr": "Ter de : l'obligation (devoir)",
+    "pt": "Ter de: a obrigação (devoir)"
+   },
+   "summary": {
+    "fr": "Pour 'devoir' faire quelque chose, on utilise 'ter de'.",
+    "pt": "Para 'devoir' fazer algo, usa-se 'ter de'."
+   },
+   "explanation": {
+    "fr": "Le français utilise 'devoir' pour l'obligation ('Je dois partir'). Le portugais utilise principalement la structure 'ter de' + infinitif : 'Tenho de partir'. Le verbe 'dever' existe, mais il est plus formel et exprime souvent une probabilité. Au quotidien, 'ter de' est le choix naturel pour l'obligation.",
+    "pt": "O francês usa 'devoir' para a obrigação ('Je dois partir'). O português usa principalmente a estrutura 'ter de' + infinitivo: 'Tenho de partir'. O verbo 'dever' existe, mas é mais formal e exprime muitas vezes uma probabilidade. No dia a dia, 'ter de' é a escolha natural para a obrigação."
+   },
+   "contrast": {
+    "fr": "Français : devoir + inf. Portugais : ter de + inf.",
+    "pt": "Francês: devoir + inf. Português: ter de + inf."
+   },
+   "examples": [
+    {
+     "l1": "Je dois travailler.",
+     "l2": "Tenho de trabalhar."
+    },
+    {
+     "l1": "Tu dois étudier.",
+     "l2": "Tens de estudar."
+    },
+    {
+     "l1": "Nous devons y aller.",
+     "l2": "Temos de ir.",
+     "hint": {
+      "fr": "ter de + ir",
+      "pt": "ter de + ir"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu devo de ir.",
+    "correct": "Tenho de ir.",
+    "why": {
+     "fr": "Évite 'dever de'. Utilise 'ter de' pour l'obligation personnelle.",
+     "pt": "Evita 'dever de'. Usa 'ter de' para a obrigação pessoal."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Vous devez manger.' (tu)",
+     "pt": "Traduz: 'Vous devez manger.' (tu)"
+    },
+    "solution": "Tens de comer.",
+    "accepted": [
+     "Tu tens de comer."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_bhv_001"
+   ],
+   "tags": [
+    "modals",
+    "ter_de",
+    "obligation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "fr": "Questions : intonation et mots en 'qu'",
+    "pt": "Perguntas: entoação e palavras com 'qu'"
+   },
+   "summary": {
+    "fr": "Les questions utilisent l'intonation ou des mots comme onde, quando, como.",
+    "pt": "As perguntas usam a entoação ou palavras como onde, quando, como."
+   },
+   "explanation": {
+    "fr": "Pour les questions oui/non, le portugais change simplement l'intonation à l'oral : 'Tu parles portugais ?' -> 'Falas português ?'. Pour les questions ouvertes, on utilise 'Onde' (où), 'Quando' (quand), 'Como' (comment), 'Porquê' (pourquoi) ou 'Que/O que' (que/quoi). L'ordre des mots reste généralement sujet-verbe.",
+    "pt": "Para as perguntas sim/não, o português muda simplesmente a entoação na oralidade: 'Tu parles portugais ?' -> 'Falas português ?'. Para as perguntas abertas, usa-se 'Onde' (où), 'Quando' (quand), 'Como' (comment), 'Porquê' (pourquoi) ou 'Que/O que' (que/quoi). A ordem das palavras mantém-se geralmente sujeito-verbo."
+   },
+   "contrast": {
+    "fr": "Français : est-ce que / inversion. Portugais : intonation + mots en qu-.",
+    "pt": "Francês: est-ce que / inversion. Português: entoação + palavras com qu-."
+   },
+   "examples": [
+    {
+     "l1": "Où habites-tu ?",
+     "l2": "Onde moras?"
+    },
+    {
+     "l1": "Qu'est-ce que tu manges ?",
+     "l2": "O que comes?",
+     "hint": {
+      "fr": "o que pour 'quoi'",
+      "pt": "o que para 'quoi'"
+     }
+    },
+    {
+     "l1": "Comment ça va ?",
+     "l2": "Como estás?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Où que tu vas ?",
+    "correct": "Onde vais?",
+    "why": {
+     "fr": "Ne traduis pas 'où est-ce que'. Utilise simplement 'Onde'.",
+     "pt": "Não traduzas 'où est-ce que'. Usa simplesmente 'Onde'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Pourquoi tu pleures ?'",
+     "pt": "Traduz: 'Pourquoi tu pleures ?'"
+    },
+    "solution": "Porque é que choras?",
+    "accepted": [
+     "Por que choras?",
+     "Porquê choras?"
+    ]
+   },
+   "tags": [
+    "questions",
+    "wh_words",
+    "intonation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "fr": "Négation : não et la double négation",
+    "pt": "Negação: não e a dupla negação"
+   },
+   "summary": {
+    "fr": "Le portugais utilise 'não' avant le verbe et souvent une double négation.",
+    "pt": "O português usa 'não' antes do verbo e muitas vezes uma dupla negação."
+   },
+   "explanation": {
+    "fr": "La négation de base est 'não', placée juste avant le verbe : 'Eu não como' (Je ne mange pas). Contrairement au français qui utilise 'ne... pas', le portugais n'a qu'un seul mot. Cependant, si un mot négatif comme 'nada' (rien) ou 'ninguém' (personne) suit le verbe, le 'não' reste obligatoire avant le verbe. C'est la double négation : 'Não vejo nada' (Je ne vois rien).",
+    "pt": "A negação básica é 'não', colocada logo antes do verbo: 'Eu não como' (Je ne mange pas). Ao contrário do francês que usa 'ne... pas', o português tem apenas uma palavra. No entanto, se uma palavra negativa como 'nada' (rien) ou 'ninguém' (personne) seguir o verbo, o 'não' continua a ser obrigatório antes do verbo. É a dupla negação: 'Não vejo nada' (Je ne vois rien)."
+   },
+   "contrast": {
+    "fr": "Français : ne ... pas / rien. Portugais : não ... nada (double négation correcte).",
+    "pt": "Francês: ne ... pas / rien. Português: não ... nada (dupla negação correta)."
+   },
+   "examples": [
+    {
+     "l1": "Je ne sais pas.",
+     "l2": "Não sei."
+    },
+    {
+     "l1": "Je ne vois rien.",
+     "l2": "Não vejo nada.",
+     "hint": {
+      "fr": "double négation",
+      "pt": "dupla negação"
+     }
+    },
+    {
+     "l1": "Il n'y a personne.",
+     "l2": "Não está ninguém.",
+     "hint": {
+      "fr": "ninguém = personne",
+      "pt": "ninguém = personne"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Vejo nada.",
+    "correct": "Não vejo nada.",
+    "why": {
+     "fr": "En portugais standard, il faut toujours 'não' avant le verbe, même si 'nada' suit.",
+     "pt": "No português padrão, é preciso sempre 'não' antes do verbo, mesmo que 'nada' se siga."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Je ne connais personne.'",
+     "pt": "Traduz: 'Je ne connais personne.'"
+    },
+    "solution": "Não conheço ninguém.",
+    "accepted": [
+     "Eu não conheço ninguém."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_qst_001"
+   ],
+   "tags": [
+    "negation",
+    "nao",
+    "double_negation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "fr": "Genre et articles : o, a, um, uma",
+    "pt": "Género e artigos: o, a, um, uma"
+   },
+   "summary": {
+    "fr": "Chaque nom est masculin (o) ou féminin (a).",
+    "pt": "Cada substantivo é masculino (o) ou feminino (a)."
+   },
+   "explanation": {
+    "fr": "Comme en français, les noms portugais ont un genre. L'article défini est 'o' (masculin) et 'a' (féminin). L'article indéfini est 'um' et 'uma'. La plupart des mots finissant par -o sont masculins, et ceux finissant par -a sont féminins. Attention aux faux amis : 'le nez' (o nariz) finit par -z, 'la couleur' (a cor) finit par -r.",
+    "pt": "Como em francês, os substantivos portugueses têm género. O artigo definido é 'o' (masculino) e 'a' (feminino). O artigo indefinido é 'um' e 'uma'. A maioria das palavras terminadas em -o são masculinos, e as terminadas em -a são femininos. Atenção aos falsos amigos: 'le nez' (o nariz) termina em -z, 'la couleur' (a cor) termina em -r."
+   },
+   "contrast": {
+    "fr": "Français : le/la, un/une. Portugais : o/a, um/uma.",
+    "pt": "Francês: le/la, un/une. Português: o/a, um/uma."
+   },
+   "examples": [
+    {
+     "l1": "Le livre est sur la table.",
+     "l2": "O livro está na mesa."
+    },
+    {
+     "l1": "Une voiture rouge.",
+     "l2": "Um carro vermelho.",
+     "hint": {
+      "fr": "masculin",
+      "pt": "masculino"
+     }
+    },
+    {
+     "l1": "La plage.",
+     "l2": "A praia."
+    }
+   ],
+   "pitfall": {
+    "wrong": "A nariz.",
+    "correct": "O nariz.",
+    "why": {
+     "fr": "Le genre ne dépend pas toujours de la terminaison. 'Nariz' est masculin.",
+     "pt": "O género não depende sempre da terminação. 'Nariz' é masculino."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Le problème.'",
+     "pt": "Traduz: 'Le problème.'"
+    },
+    "solution": "O problema.",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "o_a"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "fr": "Pluriels : -s, -ões, -ais",
+    "pt": "Plurais: -s, -ões, -ais"
+   },
+   "summary": {
+    "fr": "La plupart prennent -s, mais certains changent radicalement.",
+    "pt": "A maioria leva -s, mas alguns mudam radicalmente."
+   },
+   "explanation": {
+    "fr": "La règle de base est d'ajouter un '-s' : 'carro' -> 'carros'. Mais les mots finissant par -ão ont plusieurs pluriels : '-ões' (cão -> cães, leão -> leões), '-ães' (pão -> pães, cão -> cães). Les mots finissant par -al changent en '-ais' : 'animal' -> 'animais'. Les articles s'accordent toujours : 'o' devient 'os', 'a' devient 'as'.",
+    "pt": "A regra básica é acrescentar um '-s': 'carro' -> 'carros'. Mas as palavras terminadas em -ão têm vários plurais: '-ões' (cão -> cães, leão -> leões), '-ães' (pão -> pães, cão -> cães). As palavras terminadas em -al mudam para '-ais': 'animal' -> 'animais'. Os artigos concordam sempre: 'o' passa a 'os', 'a' passa a 'as'."
+   },
+   "contrast": {
+    "fr": "Français : -s (souvent muet). Portugais : -s, -ões, -ais (toujours prononcé).",
+    "pt": "Francês: -s (frequentemente mudo). Português: -s, -ões, -ais (sempre pronunciado)."
+   },
+   "examples": [
+    {
+     "l1": "Les amis.",
+     "l2": "Os amigos.",
+     "hint": {
+      "fr": "régulier",
+      "pt": "regular"
+     }
+    },
+    {
+     "l1": "Les animaux.",
+     "l2": "Os animais.",
+     "hint": {
+      "fr": "-al -> -ais",
+      "pt": "-al -> -ais"
+     }
+    },
+    {
+     "l1": "Les gâteaux.",
+     "l2": "Os bolos."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Os ães",
+    "correct": "Os cães",
+    "why": {
+     "fr": "Le pluriel de 'o cão' (le chien) est 'os cães', pas 'ões'.",
+     "pt": "O plural de 'o cão' (le chien) é 'os cães', não 'ões'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Mets au pluriel : 'o pastel' (le gâteau).",
+     "pt": "Põe no plural: 'o pastel' (le gâteau)."
+    },
+    "solution": "Os pastéis.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_pt_nou_001"
+   ],
+   "tags": [
+    "plurals",
+    "oes",
+    "ais"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "fr": "Muito et Pouco : quantité",
+    "pt": "Muito e Pouco: quantidade"
+   },
+   "summary": {
+    "fr": "Ils varient avec le nom, mais sont invariables comme adverbes.",
+    "pt": "Variam com o nome, mas são invariáveis como advérbios."
+   },
+   "explanation": {
+    "fr": "'Muito' (beaucoup) et 'pouco' (peu) s'accordent en genre et en nombre quand ils accompagnent un nom : 'muitos livros', 'pouca água'. Mais quand ils modifient un verbe ou un adjectif (rôle d'adverbe), ils restent invariables : 'Eu como muito' (Je mange beaucoup), 'Ele é muito alto' (Il est très grand).",
+    "pt": "'Muito' (beaucoup) e 'pouco' (peu) concordam em género e número quando acompanham um nome: 'muitos livros', 'pouca água'. Mas quando modificam um verbo ou um adjetivo (função de advérbio), mantêm-se invariáveis: 'Eu como muito' (Je mange beaucoup), 'Ele é muito alto' (Il est très grand)."
+   },
+   "contrast": {
+    "fr": "Français : beaucoup / peu (invariable). Portugais : variable avec les noms, invariable avec les verbes.",
+    "pt": "Francês: beaucoup / peu (invariável). Português: variável com nomes, invariável com verbos."
+   },
+   "examples": [
+    {
+     "l1": "J'ai beaucoup d'amis.",
+     "l2": "Tenho muitos amigos.",
+     "hint": {
+      "fr": "accord avec amigos",
+      "pt": "concordância com amigos"
+     }
+    },
+    {
+     "l1": "Elle parle peu.",
+     "l2": "Ela fala pouco.",
+     "hint": {
+      "fr": "modifie le verbe",
+      "pt": "modifica o verbo"
+     }
+    },
+    {
+     "l1": "Très fatigué.",
+     "l2": "Muito cansado."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tenho muito livros.",
+    "correct": "Tenho muitos livros.",
+    "why": {
+     "fr": "Avec un nom pluriel, 'muito' doit prendre le -s.",
+     "pt": "Com um nome plural, 'muito' deve levar -s."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Beaucoup d'eau.'",
+     "pt": "Traduz: 'Beaucoup d'eau.'"
+    },
+    "solution": "Muita água.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_pt_nou_001"
+   ],
+   "tags": [
+    "quantifiers",
+    "muito",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "fr": "Algum et Nenhum : position spéciale",
+    "pt": "Algum e Nenhum: posição especial"
+   },
+   "summary": {
+    "fr": "Ces mots peuvent se placer après le nom pour renforcer la négation.",
+    "pt": "Estas palavras podem colocar-se depois do nome para reforçar a negação."
+   },
+   "explanation": {
+    "fr": "'Algum' (quelque) et 'nenhum' (aucun) fonctionnent comme en français devant le nom : 'algum problema', 'nenhuma ideia'. Mais le portugais a une particularité : placés APRÈS le nom, ils prennent un sens fortement négatif. 'Problema nenhum' signifie 'Aucun problème' (pas le moindre). C'est très courant à l'oral.",
+    "pt": "'Algum' (quelque) e 'nenhum' (aucun) funcionam como em francês antes do nome: 'algum problema', 'nenhuma ideia'. Mas o português tem uma particularidade: colocados DEPOIS do nome, assumem um sentido fortemente negativo. 'Problema nenhum' significa 'Aucun problema' (nem um). É muito corrente na oralidade."
+   },
+   "contrast": {
+    "fr": "Français : toujours avant le nom. Portugais : avant (neutre) ou après le nom (négatif fort).",
+    "pt": "Francês: sempre antes do nome. Português: antes (neutro) ou depois do nome (negativo forte)."
+   },
+   "examples": [
+    {
+     "l1": "J'ai une question.",
+     "l2": "Tenho alguma dúvida."
+    },
+    {
+     "l1": "Je n'ai aucun argent.",
+     "l2": "Não tenho dinheiro nenhum.",
+     "hint": {
+      "fr": "après le nom",
+      "pt": "depois do nome"
+     }
+    },
+    {
+     "l1": "Aucun problème !",
+     "l2": "Problema nenhum !"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Nenhum problema j'ai.",
+    "correct": "Não tenho problema nenhum.",
+    "why": {
+     "fr": "La structure 'nom + nenhum' est figée et très idiomatique.",
+     "pt": "A estrutura 'nome + nenhum' é fixa e muito idiomática."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Je n'ai aucune idée.' (avec le nom avant)",
+     "pt": "Traduz: 'Je n'ai aucune idée.' (com o nome antes)"
+    },
+    "solution": "Não tenho ideia nenhuma.",
+    "accepted": [
+     "Não tenho nenhuma ideia."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_det_001"
+   ],
+   "tags": [
+    "quantifiers",
+    "algum",
+    "nenhum",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "fr": "Tu vs Você : le tutoiement et le vouvoiement",
+    "pt": "Tu vs Você: o tratamento informal e formal"
+   },
+   "summary": {
+    "fr": "Le choix du pronom change la conjugaison du verbe.",
+    "pt": "A escolha do pronome muda a conjugação do verbo."
+   },
+   "explanation": {
+    "fr": "Le français utilise 'tu' et 'vous'. Le portugais a 'tu' (informel, famille, amis) qui utilise la 2e personne du singulier. Pour le vouvoiement, on n'utilise presque jamais le pronom 'você' en face de la personne au Portugal ; on l'omet ou on dit 'o senhor' / 'a senhora'. Le verbe se conjugue alors à la 3e personne du singulier, comme pour 'ele/ela'.",
+    "pt": "O francês usa 'tu' e 'vous'. O português tem 'tu' (informal, família, amigos) que usa a 2.ª pessoa do singular. Para o tratamento formal, quase nunca se usa o pronome 'você' na cara da pessoa em Portugal; omite-se ou diz-se 'o senhor' / 'a senhora'. O verbo conjuga-se então na 3.ª pessoa do singular, como para 'ele/ela'."
+   },
+   "contrast": {
+    "fr": "Français : tu (2e pers) / vous (2e pers pluriel). Portugais : tu (2e pers) / o senhor (3e pers).",
+    "pt": "Francês: tu (2.ª pess) / vous (2.ª pess plural). Português: tu (2.ª pess) / o senhor (3.ª pess)."
+   },
+   "examples": [
+    {
+     "l1": "Tu veux du café ?",
+     "l2": "Queres café?",
+     "hint": {
+      "fr": "2e personne",
+      "pt": "2.ª pessoa"
+     }
+    },
+    {
+     "l1": "Vous voulez du café, monsieur ?",
+     "l2": "O senhor quer café?",
+     "hint": {
+      "fr": "3e personne",
+      "pt": "3.ª pessoa"
+     }
+    },
+    {
+     "l1": "Parlez plus lentement.",
+     "l2": "Fale mais devagar.",
+     "hint": {
+      "fr": "impératif formel",
+      "pt": "imperativo formal"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Você quer café ? (à un inconnu âgé)",
+    "correct": "O senhor quer café?",
+    "why": {
+     "fr": "Au Portugal, 'você' peut paraître brusque. Utilise 'o senhor' ou omet le sujet.",
+     "pt": "Em Portugal, 'você' pode parecer brusco. Usa 'o senhor' ou omite o sujeito."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis (formel) : 'Vous habitez ici ?'",
+     "pt": "Traduz (formal): 'Vous habitez aqui ?'"
+    },
+    "solution": "Mora aqui?",
+    "accepted": [
+     "O senhor mora aqui?"
+    ]
+   },
+   "tags": [
+    "pronouns",
+    "tu",
+    "voce",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "fr": "Possessifs : meu, teu, et l'ambiguïté de seu",
+    "pt": "Possessivos: meu, teu, e a ambiguidade de seu"
+   },
+   "summary": {
+    "fr": "'Seu' peut signifier son, sa, leur ou votre.",
+    "pt": "'Seu' pode significar son, sa, leur ou votre."
+   },
+   "explanation": {
+    "fr": "Les possessifs s'accordent avec l'objet possédé, comme en français : 'o meu carro' (ma voiture). 'Meu' (mon) et 'teu' (ton) sont clairs. Mais 'seu/sua' est ambigu : il peut signifier 'son/sa' (à lui/elle), 'votre' (de vous) ou 'leur' (à eux). Pour éviter la confusion, les Portugais utilisent souvent 'dele/dela' (de lui/d'elle) après le nom : 'o carro dele' (sa voiture à lui).",
+    "pt": "Os possessivos concordam com o objeto possuído, como em francês: 'o meu carro' (ma voiture). 'Meu' (mon) e 'teu' (ton) são claros. Mas 'seu/sua' é ambíguo: pode significar 'son/sa' (dele/dela), 'votre' (de você) ou 'leur' (deles). Para evitar confusão, os portugueses usam frequentemente 'dele/dela' (de lui/d'elle) depois do nome: 'o carro dele' (sa voiture à lui)."
+   },
+   "contrast": {
+    "fr": "Français : son/sa (clair). Portugais : seu (ambigu) -> préférer 'dele/dela'.",
+    "pt": "Francês: son/sa (clair). Português: seu (ambíguo) -> preferir 'dele/dela'."
+   },
+   "examples": [
+    {
+     "l1": "Mon ami.",
+     "l2": "O meu amigo."
+    },
+    {
+     "l1": "Ta maison.",
+     "l2": "A tua casa."
+    },
+    {
+     "l1": "Le frère de Maria.",
+     "l2": "O irmão da Maria.",
+     "hint": {
+      "fr": "de + a = da",
+      "pt": "de + a = da"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "O seu amigo (pour dire 'son ami à lui' sans contexte)",
+    "correct": "O amigo dele.",
+    "why": {
+     "fr": "'Seu' crée la confusion. Utilise 'dele' pour préciser le propriétaire.",
+     "pt": "'Seu' cria confusão. Usa 'dele' para precisar o proprietário."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Ma mère.'",
+     "pt": "Traduz: 'Ma mère.'"
+    },
+    "solution": "A minha mãe.",
+    "accepted": [
+     "Minha mãe."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_pro_001"
+   ],
+   "tags": [
+    "possessives",
+    "seu",
+    "dele"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "fr": "Démonstratifs : 3 degrés de distance",
+    "pt": "Demonstrativos: 3 graus de distância"
+   },
+   "summary": {
+    "fr": "Le portugais distingue ce qui est près de moi, de toi, ou loin.",
+    "pt": "O português distingue o que está perto de mim, de ti, ou longe."
+   },
+   "explanation": {
+    "fr": "Le français a 'ce/cette'. Le portugais a trois niveaux : 1. 'Este/Esta' pour ce qui est près de celui qui parle (ici). 2. 'Esse/Essa' pour ce qui est près de l'interlocuteur (là où tu es). 3. 'Aquele/Aquela' pour ce qui est loin des deux (là-bas).",
+    "pt": "O francês tem 'ce/cette'. O português tem três níveis: 1. 'Este/Esta' para o que está perto de quem fala (aqui). 2. 'Esse/Essa' para o que está perto do interlocutor (aí). 3. 'Aquele/Aquela' para o que está longe de ambos (ali)."
+   },
+   "contrast": {
+    "fr": "Français : ce / celui-là (2 niveaux). Portugais : este / esse / aquele (3 niveaux).",
+    "pt": "Francês: ce / celui-là (2 níveis). Português: este / esse / aquele (3 níveis)."
+   },
+   "examples": [
+    {
+     "l1": "Ce livre (dans ma main).",
+     "l2": "Este livro.",
+     "hint": {
+      "fr": "près de moi",
+      "pt": "perto de mim"
+     }
+    },
+    {
+     "l1": "Ce livre (dans ta main).",
+     "l2": "Esse livro.",
+     "hint": {
+      "fr": "près de toi",
+      "pt": "perto de ti"
+     }
+    },
+    {
+     "l1": "Ce livre (là-bas).",
+     "l2": "Aquele livro.",
+     "hint": {
+      "fr": "loin",
+      "pt": "longe"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Este carro (pour une voiture dans la rue loin de toi)",
+    "correct": "Aquele carro.",
+    "why": {
+     "fr": "Si l'objet est loin de toi et de l'autre personne, utilise 'aquele'.",
+     "pt": "Se o objeto está longe de ti e da outra pessoa, usa 'aquele'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis (tu tiens l'objet) : 'Cette pomme.'",
+     "pt": "Traduz (tu seguras o objeto): 'Cette pomme.'"
+    },
+    "solution": "Essa maçã.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_pt_nou_001"
+   ],
+   "tags": [
+    "demonstratives",
+    "este",
+    "esse",
+    "aquele"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "fr": "Accord et position des adjectifs",
+    "pt": "Concordância e posição dos adjetivos"
+   },
+   "summary": {
+    "fr": "Les adjectifs s'accordent et se placent généralement après le nom.",
+    "pt": "Os adjetivos concordam e colocam-se geralmente depois do nome."
+   },
+   "explanation": {
+    "fr": "Comme en français, l'adjectif s'accorde en genre et en nombre avec le nom : 'un livre intéressant' -> 'um livro interessante'. La grande différence est la position : en portugais, l'adjectif qualificatif se place presque toujours APRÈS le nom. 'Une grande maison' se dit 'Uma casa grande'. Placer l'adjectif avant le nom donne souvent un sens figuré ou poétique.",
+    "pt": "Como em francês, o adjetivo concorda em género e número com o nome: 'un livre intéressant' -> 'um livro interessante'. A grande diferença é a posição: em português, o adjetivo qualificativo coloca-se quase sempre DEPOIS do nome. 'Une grande maison' diz-se 'Uma casa grande'. Colocar o adjetivo antes do nome dá muitas vezes um sentido figurado ou poético."
+   },
+   "contrast": {
+    "fr": "Français : avant ou après. Portugais : presque toujours après le nom.",
+    "pt": "Francês: antes ou depois. Português: quase sempre depois do nome."
+   },
+   "examples": [
+    {
+     "l1": "Une voiture rouge.",
+     "l2": "Um carro vermelho."
+    },
+    {
+     "l1": "Les jours froids.",
+     "l2": "Os dias frios.",
+     "hint": {
+      "fr": "pluriel",
+      "pt": "plural"
+     }
+    },
+    {
+     "l1": "Une bonne idée.",
+     "l2": "Uma boa ideia.",
+     "hint": {
+      "fr": "exception courante",
+      "pt": "exceção corrente"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Vermelho carro.",
+    "correct": "Carro vermelho.",
+    "why": {
+     "fr": "L'adjectif de couleur ou descriptif doit suivre le nom.",
+     "pt": "O adjetivo de cor ou descritivo deve seguir o nome."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'La maison blanche.'",
+     "pt": "Traduz: 'La maison blanche.'"
+    },
+    "solution": "A casa branca.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_pt_nou_001"
+   ],
+   "tags": [
+    "adjectives",
+    "agreement",
+    "position"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "fr": "Comparaison : mais... que, melhor",
+    "pt": "Comparação: mais... que, melhor"
+   },
+   "summary": {
+    "fr": "Le comparatif utilise 'mais' et le superlatif 'o mais'.",
+    "pt": "O comparativo usa 'mais' e o superlativo 'o mais'."
+   },
+   "explanation": {
+    "fr": "Pour comparer, on utilise 'mais ... que' (plus ... que) ou 'menos ... que' (moins ... que). 'Elle est plus grande que moi' -> 'Ela é mais alta que eu'. Les irréguliers courants sont 'bom' -> 'melhor' (meilleur) et 'mau' -> 'pior' (pire). Pour le superlatif, on ajoute l'article : 'o melhor' (le meilleur).",
+    "pt": "Para comparar, usa-se 'mais ... que' (plus ... que) ou 'menos ... que' (moins ... que). 'Elle est plus grande que moi' -> 'Ela é mais alta que eu'. Os irregulares correntes são 'bom' -> 'melhor' (meilleur) e 'mau' -> 'pior' (pire). Para o superlativo, acrescenta-se o artigo: 'o melhor' (le meilleur)."
+   },
+   "contrast": {
+    "fr": "Français : plus ... que. Portugais : mais ... que.",
+    "pt": "Francês: plus ... que. Português: mais ... que."
+   },
+   "examples": [
+    {
+     "l1": "Le portugais est plus facile.",
+     "l2": "O português é mais fácil."
+    },
+    {
+     "l1": "Ce gâteau est meilleur.",
+     "l2": "Este bolo é melhor.",
+     "hint": {
+      "fr": "bom -> melhor",
+      "pt": "bom -> melhor"
+     }
+    },
+    {
+     "l1": "Le pire jour.",
+     "l2": "O pior dia."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Mais bom",
+    "correct": "Melhor",
+    "why": {
+     "fr": "'Bon' est irrégulier. On ne dit jamais 'mais bom'.",
+     "pt": "'Bom' é irregular. Nunca se diz 'mais bom'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Il est plus vieux que moi.'",
+     "pt": "Traduz: 'Il est plus vieux que moi.'"
+    },
+    "solution": "Ele é mais velho que eu.",
+    "accepted": [
+     "Ele é mais velho do que eu."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_adj_001"
+   ],
+   "tags": [
+    "comparison",
+    "mais",
+    "melhor"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "fr": "Adverbes : la terminaison -mente",
+    "pt": "Advérbios: a terminação -mente"
+   },
+   "summary": {
+    "fr": "Les adverbes se forment en ajoutant -mente au féminin de l'adjectif.",
+    "pt": "Os advérbios formam-se acrescentando -mente ao feminino do adjetivo."
+   },
+   "explanation": {
+    "fr": "Pour créer un adverbe de manière, on prend la forme féminine de l'adjectif et on ajoute '-mente' : 'rapide' -> 'rápida' -> 'rapidamente'. Si l'adjectif a un accent, il le perd dans l'adverbe : 'facile' -> 'fácil' -> 'facilmente'. Les adverbes 'bem' (bien) et 'mal' (mal) sont des exceptions irrégulières très fréquentes.",
+    "pt": "Para criar um advérbio de modo, pega-se na forma feminina do adjetivo e acrescenta-se '-mente': 'rapide' -> 'rápida' -> 'rapidamente'. Se o adjetivo tiver acento, perde-o no advérbio: 'facile' -> 'fácil' -> 'facilmente'. Os advérbios 'bem' (bien) et 'mal' (mal) são exceções irregulares muito frequentes."
+   },
+   "contrast": {
+    "fr": "Français : -ment. Portugais : -mente (sur le féminin).",
+    "pt": "Francês: -ment. Português: -mente (no feminino)."
+   },
+   "examples": [
+    {
+     "l1": "Il parle lentement.",
+     "l2": "Ele fala lentamente."
+    },
+    {
+     "l1": "C'est facilement.",
+     "l2": "É facilmente.",
+     "hint": {
+      "fr": "perte de l'accent",
+      "pt": "perda do acento"
+     }
+    },
+    {
+     "l1": "Elle chante bien.",
+     "l2": "Ela canta bem."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Rapidomente",
+    "correct": "Rapidamente",
+    "why": {
+     "fr": "On utilise toujours la base féminine de l'adjectif pour former l'adverbe.",
+     "pt": "Usa-se sempre a base feminina do adjetivo para formar o advérbio."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Forme l'adverbe de 'feliz' (heureux).",
+     "pt": "Forma o advérbio de 'feliz' (heureux)."
+    },
+    "solution": "Felizmente",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_pt_adj_001"
+   ],
+   "tags": [
+    "adverbs",
+    "mente",
+    "bem_mal"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "fr": "Lieu : em et ses contractions",
+    "pt": "Lugar: em e as suas contrações"
+   },
+   "summary": {
+    "fr": "La préposition 'em' se contracte avec les articles : no, na, nos, nas.",
+    "pt": "A preposição 'em' contrai-se com os artigos: no, na, nos, nas."
+   },
+   "explanation": {
+    "fr": "Pour situer quelque chose (dans, sur, à), le portugais utilise 'em'. Mais 'em' fusionne presque toujours avec l'article défini qui suit : em + o = no, em + a = na. 'Je suis dans le parc' ne se dit pas 'em o parque', mais 'no parque'. C'est obligatoire à l'écrit comme à l'oral.",
+    "pt": "Para situar algo (dans, sur, à), o português usa 'em'. Mas 'em' funde-se quase sempre com o artigo definido que se segue: em + o = no, em + a = na. 'Je suis dans le parc' não se diz 'em o parque', mas 'no parque'. É obrigatório na escrita e na oralidade."
+   },
+   "contrast": {
+    "fr": "Français : dans le / à la. Portugais : no / na (contraction obligatoire).",
+    "pt": "Francês: dans le / à la. Português: no / na (contração obrigatória)."
+   },
+   "examples": [
+    {
+     "l1": "Je suis à la maison.",
+     "l2": "Estou em casa.",
+     "hint": {
+      "fr": "pas d'article pour 'casa'",
+      "pt": "sem artigo para 'casa'"
+     }
+    },
+    {
+     "l1": "Il est dans le train.",
+     "l2": "Ele está no comboio."
+    },
+    {
+     "l1": "Nous sommes à la plage.",
+     "l2": "Estamos na praia."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Estou em o carro.",
+    "correct": "Estou no carro.",
+    "why": {
+     "fr": "La contraction 'em + o = no' est obligatoire.",
+     "pt": "A contração 'em + o = no' é obrigatória."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Le chat est dans la cuisine.'",
+     "pt": "Traduz: 'Le chat est dans la cuisine.'"
+    },
+    "solution": "O gato está na cozinha.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "em",
+    "contractions",
+    "no_na"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "fr": "Direction : para et a",
+    "pt": "Direção: para e a"
+   },
+   "summary": {
+    "fr": "'Para' indique la destination finale, 'a' un mouvement ponctuel.",
+    "pt": "'Para' indica o destino final, 'a' um movimento pontual."
+   },
+   "explanation": {
+    "fr": "Pour exprimer la direction, on utilise 'para' ou 'a'. 'Para' insiste sur la destination finale ou un séjour : 'Vou para Lisboa' (J'y vais pour y rester). 'A' s'utilise pour des allers-retours rapides ou des événements : 'Vou à escola' (J'y vais pour étudier, puis je rentre). 'Ir para casa' est l'expression figée pour rentrer chez soi.",
+    "pt": "Para exprimir a direção, usa-se 'para' ou 'a'. 'Para' insiste no destino final ou numa estadia: 'Vou para Lisboa' (J'y vais pour y rester). 'A' usa-se para idas e vindas rápidas ou eventos: 'Vou à escola' (J'y vais pour étudier, puis je rentre). 'Ir para casa' é a expressão fixa para rentrer chez soi."
+   },
+   "contrast": {
+    "fr": "Français : à / en. Portugais : para (destination) / a (mouvement).",
+    "pt": "Francês: à / en. Português: para (destino) / a (movimento)."
+   },
+   "examples": [
+    {
+     "l1": "Je vais au Portugal.",
+     "l2": "Vou para Portugal.",
+     "hint": {
+      "fr": "séjour",
+      "pt": "estadia"
+     }
+    },
+    {
+     "l1": "Je vais à la banque.",
+     "l2": "Vou ao banco.",
+     "hint": {
+      "fr": "a + o = ao",
+      "pt": "a + o = ao"
+     }
+    },
+    {
+     "l1": "Je rentre à la maison.",
+     "l2": "Vou para casa."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Vou a casa.",
+    "correct": "Vou para casa.",
+    "why": {
+     "fr": "Avec 'casa' (son propre foyer), on utilise toujours 'para'.",
+     "pt": "Com 'casa' (o próprio lar), usa-se sempre 'para'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Nous allons à la plage.' (pour y passer la journée)",
+     "pt": "Traduz: 'Nous allons à la plage.' (para passer la journée)"
+    },
+    "solution": "Vamos para a praia.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_pt_prp_001"
+   ],
+   "tags": [
+    "prepositions",
+    "para",
+    "a",
+    "direction"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "fr": "Origine et possession : de, do, da",
+    "pt": "Origem e posse: de, do, da"
+   },
+   "summary": {
+    "fr": "'De' indique d'où l'on vient ou à qui est l'objet.",
+    "pt": "'De' indica de onde se vem ou de quem é o objeto."
+   },
+   "explanation": {
+    "fr": "La préposition 'de' exprime l'origine ('Je suis de France' -> 'Sou de França') et la possession ('Le livre de Paul' -> 'O livro de Paulo'). Comme 'em', elle se contracte avec les articles : de + o = do, de + a = da. 'Je viens du Brésil' se dit 'Venho do Brasil' (de + o).",
+    "pt": "A preposição 'de' exprime a origem ('Je suis de France' -> 'Sou de França') e a posse ('Le livre de Paul' -> 'O livro de Paulo'). Como 'em', contrai-se com os artigos: de + o = do, de + a = da. 'Je viens du Brésil' diz-se 'Venho do Brasil' (de + o)."
+   },
+   "contrast": {
+    "fr": "Français : de / du / de la. Portugais : de / do / da.",
+    "pt": "Francês: de / du / de la. Português: de / do / da."
+   },
+   "examples": [
+    {
+     "l1": "Le café du matin.",
+     "l2": "O café da manhã.",
+     "hint": {
+      "fr": "de + a = da",
+      "pt": "de + a = da"
+     }
+    },
+    {
+     "l1": "Je suis de Suisse.",
+     "l2": "Sou da Suíça.",
+     "hint": {
+      "fr": "contraction avec pays féminin",
+      "pt": "contração com país feminino"
+     }
+    },
+    {
+     "l1": "La voiture de mon ami.",
+     "l2": "O carro do meu amigo."
+    }
+   ],
+   "pitfall": {
+    "wrong": "O carro de o meu amigo.",
+    "correct": "O carro do meu amigo.",
+    "why": {
+     "fr": "La contraction 'de + o = do' est obligatoire devant un nom masculin.",
+     "pt": "A contração 'de + o = do' é obrigatória diante de um nome masculino."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "fr": "Traduis : 'Le chien de la voisine.'",
+     "pt": "Traduz: 'Le chien de la voisine.'"
+    },
+    "solution": "O cão da vizinha.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_pt_prp_001"
+   ],
+   "tags": [
+    "prepositions",
+    "de",
+    "possession",
+    "origin"
+   ]
+  }
+ ]
+}
